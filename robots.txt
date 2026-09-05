@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pokerecall.vercel.app/sitemap.xml
+Sitemap: https://temporary-turbo-beryl-8dqsezt.vercel.app/sitemap.xml
