@@ -1,0 +1,32 @@
+# PokéRecall
+
+A clean, responsive Pokémon name-learning game covering all 1,025 Pokémon across Generations I–IX.
+
+## Modes
+
+- **Type it** — identify randomized official artwork; correct and close spellings submit automatically.
+- **Multiple choice** — choose the right name from four answers.
+- **Hard mode** — recall names without clues and reveal a silhouette board tile by tile.
+- **Picture board** — see every Pokémon image and type names in any order.
+- **Flashcards** — flip from artwork to artwork plus a large type-colored name, then mark each card learned or study it again.
+
+Every quiz mode includes hints, and Pokémon types appear as familiar colored badges. Type it and Multiple choice also include a skip bank: skipped Pokémon do not count as complete, can be retried immediately, and return automatically at the end of the run.
+
+You can switch modes at any point during a session without losing completed Pokémon, skipped Pokémon, score, or streak progress. The site starts in its starry dark theme and includes a persistent light-theme toggle.
+
+## Run locally
+
+This project has no build step or dependencies. Serve the folder with any static server:
+
+```bash
+npx serve .
+```
+
+Then open the local URL shown in the terminal. Opening `index.html` directly also works in most browsers, but a local server is recommended.
+
+## Deploy
+
+- **Vercel:** import the GitHub repository and choose the “Other” framework preset. No build command or output directory is needed.
+- **GitHub Pages:** enable Pages for the repository root on your main branch.
+
+Pokémon species and type data are loaded once from [PokéAPI](https://pokeapi.co/) and cached in the browser. Official artwork is served from the [PokéAPI sprites repository](https://github.com/PokeAPI/sprites).

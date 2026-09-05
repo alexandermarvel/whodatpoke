@@ -1,0 +1,17 @@
+{
+  "name": "PokéRecall — Pokémon Name Quiz",
+  "short_name": "PokéRecall",
+  "description": "Learn all 1,025 Pokémon names with quizzes and flashcards.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080c16",
+  "theme_color": "#080c16",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
