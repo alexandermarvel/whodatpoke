@@ -383,22 +383,27 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
 
 .choice-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
 .choice-button { min-height:60px; padding:13px 15px; border:1px solid var(--line); border-radius:13px; background:rgba(255,255,255,.68); font-weight:600; text-align:left; cursor:pointer; transition:.2s; }
-.choice-button:hover:not(:disabled) { border-color:var(--green); transform:translateY(-1px); background:#fff; }
 .choice-button:disabled { cursor:default; }
 .choice-button.correct { border-color:var(--green); background:var(--green-soft); color:var(--green); }
 .choice-button.wrong { border-color:#d77a65; background:#f9e9e5; color:#a4432d; }
+@media (hover:hover) and (pointer:fine) {
+  .choice-button:hover:not(:disabled) { border-color:var(--green); transform:translateY(-1px); background:#fff; }
+  [data-theme="dark"] .choice-button:hover:not(:disabled) { background:rgba(25,37,54,.95); }
+}
 
 .flashcard-layout { max-width:900px; margin:0 auto; padding:8px 0 50px; text-align:center; perspective:1400px; }
 .flashcard-heading h2 { margin:11px 0 8px; font-family:'Manrope'; font-size:clamp(32px,5vw,50px); letter-spacing:-2.2px; }
 .flashcard-heading p { margin:0 0 26px; color:var(--muted); }
 .flashcard { width:min(520px,100%); aspect-ratio:1.08; display:block; margin:0 auto; padding:0; border:0; border-radius:30px; background:transparent; cursor:pointer; perspective:1400px; }
 .flashcard-inner { position:relative; width:100%; height:100%; display:block; transform-style:preserve-3d; transition:transform .68s cubic-bezier(.2,.78,.22,1); }
-.flashcard.flipped .flashcard-inner { transform:rotateY(180deg); }
 .flashcard.learned .flashcard-inner { animation:learnedCard .5s ease; }
-@keyframes learnedCard { 45% { transform:rotateY(180deg) translateY(-8px) scale(1.025); filter:drop-shadow(0 0 22px rgba(114,210,170,.5)); } }
-.flashcard-face { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; overflow:hidden; border:1px solid var(--line); border-radius:30px; background:linear-gradient(145deg, rgba(255,255,255,.91), rgba(239,241,235,.82)); box-shadow:0 28px 80px rgba(26,38,31,.15); backface-visibility:hidden; -webkit-backface-visibility:hidden; }
+@keyframes learnedCard { 45% { transform:translateY(-8px) scale(1.025); filter:drop-shadow(0 0 22px rgba(114,210,170,.5)); } }
+.flashcard-face { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; overflow:hidden; border:1px solid var(--line); border-radius:30px; background:linear-gradient(145deg, rgba(255,255,255,.91), rgba(239,241,235,.82)); box-shadow:0 28px 80px rgba(26,38,31,.15); backface-visibility:hidden; -webkit-backface-visibility:hidden; transform-style:preserve-3d; transition:transform .68s cubic-bezier(.2,.78,.22,1), opacity .3s ease; }
 .flashcard-face::before { content:''; position:absolute; width:72%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle, color-mix(in srgb, var(--green) 12%, transparent), transparent 67%); }
-.flashcard-back { transform:rotateY(180deg); background:linear-gradient(145deg, rgba(255,255,255,.97), rgba(235,242,237,.92)); }
+.flashcard-front { transform:rotateY(0deg); opacity:1; }
+.flashcard-back { transform:rotateY(180deg); opacity:0; background:linear-gradient(145deg, rgba(255,255,255,.97), rgba(235,242,237,.92)); }
+.flashcard.flipped .flashcard-front { transform:rotateY(-180deg); opacity:0; }
+.flashcard.flipped .flashcard-back { transform:rotateY(0deg); opacity:1; }
 .flashcard-face img { position:relative; width:64%; height:60%; object-fit:contain; filter:drop-shadow(0 18px 18px rgba(25,32,28,.18)); }
 .flashcard-back img { width:45%; height:43%; margin-top:8px; }
 .flashcard-dex { position:absolute; top:24px; left:28px; color:var(--muted); font-family:'Manrope'; font-size:12px; font-weight:800; letter-spacing:1.8px; }
@@ -476,7 +481,6 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
 [data-theme="dark"] .answer-field { background:rgba(13,20,33,.84); border-color:rgba(255,255,255,.13); }
 [data-theme="dark"] .answer-field:focus-within { background:rgba(17,27,42,.95); }
 [data-theme="dark"] .choice-button { background:rgba(16,24,38,.82); }
-[data-theme="dark"] .choice-button:hover:not(:disabled) { background:rgba(25,37,54,.95); }
 [data-theme="dark"] .choice-button.correct { background:rgba(53,132,98,.22); }
 [data-theme="dark"] .choice-button.wrong { background:rgba(168,67,45,.2); }
 [data-theme="dark"] .flashcard-face { background:linear-gradient(145deg, rgba(24,35,53,.98), rgba(10,16,28,.96)); box-shadow:0 30px 90px rgba(0,0,0,.44); }

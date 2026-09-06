@@ -266,6 +266,7 @@ function nextQuestion() {
   clearTimeout(state.questionTimer);
   if (!refillQueueIfNeeded()) { finishGame(); return; }
   state.current = state.queue.shift(); state.locked = false;
+  clearTransientFocus();
   if (isFlashcardMode()) renderFlashcard(); else renderClassicQuestion();
 }
 
@@ -286,6 +287,7 @@ function renderClassicQuestion() {
 
 function renderChoices() {
   const distractors = shuffle(state.pool.filter(p => p.id !== state.current.id)).slice(0, 3);
+  clearTransientFocus();
   els.choiceGrid.innerHTML = shuffle([state.current, ...distractors]).map(p => `<button class="choice-button" type="button" data-id="${p.id}">${displayName(p.name)}</button>`).join('');
 }
 
@@ -315,11 +317,17 @@ function autoCheckTypedAnswer() {
 function chooseAnswer(button) {
   if (state.locked) return;
   state.attempts += 1;
-  if (Number(button.dataset.id) === state.current.id) { button.classList.add('correct'); handleCorrect(); }
+  if (Number(button.dataset.id) === state.current.id) { button.classList.add('correct'); button.blur(); handleCorrect(); }
   else {
     state.streak = 0; updateStats(); playTone('wrong'); button.classList.add('wrong'); button.disabled = true;
     els.answerFeedback.textContent = 'Not that one—try again'; els.answerFeedback.className = 'answer-feedback incorrect';
+    button.blur();
   }
+}
+
+function clearTransientFocus() {
+  const active = document.activeElement;
+  if (active instanceof HTMLElement && (active.matches('.choice-button') || active.closest('.choice-grid'))) active.blur();
 }
 
 function handleCorrect() {
