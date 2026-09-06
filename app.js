@@ -10,12 +10,10 @@ const GENERATIONS = [
   { id: 9, roman: 'IX', region: 'Paldea', games: 'Scarlet & Violet', start: 906, end: 1025, art: [1007, 1008], accent: '#d78bdf' },
 ];
 
-const MODE_COPY = {
-  classic: { label: 'Type it', description: "See the artwork and type the Pokémon's name." },
-  choice: { label: 'Multiple choice', description: 'Choose the correct name from four possible answers.' },
-  recall: { label: 'Hard mode', description: 'Recall names from memory and reveal the full board.' },
-  'image-recall': { label: 'Picture board', description: 'See every Pokémon image and type the names in any order.' },
-  flashcard: { label: 'Flashcards', description: 'Flip each card to pair the Pokémon with its name.' },
+const { languages: LANGUAGES, copy: TRANSLATIONS } = window.WHODATPOKE_I18N;
+const MODE_KEYS = {
+  classic: ['classic', 'classicDesc'], choice: ['choice', 'choiceDesc'], recall: ['recall', 'recallDesc'],
+  'image-recall': ['imageRecall', 'imageRecallDesc'], flashcard: ['flashcard', 'flashcardDesc'],
 };
 
 const DISPLAY_NAMES = {
@@ -48,12 +46,13 @@ const state = {
   completed: 0, correct: 0, attempts: 0, streak: 0, bestStreak: 0, locked: false,
   completedIds: new Set(), skippedIds: new Set(), retryingSkipped: false, flashcardFlipped: false,
   sound: true, toastTimer: null, autoTimer: null, questionTimer: null,
+  language: localStorage.getItem('whodatpoke-language') || 'en', typeLabels: {},
 };
 
 const els = {
   setupScreen: document.querySelector('#setupScreen'), gameScreen: document.querySelector('#gameScreen'),
   generationGrid: document.querySelector('#generationGrid'), modeDescription: document.querySelector('#modeDescription'),
-  brandButton: document.querySelector('#brandButton'), quitButton: document.querySelector('#quitButton'), soundButton: document.querySelector('#soundButton'),
+  brandButton: document.querySelector('#brandButton'), quitButton: document.querySelector('#quitButton'), soundButton: document.querySelector('#soundButton'), languageSelect: document.querySelector('#languageSelect'),
   sessionGeneration: document.querySelector('#sessionGeneration'), gameModeSelect: document.querySelector('#gameModeSelect'),
   progressText: document.querySelector('#progressText'), progressBar: document.querySelector('#progressBar'), streakText: document.querySelector('#streakText'),
   classicLayout: document.querySelector('#classicLayout'), recallLayout: document.querySelector('#recallLayout'), flashcardLayout: document.querySelector('#flashcardLayout'),
@@ -75,7 +74,13 @@ function artworkUrl(id) { return `https://raw.githubusercontent.com/PokeAPI/spri
 function spriteUrl(id) { return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`; }
 function padId(id) { return `#${String(id).padStart(4, '0')}`; }
 function displayName(slug) { return DISPLAY_NAMES[slug] || slug.split('-').map(part => part.charAt(0).toUpperCase() + part.slice(1)).join(' '); }
-function normalize(value) { return value.toLowerCase().normalize('NFD').replace(/[♀]/g, 'f').replace(/[♂]/g, 'm').replace(/[^a-z0-9]/g, ''); }
+function t(key, values = {}) {
+  const template = TRANSLATIONS[state.language]?.[key] ?? TRANSLATIONS.en[key] ?? key;
+  return template.replace(/\{(\w+)\}/g, (_, token) => values[token] ?? `{${token}}`);
+}
+function modeCopy(mode) { const [label, description] = MODE_KEYS[mode]; return { label: t(label), description: t(description) }; }
+function localizedName(pokemon, language = state.language) { return pokemon?.names?.[language] || pokemon?.names?.en || displayName(pokemon?.name || ''); }
+function normalize(value) { return value.toLowerCase().normalize('NFD').replace(/\p{Mark}/gu, '').replace(/[♀]/g, 'f').replace(/[♂]/g, 'm').replace(/[^\p{Letter}\p{Number}]/gu, ''); }
 function isBoardMode(mode = state.mode) { return mode === 'recall' || mode === 'image-recall'; }
 function isFlashcardMode(mode = state.mode) { return mode === 'flashcard'; }
 function pokemonTypes(pokemon) { return pokemon?.types?.length ? pokemon.types : ['unknown']; }
@@ -97,11 +102,18 @@ function fuzzyLimit(length) { return length >= 9 ? 2 : length >= 4 ? 1 : 0; }
 function findSmartMatch(value, candidates) {
   const input = normalize(value);
   if (!input) return null;
-  const exact = candidates.find(p => normalize(p.name) === input || normalize(displayName(p.name)) === input);
+  const aliasesFor = pokemon => {
+    const names = [localizedName(pokemon), localizedName(pokemon, 'en'), displayName(pokemon.name), pokemon.name];
+    if (state.language === 'ja') names.push(pokemon.names?.['ja-hrkt'], pokemon.names?.['ja-roma']);
+    if (state.language.startsWith('zh')) names.push(pokemon.names?.['zh-Hans'], pokemon.names?.['zh-Hant']);
+    return [...new Set(names.filter(Boolean))];
+  };
+  const exact = candidates.find(p => aliasesFor(p).some(name => normalize(name) === input));
   if (exact) return exact;
+  if (!/^[a-z0-9]+$/.test(input)) return null;
   const limit = fuzzyLimit(input.length);
   if (!limit) return null;
-  const ranked = candidates.map(p => ({ pokemon: p, distance: Math.min(editDistance(input, normalize(p.name)), editDistance(input, normalize(displayName(p.name)))) })).sort((a, b) => a.distance - b.distance);
+  const ranked = candidates.map(p => ({ pokemon: p, distance: Math.min(...aliasesFor(p).map(name => editDistance(input, normalize(name)))) })).sort((a, b) => a.distance - b.distance);
   if (!ranked.length || ranked[0].distance > limit || (ranked[1] && ranked[1].distance === ranked[0].distance)) return null;
   return ranked[0].pokemon;
 }
@@ -113,27 +125,27 @@ function shuffle(items) {
 }
 
 function typeBadgesMarkup(pokemon, compact = false) {
-  return pokemonTypes(pokemon).map(type => `<span class="type-badge${compact ? ' compact' : ''}" style="--type-color:${TYPE_COLORS[type] || TYPE_COLORS.unknown}">${type}</span>`).join('');
+  return pokemonTypes(pokemon).map(type => `<span class="type-badge${compact ? ' compact' : ''}" style="--type-color:${TYPE_COLORS[type] || TYPE_COLORS.unknown}">${state.typeLabels[state.language]?.[type] || type}</span>`).join('');
 }
 
 function hintFor(pokemon) {
-  const name = displayName(pokemon.name);
-  const letters = name.replace(/[^a-z]/gi, '').length;
-  const types = pokemonTypes(pokemon).filter(type => type !== 'unknown').map(type => type.charAt(0).toUpperCase() + type.slice(1)).join(' / ');
-  return `Starts with “${name.charAt(0)}” · ${letters} letters${types ? ` · ${types} type${pokemonTypes(pokemon).length > 1 ? 's' : ''}` : ''}`;
+  const name = localizedName(pokemon);
+  const letters = [...normalize(name)].length;
+  const types = pokemonTypes(pokemon).filter(type => type !== 'unknown').map(type => state.typeLabels[state.language]?.[type] || type).join(' / ');
+  return [t('startsWith', { letter: [...name][0] }), t('letters', { count: letters }), types ? t(pokemonTypes(pokemon).length > 1 ? 'types' : 'type', { types }) : ''].filter(Boolean).join(' · ');
 }
 
 function renderGenerations() {
   els.generationGrid.innerHTML = GENERATIONS.map(gen => `
-    <button class="generation-card" style="--accent:${gen.accent}" type="button" data-generation="${gen.id}" aria-label="Play Generation ${gen.roman}, ${gen.region}, ${gen.end - gen.start + 1} Pokémon">
-      <span class="gen-index"><small>Generation</small><span class="roman">${gen.roman}</span></span>
+    <button class="generation-card" style="--accent:${gen.accent}" type="button" data-generation="${gen.id}" aria-label="${t('playGenAria', { roman: gen.roman, region: gen.region, count: gen.end - gen.start + 1 })}">
+      <span class="gen-index"><small>${t('generation')}</small><span class="roman">${gen.roman}</span></span>
       <span class="gen-copy"><span class="game-title">Pokémon ${gen.games}</span><h3>${gen.region}</h3><p>${padId(gen.start)}–${padId(gen.end)} · ${gen.end - gen.start + 1} Pokémon</p></span>
       <span class="generation-art" aria-hidden="true"><img src="${artworkUrl(gen.art[0])}" alt="" loading="lazy"><img src="${artworkUrl(gen.art[1])}" alt="" loading="lazy"></span>
       <span class="all-arrow" aria-hidden="true">→</span>
     </button>`).join('') + `
     <button class="generation-card all-generations" style="--accent:#72d2aa" type="button" data-generation="all">
-      <span class="gen-index"><small>Generation</small><span class="roman">ALL</span></span>
-      <span class="gen-copy"><span class="game-title">The full journey</span><h3>The complete Pokédex</h3><p>#0001–#1025 · All nine generations</p></span>
+      <span class="gen-index"><small>${t('generation')}</small><span class="roman">ALL</span></span>
+      <span class="gen-copy"><span class="game-title">${t('fullJourney')}</span><h3>${t('completeDex')}</h3><p>#0001–#1025 · ${t('allNine')}</p></span>
       <span class="generation-art" aria-hidden="true"><img src="${artworkUrl(25)}" alt="" loading="lazy"><img src="${artworkUrl(150)}" alt="" loading="lazy"></span>
       <span class="all-arrow" aria-hidden="true">→</span>
     </button>`;
@@ -153,13 +165,55 @@ async function fetchTypes() {
   return typeMap;
 }
 
+function parseCsvRow(line) {
+  const cells = []; let value = ''; let quoted = false;
+  for (let index = 0; index < line.length; index += 1) {
+    const char = line[index];
+    if (char === '"' && quoted && line[index + 1] === '"') { value += '"'; index += 1; }
+    else if (char === '"') quoted = !quoted;
+    else if (char === ',' && !quoted) { cells.push(value); value = ''; }
+    else value += char;
+  }
+  cells.push(value); return cells;
+}
+
+async function fetchLocalizations() {
+  const [speciesResponse, typesResponse] = await Promise.all([
+    fetch('https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon_species_names.csv'),
+    fetch('https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/type_names.csv'),
+  ]);
+  if (!speciesResponse.ok || !typesResponse.ok) throw new Error('Localization data unavailable');
+  const languageById = new Map(Object.entries(LANGUAGES).map(([code, config]) => [config.dataId, code]));
+  languageById.set(1, 'ja-hrkt'); languageById.set(2, 'ja-roma');
+  const namesById = new Map();
+  (await speciesResponse.text()).trim().split(/\r?\n/).slice(1).forEach(line => {
+    const [speciesIdValue, languageIdValue, name] = parseCsvRow(line); const speciesId = Number(speciesIdValue); const code = languageById.get(Number(languageIdValue));
+    if (!code || !name || speciesId > 1025) return;
+    if (!namesById.has(speciesId)) namesById.set(speciesId, {});
+    namesById.get(speciesId)[code] = name;
+  });
+  const typeLabels = {};
+  (await typesResponse.text()).trim().split(/\r?\n/).slice(1).forEach(line => {
+    const [typeIdValue, languageIdValue, name] = parseCsvRow(line); const type = TYPE_NAMES[Number(typeIdValue)]; const code = languageById.get(Number(languageIdValue));
+    if (!type || !code || !name) return;
+    if (!typeLabels[code]) typeLabels[code] = {};
+    typeLabels[code][type] = name;
+  });
+  return { namesById, typeLabels };
+}
+
 async function loadPokemon() {
-  const cached = localStorage.getItem('pokerecall-species-v2');
+  const cached = localStorage.getItem('whodatpoke-species-v3');
   if (cached) {
-    try { const parsed = JSON.parse(cached); if (parsed.length >= 1025 && parsed.some(p => p.types?.length)) return parsed; } catch (_) { /* refresh */ }
+    try {
+      const parsed = JSON.parse(cached);
+      if (parsed.pokemon?.length >= 1025 && parsed.pokemon.some(p => p.types?.length) && parsed.pokemon.some(p => p.names?.fr)) {
+        state.typeLabels = parsed.typeLabels || {}; return parsed.pokemon;
+      }
+    } catch (_) { /* refresh */ }
   }
   let basePokemon = null;
-  const oldCache = localStorage.getItem('pokerecall-species-v1');
+  const oldCache = localStorage.getItem('pokerecall-species-v2') || localStorage.getItem('pokerecall-species-v1');
   if (oldCache) {
     try { const parsed = JSON.parse(oldCache); if (parsed.length >= 1025) basePokemon = parsed; } catch (_) { /* fetch below */ }
   }
@@ -171,9 +225,12 @@ async function loadPokemon() {
       return { id: match ? Number(match[1]) : index + 1, name: item.name };
     }).sort((a, b) => a.id - b.id);
   });
-  const [pokemon, typeMap] = await Promise.all([speciesPromise, fetchTypes().catch(() => new Map())]);
-  const enriched = pokemon.map(p => ({ id: p.id, name: p.name, types: typeMap.get(p.id)?.filter(Boolean) || p.types || [] }));
-  localStorage.setItem('pokerecall-species-v2', JSON.stringify(enriched));
+  const [pokemon, typeMap, localized] = await Promise.all([
+    speciesPromise, fetchTypes().catch(() => new Map()), fetchLocalizations().catch(() => ({ namesById: new Map(), typeLabels: {} })),
+  ]);
+  state.typeLabels = localized.typeLabels;
+  const enriched = pokemon.map(p => ({ id: p.id, name: p.name, names: { en: displayName(p.name), ...(localized.namesById.get(p.id) || {}) }, types: typeMap.get(p.id)?.filter(Boolean) || p.types || [] }));
+  localStorage.setItem('whodatpoke-species-v3', JSON.stringify({ pokemon: enriched, typeLabels: state.typeLabels }));
   return enriched;
 }
 
@@ -184,7 +241,7 @@ function selectMode(mode) {
     button.classList.toggle('selected', selected);
     button.setAttribute('aria-checked', selected);
   });
-  els.modeDescription.textContent = MODE_COPY[mode].description;
+  els.modeDescription.textContent = modeCopy(mode).description;
 }
 
 function setModeLayouts() {
@@ -200,7 +257,7 @@ async function startGame(generationValue) {
   try {
     if (!state.allPokemon.length) state.allPokemon = await loadPokemon();
   } catch (_) {
-    showToast('Could not reach the Pokédex. Check your connection and try again.');
+    showToast(t('networkError'));
     setLoadingGeneration(generationValue, false);
     return;
   }
@@ -209,7 +266,7 @@ async function startGame(generationValue) {
   state.queue = shuffle(state.pool); state.current = null;
   state.completed = 0; state.correct = 0; state.attempts = 0; state.streak = 0; state.bestStreak = 0; state.locked = false;
   state.completedIds = new Set(); state.skippedIds = new Set(); state.retryingSkipped = false;
-  els.sessionGeneration.textContent = generation ? `Generation ${generation.roman} · ${generation.region}` : 'All generations';
+  els.sessionGeneration.textContent = generation ? `${t('generation')} ${generation.roman} · ${generation.region}` : t('allGenerations');
   els.gameModeSelect.value = state.mode;
   els.setupScreen.classList.remove('active'); els.gameScreen.classList.add('active'); els.quitButton.classList.remove('hidden');
   setModeLayouts(); window.scrollTo({ top: 0, behavior: 'smooth' }); updateStats();
@@ -219,7 +276,7 @@ async function startGame(generationValue) {
 function setLoadingGeneration(value, loading) {
   const button = document.querySelector(`[data-generation="${value}"]`);
   if (!button) return;
-  if (loading) { button.dataset.original = button.innerHTML; button.disabled = true; button.innerHTML = '<span class="roman">···</span><div><h3>Opening the Pokédex</h3><p>Just a moment</p></div>'; }
+  if (loading) { button.dataset.original = button.innerHTML; button.disabled = true; button.innerHTML = `<span class="roman">···</span><div><h3>${t('openingDex')}</h3><p>${t('justMoment')}</p></div>`; }
   else if (button.dataset.original) { button.innerHTML = button.dataset.original; button.disabled = false; delete button.dataset.original; }
 }
 
@@ -227,7 +284,7 @@ function updateSkipControls() {
   const count = state.skippedIds.size;
   els.skippedCount.textContent = count;
   els.retrySkippedButton.classList.toggle('hidden', !count || !(state.mode === 'classic' || state.mode === 'choice'));
-  els.retrySkippedButton.setAttribute('aria-label', `Retry ${count} skipped Pokémon`);
+  els.retrySkippedButton.setAttribute('aria-label', t('retryAria', { count }));
 }
 
 function updateStats() {
@@ -239,13 +296,13 @@ function updateStats() {
 }
 
 function switchGameMode(mode) {
-  if (!MODE_COPY[mode] || mode === state.mode) return;
+  if (!MODE_KEYS[mode] || mode === state.mode) return;
   clearTimeout(state.autoTimer); clearTimeout(state.questionTimer);
   state.mode = mode; selectMode(mode); els.gameModeSelect.value = mode; setModeLayouts();
   state.queue = shuffle(state.pool.filter(p => !state.completedIds.has(p.id))); state.current = null; state.locked = false;
   if (isBoardMode()) { renderRecallBoard(); setTimeout(() => els.recallInput.focus(), 100); } else nextQuestion();
   updateSkipControls();
-  showToast(`${MODE_COPY[mode].label} on · ${state.completed}/${state.pool.length} progress kept`);
+  showToast(t('modeKept', { mode: modeCopy(mode).label, done: state.completed, total: state.pool.length }));
 }
 
 function refillQueueIfNeeded() {
@@ -257,7 +314,7 @@ function refillQueueIfNeeded() {
   state.queue = [...shuffle(skipped), ...shuffle(other)];
   if (skipped.length) {
     state.retryingSkipped = true;
-    showToast(`Back to your ${skipped.length} skipped Pokémon`);
+    showToast(t('backSkipped', { count: skipped.length }));
   }
   return true;
 }
@@ -272,10 +329,10 @@ function nextQuestion() {
 
 function renderClassicQuestion() {
   els.answerInput.value = ''; els.answerInput.disabled = false;
-  els.answerFeedback.textContent = state.mode === 'classic' ? 'Answers check automatically as you type' : 'Choose one answer';
+  els.answerFeedback.textContent = state.mode === 'classic' ? t('autoCheck') : t('chooseOne');
   els.answerFeedback.className = 'answer-feedback'; els.classicHint.classList.add('hidden'); els.classicHint.textContent = '';
   els.revealName.classList.remove('visible'); els.pokemonImage.classList.remove('answer-reveal', 'loaded');
-  els.dexNumber.textContent = padId(state.current.id); els.typeBadges.innerHTML = typeBadgesMarkup(state.current); els.pokemonImage.alt = 'Mystery Pokémon';
+  els.dexNumber.textContent = padId(state.current.id); els.typeBadges.innerHTML = typeBadgesMarkup(state.current); els.pokemonImage.alt = t('mysteryPokemon');
   els.imageLoader.classList.add('active');
   els.pokemonImage.onerror = () => { if (!els.pokemonImage.src.includes('/sprites/pokemon/')) els.pokemonImage.src = spriteUrl(state.current.id); else els.imageLoader.classList.remove('active'); };
   els.pokemonImage.onload = () => { els.imageLoader.classList.remove('active'); els.pokemonImage.classList.add('loaded'); };
@@ -288,18 +345,18 @@ function renderClassicQuestion() {
 function renderChoices() {
   const distractors = shuffle(state.pool.filter(p => p.id !== state.current.id)).slice(0, 3);
   clearTransientFocus();
-  els.choiceGrid.innerHTML = shuffle([state.current, ...distractors]).map(p => `<button class="choice-button" type="button" data-id="${p.id}">${displayName(p.name)}</button>`).join('');
+  els.choiceGrid.innerHTML = shuffle([state.current, ...distractors]).map(p => `<button class="choice-button" type="button" data-id="${p.id}">${localizedName(p)}</button>`).join('');
 }
 
 function submitTypedAnswer(event) {
   event.preventDefault();
   if (state.locked) return;
   const value = els.answerInput.value.trim();
-  if (!value) { els.answerFeedback.textContent = 'Type a name first'; els.answerFeedback.className = 'answer-feedback incorrect'; return; }
+  if (!value) { els.answerFeedback.textContent = t('typeFirst'); els.answerFeedback.className = 'answer-feedback incorrect'; return; }
   const match = findSmartMatch(value, state.pool);
   if (match?.id === state.current.id) { state.attempts += 1; handleCorrect(); return; }
   state.attempts += 1; state.streak = 0; updateStats(); playTone('wrong');
-  els.answerFeedback.textContent = 'Not quite—keep trying'; els.answerFeedback.className = 'answer-feedback incorrect';
+  els.answerFeedback.textContent = t('notQuite'); els.answerFeedback.className = 'answer-feedback incorrect';
   els.answerInput.select(); els.answerForm.classList.add('shake'); setTimeout(() => els.answerForm.classList.remove('shake'), 350);
 }
 
@@ -320,7 +377,7 @@ function chooseAnswer(button) {
   if (Number(button.dataset.id) === state.current.id) { button.classList.add('correct'); button.blur(); handleCorrect(); }
   else {
     state.streak = 0; updateStats(); playTone('wrong'); button.classList.add('wrong'); button.disabled = true;
-    els.answerFeedback.textContent = 'Not that one—try again'; els.answerFeedback.className = 'answer-feedback incorrect';
+    els.answerFeedback.textContent = t('wrongChoice'); els.answerFeedback.className = 'answer-feedback incorrect';
     button.blur();
   }
 }
@@ -334,8 +391,8 @@ function handleCorrect() {
   clearTimeout(state.autoTimer); state.locked = true; state.completedIds.add(state.current.id); state.skippedIds.delete(state.current.id);
   state.completed = state.completedIds.size; state.correct += 1; state.streak += 1; state.bestStreak = Math.max(state.bestStreak, state.streak);
   updateStats(); playTone('correct');
-  els.answerInput.disabled = true; els.answerFeedback.textContent = 'Correct — nicely done'; els.answerFeedback.className = 'answer-feedback correct';
-  els.revealName.textContent = displayName(state.current.name); els.revealName.classList.add('visible'); els.pokemonImage.alt = displayName(state.current.name); els.pokemonImage.classList.add('answer-reveal');
+  els.answerInput.disabled = true; els.answerFeedback.textContent = t('correctDone'); els.answerFeedback.className = 'answer-feedback correct';
+  els.revealName.textContent = localizedName(state.current); els.revealName.classList.add('visible'); els.pokemonImage.alt = localizedName(state.current); els.pokemonImage.classList.add('answer-reveal');
   if (state.mode === 'choice') els.choiceGrid.querySelectorAll('button').forEach(button => { button.disabled = true; if (Number(button.dataset.id) === state.current.id) button.classList.add('correct'); });
   state.questionTimer = setTimeout(nextQuestion, 1050);
 }
@@ -343,8 +400,8 @@ function handleCorrect() {
 function skipQuestion() {
   if (state.locked || !state.current) return;
   clearTimeout(state.autoTimer); state.locked = true; state.skippedIds.add(state.current.id); state.attempts += 1; state.streak = 0; updateStats(); playTone('wrong');
-  els.revealName.textContent = displayName(state.current.name); els.revealName.classList.add('visible'); els.pokemonImage.alt = displayName(state.current.name);
-  els.answerFeedback.textContent = `${displayName(state.current.name)} banked for later`; els.answerFeedback.className = 'answer-feedback incorrect';
+  els.revealName.textContent = localizedName(state.current); els.revealName.classList.add('visible'); els.pokemonImage.alt = localizedName(state.current);
+  els.answerFeedback.textContent = t('banked', { name: localizedName(state.current) }); els.answerFeedback.className = 'answer-feedback incorrect';
   if (state.mode === 'choice') els.choiceGrid.querySelectorAll('button').forEach(button => { button.disabled = true; if (Number(button.dataset.id) === state.current.id) button.classList.add('correct'); });
   state.questionTimer = setTimeout(nextQuestion, 1050);
 }
@@ -356,7 +413,7 @@ function retrySkipped() {
   const currentReturn = state.current && !state.completedIds.has(state.current.id) && !state.skippedIds.has(state.current.id) ? [state.current] : [];
   const remaining = state.queue.filter(p => !state.completedIds.has(p.id) && !state.skippedIds.has(p.id) && p.id !== state.current?.id);
   state.queue = [...bank, ...currentReturn, ...remaining]; state.current = null; state.locked = false; state.retryingSkipped = true;
-  showToast(`Retrying ${bank.length} skipped Pokémon now`); nextQuestion();
+  showToast(t('retrying', { count: bank.length })); nextQuestion();
 }
 
 function revealClassicHint() {
@@ -369,8 +426,8 @@ function renderFlashcard() {
   state.flashcardFlipped = false; els.flashcardButton.classList.remove('flipped'); els.flashcardButton.setAttribute('aria-pressed', 'false');
   els.flashcardDex.textContent = padId(pokemon.id); els.flashcardFrontTypes.innerHTML = typeBadgesMarkup(pokemon); els.flashcardBackTypes.innerHTML = typeBadgesMarkup(pokemon);
   els.flashcardFrontImage.src = artworkUrl(pokemon.id); els.flashcardBackImage.src = artworkUrl(pokemon.id);
-  els.flashcardFrontImage.alt = `Artwork clue for ${padId(pokemon.id)}`; els.flashcardBackImage.alt = displayName(pokemon.name);
-  els.flashcardName.textContent = displayName(pokemon.name); els.flashcardName.style.setProperty('--name-color-a', colorA); els.flashcardName.style.setProperty('--name-color-b', colorB);
+  els.flashcardFrontImage.alt = t('artworkClue', { number: padId(pokemon.id) }); els.flashcardBackImage.alt = localizedName(pokemon);
+  els.flashcardName.textContent = localizedName(pokemon); els.flashcardName.style.setProperty('--name-color-a', colorA); els.flashcardName.style.setProperty('--name-color-b', colorB);
   els.flashcardName.classList.toggle('dual-type-name', types.length > 1);
   els.flashcardHint.textContent = ''; els.flashcardHint.classList.add('hidden');
 }
@@ -383,7 +440,7 @@ function flipFlashcard() {
 function studyFlashcardAgain() {
   if (!state.current || state.locked) return;
   state.locked = true; state.attempts += 1; state.streak = 0; state.queue.push(state.current); updateStats();
-  showToast(`${displayName(state.current.name)} moved to the end of your study stack`); state.questionTimer = setTimeout(nextQuestion, 350);
+  showToast(t('movedStack', { name: localizedName(state.current) })); state.questionTimer = setTimeout(nextQuestion, 350);
 }
 
 function learnFlashcard() {
@@ -401,21 +458,21 @@ function revealFlashcardHint() {
 function renderRecallBoard() {
   const showClues = state.mode === 'image-recall';
   els.recallGrid.classList.toggle('show-clues', showClues);
-  els.recallKicker.textContent = showClues ? 'Every image is a clue' : 'No clues this time';
-  els.recallTitle.textContent = showClues ? 'Name what you see.' : 'Recall them from memory.';
-  els.recallDescription.textContent = showClues ? 'Type any visible Pokémon. Correct names lock in and reveal their labels.' : 'Type any Pokémon from this generation. Each correct name reveals a tile.';
+  els.recallKicker.textContent = showClues ? t('everyImage') : t('noClues');
+  els.recallTitle.textContent = showClues ? t('imageTitle') : t('recallTitle');
+  els.recallDescription.textContent = showClues ? t('imageBody') : t('recallBody');
   els.recallGrid.innerHTML = state.pool.map(p => {
     const revealed = state.completedIds.has(p.id); const showTypes = showClues || revealed;
     return `<div class="recall-card${revealed ? ' revealed' : ''}" id="recall-${p.id}">
       <small>${padId(p.id)}</small>
       ${showTypes ? `<span class="type-badges tile-types">${typeBadgesMarkup(p, true)}</span>` : ''}
-      <button class="tile-hint-button" type="button" data-hint-id="${p.id}" aria-label="Hint for Pokémon ${padId(p.id)}">?</button>
+      <button class="tile-hint-button" type="button" data-hint-id="${p.id}" aria-label="${t('hintAria', { number: padId(p.id) })}">?</button>
       <span class="tile-hint-bubble" role="status">${hintFor(p)}</span>
-      <img src="${spriteUrl(p.id)}" alt="${revealed || showClues ? displayName(p.name) : 'Hidden Pokémon'}" loading="lazy" draggable="false">
-      <span class="recall-name"><svg class="tile-check" viewBox="0 0 18 18" aria-hidden="true"><path d="m4.1 9.2 3 3.1 6.8-7"/></svg><span class="recall-name-text">${displayName(p.name)}</span></span>
+      <img src="${spriteUrl(p.id)}" alt="${revealed || showClues ? localizedName(p) : t('hiddenPokemon')}" loading="lazy" draggable="false">
+      <span class="recall-name"><svg class="tile-check" viewBox="0 0 18 18" aria-hidden="true"><path d="m4.1 9.2 3 3.1 6.8-7"/></svg><span class="recall-name-text">${localizedName(p)}</span></span>
     </div>`;
   }).join('');
-  els.recallInput.value = ''; els.recallFeedback.textContent = 'Names can be entered in any order'; els.recallFeedback.className = 'answer-feedback';
+  els.recallInput.value = ''; els.recallFeedback.textContent = t('namesAnyOrder'); els.recallFeedback.className = 'answer-feedback';
 }
 
 function toggleTileHint(button) {
@@ -429,19 +486,19 @@ function acceptRecallValue(showError = false) {
   if (!value) return false;
   const pokemon = findSmartMatch(value, state.pool);
   if (!pokemon) {
-    if (showError) { state.attempts += 1; state.streak = 0; updateStats(); playTone('wrong'); els.recallFeedback.textContent = 'That name isn’t in this Pokédex'; els.recallFeedback.className = 'answer-feedback incorrect'; els.recallInput.select(); }
+    if (showError) { state.attempts += 1; state.streak = 0; updateStats(); playTone('wrong'); els.recallFeedback.textContent = t('notInDex'); els.recallFeedback.className = 'answer-feedback incorrect'; els.recallInput.select(); }
     return false;
   }
   if (state.completedIds.has(pokemon.id)) {
-    if (showError) { els.recallFeedback.textContent = `${displayName(pokemon.name)} is already complete`; els.recallFeedback.className = 'answer-feedback incorrect'; els.recallInput.select(); }
+    if (showError) { els.recallFeedback.textContent = t('alreadyComplete', { name: localizedName(pokemon) }); els.recallFeedback.className = 'answer-feedback incorrect'; els.recallInput.select(); }
     return false;
   }
   clearTimeout(state.autoTimer); state.completedIds.add(pokemon.id); state.skippedIds.delete(pokemon.id); state.completed = state.completedIds.size;
   state.attempts += 1; state.correct += 1; state.streak += 1; state.bestStreak = Math.max(state.bestStreak, state.streak); updateStats(); playTone('correct');
-  const card = document.querySelector(`#recall-${pokemon.id}`); card.classList.add('revealed', 'just-revealed'); card.querySelector('img').alt = displayName(pokemon.name);
+  const card = document.querySelector(`#recall-${pokemon.id}`); card.classList.add('revealed', 'just-revealed'); card.querySelector('img').alt = localizedName(pokemon);
   if (!card.querySelector('.tile-types')) card.insertAdjacentHTML('afterbegin', `<span class="type-badges tile-types">${typeBadgesMarkup(pokemon, true)}</span>`);
   setTimeout(() => card.classList.remove('just-revealed'), 650);
-  els.recallFeedback.textContent = `${displayName(pokemon.name)} revealed`; els.recallFeedback.className = 'answer-feedback correct'; els.recallInput.value = '';
+  els.recallFeedback.textContent = t('revealed', { name: localizedName(pokemon) }); els.recallFeedback.className = 'answer-feedback correct'; els.recallInput.value = '';
   if (state.completed === state.pool.length) setTimeout(finishGame, 700);
   return true;
 }
@@ -451,7 +508,7 @@ function autoCheckRecall() { clearTimeout(state.autoTimer); state.autoTimer = se
 
 function finishGame() {
   const accuracy = state.attempts ? Math.round((state.correct / state.attempts) * 100) : 0;
-  els.resultSummary.textContent = isBoardMode() ? `You recalled all ${state.pool.length} Pokémon.` : isFlashcardMode() ? `You learned all ${state.pool.length} Pokémon in this stack.` : `You completed a ${state.pool.length}-Pokémon run, including every skip.`;
+  els.resultSummary.textContent = t(isBoardMode() ? 'boardResult' : isFlashcardMode() ? 'flashResult' : 'runResult', { count: state.pool.length });
   els.resultScore.textContent = state.correct; els.resultAccuracy.textContent = `${accuracy}%`; els.resultBestStreak.textContent = state.bestStreak;
   if (!els.resultsDialog.open) els.resultsDialog.showModal(); playTone('finish');
 }
@@ -480,8 +537,41 @@ function playTone(type) {
   } catch (_) { /* audio is optional */ }
 }
 
+function applyLanguage(language, announce = false) {
+  const nextLanguage = LANGUAGES[language] ? language : 'en';
+  state.language = nextLanguage; localStorage.setItem('whodatpoke-language', nextLanguage);
+  document.documentElement.lang = LANGUAGES[nextLanguage].html;
+  els.languageSelect.value = nextLanguage;
+  document.querySelector('#languageShort').textContent = LANGUAGES[nextLanguage].short;
+  els.languageSelect.setAttribute('aria-label', t('language'));
+  els.languageSelect.closest('.language-picker').title = t('language');
+  document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = t(element.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(element => { element.placeholder = t(element.dataset.i18nPlaceholder); });
+  document.querySelectorAll('[data-i18n-aria]').forEach(element => { element.setAttribute('aria-label', t(element.dataset.i18nAria)); });
+  els.modeDescription.textContent = modeCopy(state.mode).description;
+  renderGenerations();
+  if (state.generation || state.pool.length) els.sessionGeneration.textContent = state.generation ? `${t('generation')} ${state.generation.roman} · ${state.generation.region}` : t('allGenerations');
+  if (els.gameScreen.classList.contains('active')) {
+    if (isBoardMode()) {
+      const pending = els.recallInput.value; renderRecallBoard(); els.recallInput.value = pending;
+    } else if (state.current && isFlashcardMode()) {
+      els.flashcardFrontTypes.innerHTML = typeBadgesMarkup(state.current); els.flashcardBackTypes.innerHTML = typeBadgesMarkup(state.current);
+      els.flashcardName.textContent = localizedName(state.current); els.flashcardBackImage.alt = localizedName(state.current);
+      if (!els.flashcardHint.classList.contains('hidden')) els.flashcardHint.textContent = hintFor(state.current);
+    } else if (state.current) {
+      els.typeBadges.innerHTML = typeBadgesMarkup(state.current);
+      els.choiceGrid.querySelectorAll('[data-id]').forEach(button => { const pokemon = state.pool.find(item => item.id === Number(button.dataset.id)); if (pokemon) button.textContent = localizedName(pokemon); });
+      if (els.revealName.classList.contains('visible')) { els.revealName.textContent = localizedName(state.current); els.pokemonImage.alt = localizedName(state.current); }
+      if (!els.classicHint.classList.contains('hidden')) els.classicHint.textContent = hintFor(state.current);
+      if (els.answerFeedback.className === 'answer-feedback') els.answerFeedback.textContent = state.mode === 'classic' ? t('autoCheck') : t('chooseOne');
+    }
+  }
+  updateSkipControls();
+  if (announce) showToast(t('languageChanged', { language: LANGUAGES[nextLanguage].label }));
+}
+
 function setTheme(theme) {
-  document.documentElement.dataset.theme = theme; localStorage.setItem('pokerecall-theme', theme);
+  document.documentElement.dataset.theme = theme; localStorage.setItem('whodatpoke-theme', theme);
   const lightNext = theme === 'dark'; els.themeButton.setAttribute('aria-label', lightNext ? 'Switch to light theme' : 'Switch to dark theme'); els.themeButton.title = lightNext ? 'Switch to light theme' : 'Switch to dark theme';
 }
 
@@ -498,7 +588,8 @@ els.brandButton.addEventListener('click', returnHome); els.quitButton.addEventLi
 els.playAgainButton.addEventListener('click', () => { els.resultsDialog.close(); startGame(state.generation ? state.generation.id : 'all'); }); els.changeSetupButton.addEventListener('click', returnHome);
 els.soundButton.addEventListener('click', () => { state.sound = !state.sound; els.soundButton.classList.toggle('muted', !state.sound); els.soundButton.title = state.sound ? 'Sound on' : 'Sound off'; els.soundButton.setAttribute('aria-label', state.sound ? 'Turn sound off' : 'Turn sound on'); });
 els.themeButton.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+els.languageSelect.addEventListener('change', event => applyLanguage(event.target.value, true));
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && els.gameScreen.classList.contains('active') && !els.resultsDialog.open) returnHome(); });
 
-setTheme(localStorage.getItem('pokerecall-theme') || 'dark');
-renderGenerations();
+setTheme(localStorage.getItem('whodatpoke-theme') || localStorage.getItem('pokerecall-theme') || 'dark');
+applyLanguage(state.language);

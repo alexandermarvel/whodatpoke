@@ -8,23 +8,23 @@
       content="Learn all 1,025 Pokémon names with free quizzes, picture boards, flashcards, hints, and generation-by-generation practice."
     />
     <meta name="keywords" content="Pokémon quiz, Pokémon names, learn Pokémon, Pokédex quiz, Pokémon flashcards, name that Pokémon" />
-    <meta name="author" content="PokéRecall" />
+    <meta name="author" content="Who Dat Poké" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#080c16" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="PokéRecall" />
-    <meta property="og:title" content="PokéRecall — Learn Every Pokémon Name" />
+    <meta property="og:site_name" content="Who Dat Poké" />
+    <meta property="og:title" content="Who Dat Poké — Learn Every Pokémon Name" />
     <meta property="og:description" content="Free Pokémon name quizzes and flashcards covering all nine generations and 1,025 Pokémon." />
     <meta property="og:url" content="https://temporary-turbo-beryl-8dqsezt.vercel.app/" />
     <meta property="og:image" content="https://temporary-turbo-beryl-8dqsezt.vercel.app/social-preview.png" />
     <meta property="og:image:width" content="1800" />
     <meta property="og:image:height" content="900" />
-    <meta property="og:image:alt" content="PokéRecall — Learn every Pokémon name" />
+    <meta property="og:image:alt" content="Who Dat Poké — Learn every Pokémon name" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="PokéRecall — Learn Every Pokémon Name" />
+    <meta name="twitter:title" content="Who Dat Poké — Learn Every Pokémon Name" />
     <meta name="twitter:description" content="Free Pokémon name quizzes and flashcards across every generation." />
     <meta name="twitter:image" content="https://temporary-turbo-beryl-8dqsezt.vercel.app/social-preview.png" />
-    <title>Pokémon Name Quiz & Flashcards — PokéRecall</title>
+    <title>Pokémon Name Quiz & Flashcards — Who Dat Poké</title>
     <link rel="canonical" href="https://temporary-turbo-beryl-8dqsezt.vercel.app/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
     <link rel="manifest" href="/site.webmanifest" />
@@ -39,13 +39,13 @@
             "@type": "WebSite",
             "@id": "https://temporary-turbo-beryl-8dqsezt.vercel.app/#website",
             "url": "https://temporary-turbo-beryl-8dqsezt.vercel.app/",
-            "name": "PokéRecall",
+            "name": "Who Dat Poké",
             "description": "A free game for learning all 1,025 Pokémon names."
           },
           {
             "@type": "WebApplication",
             "@id": "https://temporary-turbo-beryl-8dqsezt.vercel.app/#app",
-            "name": "PokéRecall",
+            "name": "Who Dat Poké",
             "url": "https://temporary-turbo-beryl-8dqsezt.vercel.app/",
             "description": "Learn Pokémon names with typing quizzes, multiple choice, picture boards, hard mode, and flashcards.",
             "applicationCategory": "EducationalApplication",
@@ -74,9 +74,9 @@
     <div class="ambient ambient-two" aria-hidden="true"></div>
 
     <header class="site-header">
-      <button class="brand" id="brandButton" type="button" aria-label="Back to home">
+      <button class="brand" id="brandButton" type="button" aria-label="Back to home" data-i18n-aria="backHome">
         <span class="brand-mark" aria-hidden="true"><span></span></span>
-        <span>PokéRecall</span>
+        <span>Who Dat Poké</span>
       </button>
       <div class="header-actions">
         <button class="icon-button" id="themeButton" type="button" aria-label="Switch to light theme" title="Switch theme">
@@ -86,56 +86,64 @@
         <button class="icon-button" id="soundButton" type="button" aria-label="Turn sound off" title="Sound on">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6.8 8.5H3v7h3.8L11 19V5Zm4.5 3.3a5 5 0 0 1 0 7.4m2.8-10.2a9 9 0 0 1 0 13"/></svg>
         </button>
-        <button class="text-button hidden" id="quitButton" type="button">End session</button>
+        <label class="language-picker" title="Language">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.5 4.1 5.5 4.1 9S14.7 18.5 12 21M12 3C9.3 5.5 7.9 8.5 7.9 12s1.4 6.5 4.1 9"/></svg>
+          <span id="languageShort">EN</span>
+          <select id="languageSelect" aria-label="Language">
+            <option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt-BR">Português</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option>
+          </select>
+          <svg class="language-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>
+        </label>
+        <button class="text-button hidden" id="quitButton" type="button" data-i18n="endSession">End session</button>
       </div>
     </header>
 
     <main>
       <section class="screen setup-screen active" id="setupScreen" aria-labelledby="setupTitle">
         <div class="hero">
-          <div class="eyebrow"><span></span> The name-learning game</div>
-          <h1 id="setupTitle">Know them all.<br /><em>One name at a time.</em></h1>
-          <p>Choose a generation, pick your challenge, and turn every silhouette into a name you know.</p>
+          <div class="eyebrow"><span></span><b data-i18n="eyebrow">The name-learning game</b></div>
+          <h1 id="setupTitle"><span data-i18n="heroLead">Know them all.</span><br /><em data-i18n="heroAccent">One name at a time.</em></h1>
+          <p data-i18n="heroBody">Choose a generation, pick your challenge, and turn every silhouette into a name you know.</p>
         </div>
 
         <div class="setup-section mode-section">
           <div class="section-heading">
             <div>
               <span class="step-number">01</span>
-              <h2>Choose your mode</h2>
+              <h2 data-i18n="chooseMode">Choose your mode</h2>
             </div>
             <p id="modeDescription">See the artwork and type the Pokémon's name.</p>
           </div>
           <div class="mode-picker" role="radiogroup" aria-label="Quiz mode">
             <button class="mode-option selected" type="button" role="radio" aria-checked="true" data-mode="classic">
               <span class="mode-icon type-icon" aria-hidden="true">Aa</span>
-              <span><strong>Type it</strong><small>See it. Name it.</small></span>
+              <span><strong data-i18n="classic">Type it</strong><small data-i18n="classicSmall">See it. Name it.</small></span>
               <span class="radio-dot"></span>
             </button>
             <button class="mode-option" type="button" role="radio" aria-checked="false" data-mode="choice">
               <span class="mode-icon choice-icon" aria-hidden="true">
                 <i></i><i></i><i></i>
               </span>
-              <span><strong>Multiple choice</strong><small>Pick from four.</small></span>
+              <span><strong data-i18n="choice">Multiple choice</strong><small data-i18n="choiceSmall">Pick from four.</small></span>
               <span class="radio-dot"></span>
             </button>
             <button class="mode-option" type="button" role="radio" aria-checked="false" data-mode="recall">
               <span class="mode-icon recall-icon" aria-hidden="true">?</span>
-              <span><strong>Hard mode</strong><small>Recall without clues.</small></span>
+              <span><strong data-i18n="recall">Hard mode</strong><small data-i18n="recallSmall">Recall without clues.</small></span>
               <span class="radio-dot"></span>
             </button>
             <button class="mode-option" type="button" role="radio" aria-checked="false" data-mode="image-recall">
               <span class="mode-icon image-recall-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M4 5.5h16v13H4zM7 15l3-3 2.5 2.5 2-2L18 16M15.5 9h.01"/></svg>
               </span>
-              <span><strong>Picture board</strong><small>See every clue.</small></span>
+              <span><strong data-i18n="imageRecall">Picture board</strong><small data-i18n="imageRecallSmall">See every clue.</small></span>
               <span class="radio-dot"></span>
             </button>
             <button class="mode-option" type="button" role="radio" aria-checked="false" data-mode="flashcard">
               <span class="mode-icon flashcard-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M5.5 4.5h11v14h-11zM9 8h4m-4 3h4M16.5 7.5h2v12h-10v-1"/></svg>
               </span>
-              <span><strong>Flashcards</strong><small>Flip. Learn. Repeat.</small></span>
+              <span><strong data-i18n="flashcard">Flashcards</strong><small data-i18n="flashcardSmall">Flip. Learn. Repeat.</small></span>
               <span class="radio-dot"></span>
             </button>
           </div>
@@ -145,23 +153,23 @@
           <div class="section-heading">
             <div>
               <span class="step-number">02</span>
-              <h2>Choose a generation</h2>
+              <h2 data-i18n="chooseGeneration">Choose a generation</h2>
             </div>
-            <p>Every Pokémon appears once per session.</p>
+            <p data-i18n="oncePerSession">Every Pokémon appears once per session.</p>
           </div>
           <div class="generation-grid" id="generationGrid"></div>
         </div>
         <section class="learn-section" aria-labelledby="learnTitle">
-          <span class="eyebrow"><span></span> Built for recognition and recall</span>
-          <h2 id="learnTitle">A Pokémon name quiz that grows with you.</h2>
-          <p>Practice Kanto through Paldea one generation at a time, or challenge the complete National Pokédex. PokéRecall combines image recognition, active recall, forgiving spelling, hints, and flashcards so you can learn at your own pace.</p>
+          <span class="eyebrow"><span></span><b data-i18n="learnEyebrow">Built for recognition and recall</b></span>
+          <h2 id="learnTitle" data-i18n="learnTitle">A Pokémon name quiz that grows with you.</h2>
+          <p data-i18n="learnBody">Practice Kanto through Paldea one generation at a time, or challenge the complete National Pokédex. Who Dat Poké combines image recognition, active recall, forgiving spelling, hints, and flashcards so you can learn at your own pace.</p>
           <div class="learn-points">
-            <article><strong>1,025</strong><span>Pokémon to learn</span></article>
-            <article><strong>5</strong><span>practice modes</span></article>
-            <article><strong>9</strong><span>generations</span></article>
+            <article><strong>1,025</strong><span data-i18n="pokemonToLearn">Pokémon to learn</span></article>
+            <article><strong>5</strong><span data-i18n="practiceModes">practice modes</span></article>
+            <article><strong>9</strong><span data-i18n="generations">generations</span></article>
           </div>
         </section>
-        <p class="data-credit">Pokémon data and artwork provided by <a href="https://pokeapi.co/" target="_blank" rel="noreferrer">PokéAPI</a>.</p>
+        <p class="data-credit"><span data-i18n="dataCredit">Pokémon data and artwork provided by</span> <a href="https://pokeapi.co/" target="_blank" rel="noreferrer">PokéAPI</a>.</p>
       </section>
 
       <section class="screen game-screen" id="gameScreen" aria-labelledby="gameTitle">
@@ -169,20 +177,20 @@
           <div class="session-labels">
             <span class="session-generation" id="sessionGeneration">Generation I</span>
             <label class="live-mode" title="Switch mode without losing progress">
-              <span class="sr-only">Current game mode</span>
+              <span class="sr-only" data-i18n="currentMode">Current game mode</span>
               <select id="gameModeSelect" aria-label="Switch game mode">
-                <option value="classic">Type it</option>
-                <option value="choice">Multiple choice</option>
-                <option value="recall">Hard mode</option>
-                <option value="image-recall">Picture board</option>
-                <option value="flashcard">Flashcards</option>
+                <option value="classic" data-i18n="classic">Type it</option>
+                <option value="choice" data-i18n="choice">Multiple choice</option>
+                <option value="recall" data-i18n="recall">Hard mode</option>
+                <option value="image-recall" data-i18n="imageRecall">Picture board</option>
+                <option value="flashcard" data-i18n="flashcard">Flashcards</option>
               </select>
               <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>
             </label>
           </div>
           <div class="game-stats">
-            <div><small>Progress</small><strong id="progressText">0 / 151</strong></div>
-            <div><small>Streak</small><strong id="streakText"><span>◆</span> 0</strong></div>
+            <div><small data-i18n="progress">Progress</small><strong id="progressText">0 / 151</strong></div>
+            <div><small data-i18n="streak">Streak</small><strong id="streakText"><span>◆</span> 0</strong></div>
           </div>
         </div>
         <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
@@ -198,12 +206,12 @@
           </div>
 
           <div class="answer-panel">
-            <span class="question-kicker" id="questionKicker">Who is this Pokémon?</span>
-            <h2 id="gameTitle">Name that Pokémon.</h2>
+            <span class="question-kicker" id="questionKicker" data-i18n="question">Who is this Pokémon?</span>
+            <h2 id="gameTitle" data-i18n="nameThatPokemon">Name that Pokémon.</h2>
             <form class="answer-form" id="answerForm" novalidate>
-              <label class="sr-only" for="answerInput">Pokémon name</label>
+              <label class="sr-only" for="answerInput" data-i18n="pokemonName">Pokémon name</label>
               <div class="answer-field">
-                <input id="answerInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Type a name…" />
+                <input id="answerInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Type a name…" data-i18n-placeholder="typeName" />
                 <button type="submit" aria-label="Submit answer">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 14 0m-5-5 5 5-5 5"/></svg>
                 </button>
@@ -213,18 +221,18 @@
             <p class="answer-feedback" id="answerFeedback" aria-live="polite">Answers check automatically as you type</p>
             <p class="hint-copy hidden" id="classicHint" aria-live="polite"></p>
             <div class="question-actions">
-              <button class="utility-button hint-button" id="classicHintButton" type="button"><span aria-hidden="true">?</span> Hint</button>
-              <button class="utility-button" id="skipButton" type="button">Skip for now <span aria-hidden="true">→</span></button>
-              <button class="utility-button retry-button hidden" id="retrySkippedButton" type="button">Retry skipped <strong id="skippedCount">0</strong></button>
+              <button class="utility-button hint-button" id="classicHintButton" type="button"><span aria-hidden="true">?</span> <span data-i18n="hint">Hint</span></button>
+              <button class="utility-button" id="skipButton" type="button"><span data-i18n="skipNow">Skip for now</span> <span aria-hidden="true">→</span></button>
+              <button class="utility-button retry-button hidden" id="retrySkippedButton" type="button"><span data-i18n="retrySkipped">Retry skipped</span> <strong id="skippedCount">0</strong></button>
             </div>
           </div>
         </div>
 
         <div class="flashcard-layout hidden" id="flashcardLayout">
           <div class="flashcard-heading">
-            <span class="question-kicker">Study at your pace</span>
-            <h2>Flip to learn the name.</h2>
-            <p>Tap the card or press Space. Mark it learned when the name sticks.</p>
+            <span class="question-kicker" data-i18n="studyKicker">Study at your pace</span>
+            <h2 data-i18n="flashTitle">Flip to learn the name.</h2>
+            <p data-i18n="flashBody">Tap the card or press Space. Mark it learned when the name sticks.</p>
           </div>
           <button class="flashcard" id="flashcardButton" type="button" aria-label="Flip flashcard" aria-pressed="false">
             <span class="flashcard-inner">
@@ -232,21 +240,21 @@
                 <span class="flashcard-dex" id="flashcardDex">#0001</span>
                 <span class="type-badges flashcard-types" id="flashcardFrontTypes"></span>
                 <img id="flashcardFrontImage" alt="Pokémon flashcard" draggable="false" />
-                <span class="flip-prompt">Tap to reveal <span aria-hidden="true">↻</span></span>
+                <span class="flip-prompt"><span data-i18n="tapReveal">Tap to reveal</span> <span aria-hidden="true">↻</span></span>
               </span>
               <span class="flashcard-face flashcard-back">
                 <span class="type-badges flashcard-types" id="flashcardBackTypes"></span>
                 <img id="flashcardBackImage" alt="" draggable="false" />
                 <strong class="flashcard-name" id="flashcardName">Pokémon</strong>
-                <span class="flip-prompt">Tap to see the front <span aria-hidden="true">↻</span></span>
+                <span class="flip-prompt"><span data-i18n="tapFront">Tap to see the front</span> <span aria-hidden="true">↻</span></span>
               </span>
             </span>
           </button>
           <p class="hint-copy flashcard-hint hidden" id="flashcardHint" aria-live="polite"></p>
           <div class="flashcard-actions">
-            <button class="utility-button hint-button" id="flashcardHintButton" type="button"><span aria-hidden="true">?</span> Hint</button>
-            <button class="secondary-button" id="flashcardAgainButton" type="button">Study again</button>
-            <button class="primary-button" id="flashcardGotItButton" type="button">Got it</button>
+            <button class="utility-button hint-button" id="flashcardHintButton" type="button"><span aria-hidden="true">?</span> <span data-i18n="hint">Hint</span></button>
+            <button class="secondary-button" id="flashcardAgainButton" type="button" data-i18n="studyAgain">Study again</button>
+            <button class="primary-button" id="flashcardGotItButton" type="button" data-i18n="gotIt">Got it</button>
           </div>
         </div>
 
@@ -258,9 +266,9 @@
               <p id="recallDescription">Type any Pokémon from this generation. Each correct name reveals a tile.</p>
             </div>
             <form class="recall-form" id="recallForm" novalidate>
-              <label class="sr-only" for="recallInput">Type any Pokémon name</label>
+              <label class="sr-only" for="recallInput" data-i18n="recallInput">Type any Pokémon name</label>
               <div class="answer-field">
-                <input id="recallInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Type any Pokémon…" />
+                <input id="recallInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Type any Pokémon…" data-i18n-placeholder="typeAny" />
                 <button type="submit" aria-label="Submit answer">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 14 0m-5-5 5 5-5 5"/></svg>
                 </button>
@@ -274,34 +282,35 @@
     </main>
 
     <footer class="site-footer">
-      <p>PokéRecall is an unofficial educational fan project and is not affiliated with Nintendo, Game Freak, Creatures, or The Pokémon Company.</p>
+      <p data-i18n="footer">Who Dat Poké is an unofficial educational fan project and is not affiliated with Nintendo, Game Freak, Creatures, or The Pokémon Company.</p>
       <nav aria-label="Legal and site information">
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
+        <a href="/privacy" data-i18n="privacy">Privacy</a>
+        <a href="/terms" data-i18n="terms">Terms</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
-    <noscript><p class="noscript-message">PokéRecall needs JavaScript enabled to run the quiz.</p></noscript>
+    <noscript><p class="noscript-message">Who Dat Poké needs JavaScript enabled to run the quiz.</p></noscript>
 
     <dialog class="results-dialog" id="resultsDialog">
       <div class="result-confetti" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
       <span class="result-badge" aria-hidden="true">★</span>
-      <p class="question-kicker">Session complete</p>
-      <h2>That was sharp.</h2>
+      <p class="question-kicker" data-i18n="sessionComplete">Session complete</p>
+      <h2 data-i18n="resultTitle">That was sharp.</h2>
       <p id="resultSummary">You named 151 Pokémon.</p>
       <div class="result-stats">
-        <div><strong id="resultScore">151</strong><small>Correct</small></div>
-        <div><strong id="resultAccuracy">100%</strong><small>Accuracy</small></div>
-        <div><strong id="resultBestStreak">12</strong><small>Best streak</small></div>
+        <div><strong id="resultScore">151</strong><small data-i18n="correctLabel">Correct</small></div>
+        <div><strong id="resultAccuracy">100%</strong><small data-i18n="accuracy">Accuracy</small></div>
+        <div><strong id="resultBestStreak">12</strong><small data-i18n="bestStreak">Best streak</small></div>
       </div>
       <div class="result-actions">
-        <button class="primary-button" id="playAgainButton" type="button">Play again</button>
-        <button class="secondary-button" id="changeSetupButton" type="button">Change setup</button>
+        <button class="primary-button" id="playAgainButton" type="button" data-i18n="playAgain">Play again</button>
+        <button class="secondary-button" id="changeSetupButton" type="button" data-i18n="changeSetup">Change setup</button>
       </div>
     </dialog>
 
+    <script src="i18n.js" defer></script>
     <script src="app.js" defer></script>
   </body>
 </html>

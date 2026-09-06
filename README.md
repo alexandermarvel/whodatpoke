@@ -1,4 +1,4 @@
-# PokéRecall
+# Who Dat Poké
 
 A clean, responsive Pokémon name-learning game covering all 1,025 Pokémon across Generations I–IX.
 
@@ -12,7 +12,7 @@ A clean, responsive Pokémon name-learning game covering all 1,025 Pokémon acro
 
 Every quiz mode includes hints, and Pokémon types appear as familiar colored badges. Type it and Multiple choice also include a skip bank: skipped Pokémon do not count as complete, can be retried immediately, and return automatically at the end of the run.
 
-You can switch modes at any point during a session without losing completed Pokémon, skipped Pokémon, score, or streak progress. The site starts in its starry dark theme and includes a persistent light-theme toggle.
+You can switch modes or languages at any point during a session without losing completed Pokémon, skipped Pokémon, score, or streak progress. The site supports official Pokémon names in English, German, French, Spanish, Italian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese, and Traditional Chinese. It starts in its starry dark theme and includes a persistent light-theme toggle.
 
 ## Run locally
 
