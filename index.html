@@ -5,27 +5,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Learn all 1,025 Pokémon names with free quizzes, picture boards, flashcards, hints, and generation-by-generation practice."
+      content="Learn all 1,025 Pokémon names with free quizzes, picture boards, flashcards, hints, and decks by generation, type, or collection."
     />
-    <meta name="keywords" content="Pokémon quiz, Pokémon names, learn Pokémon, Pokédex quiz, Pokémon flashcards, name that Pokémon" />
     <meta name="author" content="WhoDatPoke?" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#080c16" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WhoDatPoke?" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="WhoDatPoke? — Learn Every Pokémon Name" />
     <meta property="og:description" content="Free Pokémon name quizzes and flashcards covering all nine generations and 1,025 Pokémon." />
-    <meta property="og:url" content="https://temporary-turbo-beryl-8dqsezt.vercel.app/" />
-    <meta property="og:image" content="https://temporary-turbo-beryl-8dqsezt.vercel.app/social-preview.png" />
+    <meta property="og:url" content="https://whodatpoke.com/" />
+    <meta property="og:image" content="https://whodatpoke.com/social-preview.png" />
     <meta property="og:image:width" content="1800" />
     <meta property="og:image:height" content="900" />
     <meta property="og:image:alt" content="WhoDatPoke? — Learn every Pokémon name" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="WhoDatPoke? — Learn Every Pokémon Name" />
     <meta name="twitter:description" content="Free Pokémon name quizzes and flashcards across every generation." />
-    <meta name="twitter:image" content="https://temporary-turbo-beryl-8dqsezt.vercel.app/social-preview.png" />
+    <meta name="twitter:image" content="https://whodatpoke.com/social-preview.png" />
     <title>Pokémon Name Quiz & Flashcards — WhoDatPoke?</title>
-    <link rel="canonical" href="https://temporary-turbo-beryl-8dqsezt.vercel.app/" />
+    <link rel="canonical" href="https://whodatpoke.com/" />
+    <link rel="alternate" hreflang="en" href="https://whodatpoke.com/" />
+    <link rel="alternate" hreflang="de" href="https://de.whodatpoke.com/" />
+    <link rel="alternate" hreflang="fr" href="https://fr.whodatpoke.com/" />
+    <link rel="alternate" hreflang="es" href="https://es.whodatpoke.com/" />
+    <link rel="alternate" hreflang="it" href="https://it.whodatpoke.com/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://pt.whodatpoke.com/" />
+    <link rel="alternate" hreflang="ja" href="https://ja.whodatpoke.com/" />
+    <link rel="alternate" hreflang="ko" href="https://ko.whodatpoke.com/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://zh.whodatpoke.com/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://zh-hant.whodatpoke.com/" />
+    <link rel="alternate" hreflang="ru" href="https://ru.whodatpoke.com/" />
+    <link rel="alternate" hreflang="nl" href="https://nl.whodatpoke.com/" />
+    <link rel="alternate" hreflang="af" href="https://af.whodatpoke.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://whodatpoke.com/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://raw.githubusercontent.com" />
@@ -37,17 +51,18 @@
         "@graph": [
           {
             "@type": "WebSite",
-            "@id": "https://temporary-turbo-beryl-8dqsezt.vercel.app/#website",
-            "url": "https://temporary-turbo-beryl-8dqsezt.vercel.app/",
+            "@id": "https://whodatpoke.com/#website",
+            "url": "https://whodatpoke.com/",
             "name": "WhoDatPoke?",
-            "description": "A free game for learning all 1,025 Pokémon names."
+            "description": "A free game for learning all 1,025 Pokémon names.",
+            "inLanguage": ["en", "de", "fr", "es", "it", "pt-BR", "ja", "ko", "zh-Hans", "zh-Hant", "ru", "nl", "af"]
           },
           {
             "@type": "WebApplication",
-            "@id": "https://temporary-turbo-beryl-8dqsezt.vercel.app/#app",
+            "@id": "https://whodatpoke.com/#app",
             "name": "WhoDatPoke?",
-            "url": "https://temporary-turbo-beryl-8dqsezt.vercel.app/",
-            "description": "Learn Pokémon names with typing quizzes, multiple choice, picture boards, hard mode, and flashcards.",
+            "url": "https://whodatpoke.com/",
+            "description": "Learn Pokémon names with typing quizzes, multiple choice, picture boards, flashcards, and decks by generation, type, or collection.",
             "applicationCategory": "EducationalApplication",
             "operatingSystem": "Any",
             "browserRequirements": "Requires JavaScript and a modern web browser.",
@@ -59,6 +74,7 @@
             },
             "featureList": [
               "All 1,025 Pokémon across nine generations",
+              "Type, legendary, and cute Pokémon decks",
               "Typing and multiple-choice quizzes",
               "Picture board and hard recall modes",
               "Type-colored flashcards",
@@ -90,7 +106,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.5 4.1 5.5 4.1 9S14.7 18.5 12 21M12 3C9.3 5.5 7.9 8.5 7.9 12s1.4 6.5 4.1 9"/></svg>
           <span id="languageShort">EN</span>
           <select id="languageSelect" aria-label="Language">
-            <option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt-BR">Português</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option>
+            <option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt-BR">Português</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="ru">Русский</option><option value="nl">Nederlands</option><option value="af">Afrikaans</option>
           </select>
           <svg class="language-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>
         </label>
@@ -103,7 +119,7 @@
         <div class="hero">
           <div class="eyebrow"><span></span><b data-i18n="eyebrow">The name-learning game</b></div>
           <h1 id="setupTitle"><span data-i18n="heroLead">Know them all.</span><br /><em data-i18n="heroAccent">One name at a time.</em></h1>
-          <p data-i18n="heroBody">Choose a generation, pick your challenge, and turn every silhouette into a name you know.</p>
+          <p data-i18n="heroBody">Choose a Pokémon set, pick your challenge, and turn every silhouette into a name you know.</p>
         </div>
 
         <div class="setup-section mode-section">
@@ -153,16 +169,24 @@
           <div class="section-heading">
             <div>
               <span class="step-number">02</span>
-              <h2 data-i18n="chooseGeneration">Choose a generation</h2>
+              <h2 data-i18n="chooseDeck">Choose your Pokémon set</h2>
             </div>
             <p data-i18n="oncePerSession">Every Pokémon appears once per session.</p>
           </div>
-          <div class="generation-grid" id="generationGrid"></div>
+          <div class="deck-tabs" id="deckTabs" role="tablist" aria-label="Pokémon set">
+            <button class="deck-tab selected" type="button" role="tab" aria-selected="true" data-deck-view="generation" data-i18n="generationSets">Generations</button>
+            <button class="deck-tab" type="button" role="tab" aria-selected="false" data-deck-view="type" data-i18n="byType">By type</button>
+            <button class="deck-tab" type="button" role="tab" aria-selected="false" data-deck-view="collection" data-i18n="collections">Collections</button>
+          </div>
+          <p class="names-note hidden" id="namesNote" data-i18n="englishNamesNote">Pokémon names use their official English forms in this edition.</p>
+          <div class="deck-panel active" data-deck-panel="generation"><div class="generation-grid" id="generationGrid"></div></div>
+          <div class="deck-panel" data-deck-panel="type"><div class="type-grid" id="typeGrid"></div></div>
+          <div class="deck-panel" data-deck-panel="collection"><div class="collection-grid" id="collectionGrid"></div></div>
         </div>
         <section class="learn-section" aria-labelledby="learnTitle">
           <span class="eyebrow"><span></span><b data-i18n="learnEyebrow">Built for recognition and recall</b></span>
           <h2 id="learnTitle" data-i18n="learnTitle">A Pokémon name quiz that grows with you.</h2>
-          <p data-i18n="learnBody">Practice Kanto through Paldea one generation at a time, or challenge the complete National Pokédex. WhoDatPoke? combines image recognition, active recall, forgiving spelling, hints, and flashcards so you can learn at your own pace.</p>
+          <p data-i18n="learnBody">Practice by generation, type, or a special collection—or challenge the complete National Pokédex. WhoDatPoke? combines image recognition, active recall, forgiving spelling, hints, and flashcards so you can learn at your own pace.</p>
           <div class="learn-points">
             <article><strong>1,025</strong><span data-i18n="pokemonToLearn">Pokémon to learn</span></article>
             <article><strong>5</strong><span data-i18n="practiceModes">practice modes</span></article>
@@ -207,7 +231,7 @@
 
           <div class="answer-panel">
             <span class="question-kicker" id="questionKicker" data-i18n="question">Who is this Pokémon?</span>
-            <h2 id="gameTitle" data-i18n="nameThatPokemon">Name that Pokémon.</h2>
+            <h2 id="gameTitle" data-i18n="nameThatPokemon">Name that Pokémon!</h2>
             <form class="answer-form" id="answerForm" novalidate>
               <label class="sr-only" for="answerInput" data-i18n="pokemonName">Pokémon name</label>
               <div class="answer-field">
@@ -288,6 +312,9 @@
         <a href="/terms" data-i18n="terms">Terms</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
+      <nav class="footer-languages" aria-label="Language editions">
+        <a href="https://whodatpoke.com/" hreflang="en">EN</a><a href="https://de.whodatpoke.com/" hreflang="de">DE</a><a href="https://fr.whodatpoke.com/" hreflang="fr">FR</a><a href="https://es.whodatpoke.com/" hreflang="es">ES</a><a href="https://it.whodatpoke.com/" hreflang="it">IT</a><a href="https://pt.whodatpoke.com/" hreflang="pt-BR">PT</a><a href="https://ja.whodatpoke.com/" hreflang="ja">JA</a><a href="https://ko.whodatpoke.com/" hreflang="ko">KO</a><a href="https://zh.whodatpoke.com/" hreflang="zh-Hans">简</a><a href="https://zh-hant.whodatpoke.com/" hreflang="zh-Hant">繁</a><a href="https://ru.whodatpoke.com/" hreflang="ru">RU</a><a href="https://nl.whodatpoke.com/" hreflang="nl">NL</a><a href="https://af.whodatpoke.com/" hreflang="af">AF</a>
+      </nav>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -310,6 +337,7 @@
       </div>
     </dialog>
 
+    <script src="seo.js"></script>
     <script src="i18n.js" defer></script>
     <script src="app.js" defer></script>
   </body>

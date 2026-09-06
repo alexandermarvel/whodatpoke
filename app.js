@@ -35,23 +35,48 @@ const TYPE_NAMES = {
   10: 'fire', 11: 'water', 12: 'grass', 13: 'electric', 14: 'psychic', 15: 'ice', 16: 'dragon', 17: 'dark', 18: 'fairy',
 };
 
+const UI_TYPE_LABELS = {
+  ru: { normal:'обычный',fighting:'боевой',flying:'летающий',poison:'ядовитый',ground:'земляной',rock:'каменный',bug:'насекомый',ghost:'призрачный',steel:'стальной',fire:'огненный',water:'водный',grass:'травяной',electric:'электрический',psychic:'психический',ice:'ледяной',dragon:'драконий',dark:'тёмный',fairy:'волшебный' },
+  nl: { normal:'normaal',fighting:'vecht',flying:'vliegend',poison:'gif',ground:'grond',rock:'steen',bug:'insect',ghost:'geest',steel:'staal',fire:'vuur',water:'water',grass:'gras',electric:'elektrisch',psychic:'psychisch',ice:'ijs',dragon:'draak',dark:'duister',fairy:'fee' },
+  af: { normal:'normaal',fighting:'veg',flying:'vlieg',poison:'gif',ground:'grond',rock:'rots',bug:'insek',ghost:'spook',steel:'staal',fire:'vuur',water:'water',grass:'gras',electric:'elektries',psychic:'psigies',ice:'ys',dragon:'draak',dark:'donker',fairy:'feetjie' },
+};
+
 const TYPE_COLORS = {
   normal: '#9fa19f', fighting: '#ff8000', flying: '#81b9ef', poison: '#9141cb', ground: '#915121', rock: '#afa981',
   bug: '#91a119', ghost: '#704170', steel: '#60a1b8', fire: '#e62829', water: '#2980ef', grass: '#3fa129',
   electric: '#fac000', psychic: '#ef4179', ice: '#3fd8ff', dragon: '#5060e1', dark: '#624d4e', fairy: '#ef70ef', unknown: '#687386',
 };
 
+const CUTE_POKEMON_IDS = new Set([
+  1, 4, 7, 25, 27, 35, 37, 39, 43, 52, 54, 58, 77, 79, 104, 113, 133, 147,
+  152, 155, 158, 172, 173, 174, 175, 179, 183, 187, 190, 194, 209, 216, 220, 231,
+  252, 255, 258, 263, 270, 273, 280, 300, 311, 312, 327, 333, 349, 351, 359,
+  387, 390, 393, 403, 406, 417, 427, 431, 440, 446, 447, 459,
+  495, 498, 501, 506, 519, 546, 548, 570, 572, 585, 587, 613,
+  650, 653, 656, 659, 669, 677, 684, 700, 702, 704, 712,
+  722, 725, 728, 731, 734, 742, 759, 761, 764, 774, 778, 789,
+  810, 813, 816, 819, 831, 833, 848, 854, 868, 872, 876, 885,
+  906, 909, 912, 915, 921, 924, 926, 931, 938, 940, 955, 968, 999,
+]);
+
+const LEGENDARY_FALLBACK_IDS = new Set([
+  144,145,146,150,243,244,245,249,250,377,378,379,380,381,382,383,384,
+  480,481,482,483,484,485,486,487,488,638,639,640,641,642,643,644,645,646,
+  772,773,785,786,787,788,789,790,791,792,800,888,889,890,891,892,894,895,
+  896,897,898,905,1001,1002,1003,1004,1007,1008,1014,1015,1016,1017,1024,
+]);
+
 const state = {
-  mode: 'classic', generation: null, allPokemon: [], pool: [], queue: [], current: null,
+  mode: 'classic', generation: null, scope: null, allPokemon: [], pool: [], queue: [], current: null,
   completed: 0, correct: 0, attempts: 0, streak: 0, bestStreak: 0, locked: false,
   completedIds: new Set(), skippedIds: new Set(), retryingSkipped: false, flashcardFlipped: false,
   sound: true, toastTimer: null, autoTimer: null, questionTimer: null,
-  language: localStorage.getItem('whodatpoke-language') || 'en', typeLabels: {},
+  language: window.WHODATPOKE_SEO?.defaultLanguage || localStorage.getItem('whodatpoke-language') || 'en', typeLabels: {},
 };
 
 const els = {
   setupScreen: document.querySelector('#setupScreen'), gameScreen: document.querySelector('#gameScreen'),
-  generationGrid: document.querySelector('#generationGrid'), modeDescription: document.querySelector('#modeDescription'),
+  generationGrid: document.querySelector('#generationGrid'), typeGrid: document.querySelector('#typeGrid'), collectionGrid: document.querySelector('#collectionGrid'), deckTabs: document.querySelector('#deckTabs'), namesNote: document.querySelector('#namesNote'), modeDescription: document.querySelector('#modeDescription'),
   brandButton: document.querySelector('#brandButton'), quitButton: document.querySelector('#quitButton'), soundButton: document.querySelector('#soundButton'), languageSelect: document.querySelector('#languageSelect'),
   sessionGeneration: document.querySelector('#sessionGeneration'), gameModeSelect: document.querySelector('#gameModeSelect'),
   progressText: document.querySelector('#progressText'), progressBar: document.querySelector('#progressBar'), streakText: document.querySelector('#streakText'),
@@ -135,20 +160,61 @@ function hintFor(pokemon) {
   return [t('startsWith', { letter: [...name][0] }), t('letters', { count: letters }), types ? t(pokemonTypes(pokemon).length > 1 ? 'types' : 'type', { types }) : ''].filter(Boolean).join(' · ');
 }
 
+function localizedTypeLabel(type) {
+  const label = UI_TYPE_LABELS[state.language]?.[type] || state.typeLabels[state.language]?.[type] || state.typeLabels.en?.[type] || type;
+  return label.charAt(0).toLocaleUpperCase(state.language) + label.slice(1);
+}
+
 function renderGenerations() {
   els.generationGrid.innerHTML = GENERATIONS.map(gen => `
-    <button class="generation-card" style="--accent:${gen.accent}" type="button" data-generation="${gen.id}" aria-label="${t('playGenAria', { roman: gen.roman, region: gen.region, count: gen.end - gen.start + 1 })}">
+    <button class="generation-card" style="--accent:${gen.accent}" type="button" data-scope-kind="generation" data-scope-value="${gen.id}" aria-label="${t('playGenAria', { roman: gen.roman, region: gen.region, count: gen.end - gen.start + 1 })}">
       <span class="gen-index"><small>${t('generation')}</small><span class="roman">${gen.roman}</span></span>
       <span class="gen-copy"><span class="game-title">Pokémon ${gen.games}</span><h3>${gen.region}</h3><p>${padId(gen.start)}–${padId(gen.end)} · ${gen.end - gen.start + 1} Pokémon</p></span>
       <span class="generation-art" aria-hidden="true"><img src="${artworkUrl(gen.art[0])}" alt="" loading="lazy"><img src="${artworkUrl(gen.art[1])}" alt="" loading="lazy"></span>
       <span class="all-arrow" aria-hidden="true">→</span>
     </button>`).join('') + `
-    <button class="generation-card all-generations" style="--accent:#72d2aa" type="button" data-generation="all">
+    <button class="generation-card all-generations" style="--accent:#72d2aa" type="button" data-scope-kind="generation" data-scope-value="all">
       <span class="gen-index"><small>${t('generation')}</small><span class="roman">ALL</span></span>
       <span class="gen-copy"><span class="game-title">${t('fullJourney')}</span><h3>${t('completeDex')}</h3><p>#0001–#1025 · ${t('allNine')}</p></span>
       <span class="generation-art" aria-hidden="true"><img src="${artworkUrl(25)}" alt="" loading="lazy"><img src="${artworkUrl(150)}" alt="" loading="lazy"></span>
       <span class="all-arrow" aria-hidden="true">→</span>
     </button>`;
+}
+
+function renderTypes() {
+  els.typeGrid.innerHTML = Object.values(TYPE_NAMES).map(type => {
+    const label = localizedTypeLabel(type);
+    const count = state.allPokemon.filter(p => pokemonTypes(p).includes(type)).length;
+    return `<button class="type-deck-card" style="--type-color:${TYPE_COLORS[type]}" type="button" data-scope-kind="type" data-scope-value="${type}" aria-label="${t('playTypeAria', { type: label })}">
+      <span class="type-glyph" aria-hidden="true"></span>
+      <span><strong>${t('typeDeck', { type: label })}</strong><small>${count ? `${count} Pokémon` : t('typeDeckDesc', { type: label })}</small></span>
+      <span class="deck-arrow" aria-hidden="true">→</span>
+    </button>`;
+  }).join('');
+}
+
+function renderCollections() {
+  const cuteCount = state.allPokemon.filter(p => CUTE_POKEMON_IDS.has(p.id)).length || CUTE_POKEMON_IDS.size;
+  const legendaryCount = state.allPokemon.filter(p => p.isLegendary || LEGENDARY_FALLBACK_IDS.has(p.id)).length || LEGENDARY_FALLBACK_IDS.size;
+  els.collectionGrid.innerHTML = `
+    <button class="collection-card cute-collection" type="button" data-scope-kind="collection" data-scope-value="cute" aria-label="${t('playCollectionAria', { collection: t('cutePokemon') })}">
+      <span class="collection-copy"><small>${t('collections')}</small><strong>${t('cutePokemon')}</strong><span>${t('cutePokemonDesc')} · ${cuteCount} Pokémon</span></span>
+      <span class="collection-art" aria-hidden="true"><img src="${artworkUrl(133)}" alt="" loading="lazy"><img src="${artworkUrl(700)}" alt="" loading="lazy"></span><span class="deck-arrow" aria-hidden="true">→</span>
+    </button>
+    <button class="collection-card legendary-collection" type="button" data-scope-kind="collection" data-scope-value="legendary" aria-label="${t('playCollectionAria', { collection: t('legendaryPokemon') })}">
+      <span class="collection-copy"><small>${t('collections')}</small><strong>${t('legendaryPokemon')}</strong><span>${t('legendaryPokemonDesc')} · ${legendaryCount} Pokémon</span></span>
+      <span class="collection-art" aria-hidden="true"><img src="${artworkUrl(150)}" alt="" loading="lazy"><img src="${artworkUrl(384)}" alt="" loading="lazy"></span><span class="deck-arrow" aria-hidden="true">→</span>
+    </button>`;
+}
+
+function renderDeckOptions() { renderGenerations(); renderTypes(); renderCollections(); }
+
+function selectDeckView(view) {
+  els.deckTabs.querySelectorAll('[data-deck-view]').forEach(button => {
+    const selected = button.dataset.deckView === view;
+    button.classList.toggle('selected', selected); button.setAttribute('aria-selected', String(selected));
+  });
+  document.querySelectorAll('[data-deck-panel]').forEach(panel => panel.classList.toggle('active', panel.dataset.deckPanel === view));
 }
 
 async function fetchTypes() {
@@ -163,6 +229,20 @@ async function fetchTypes() {
     typeMap.get(pokemonId)[Number(slotValue) - 1] = type;
   });
   return typeMap;
+}
+
+async function fetchSpeciesFlags() {
+  const response = await fetch('https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon_species.csv');
+  if (!response.ok) throw new Error('Species data unavailable');
+  const lines = (await response.text()).trim().split(/\r?\n/);
+  const headers = parseCsvRow(lines.shift());
+  const idIndex = headers.indexOf('id'); const legendaryIndex = headers.indexOf('is_legendary'); const mythicalIndex = headers.indexOf('is_mythical');
+  const flags = new Map();
+  lines.forEach(line => {
+    const cells = parseCsvRow(line); const id = Number(cells[idIndex]);
+    if (id && id <= 1025) flags.set(id, { isLegendary: cells[legendaryIndex] === '1', isMythical: cells[mythicalIndex] === '1' });
+  });
+  return flags;
 }
 
 function parseCsvRow(line) {
@@ -183,7 +263,7 @@ async function fetchLocalizations() {
     fetch('https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/type_names.csv'),
   ]);
   if (!speciesResponse.ok || !typesResponse.ok) throw new Error('Localization data unavailable');
-  const languageById = new Map(Object.entries(LANGUAGES).map(([code, config]) => [config.dataId, code]));
+  const languageById = new Map(Object.entries(LANGUAGES).filter(([, config]) => !config.usesEnglishNames).map(([code, config]) => [config.dataId, code]));
   languageById.set(1, 'ja-hrkt'); languageById.set(2, 'ja-roma');
   const namesById = new Map();
   (await speciesResponse.text()).trim().split(/\r?\n/).slice(1).forEach(line => {
@@ -203,11 +283,11 @@ async function fetchLocalizations() {
 }
 
 async function loadPokemon() {
-  const cached = localStorage.getItem('whodatpoke-species-v3');
+  const cached = localStorage.getItem('whodatpoke-species-v4');
   if (cached) {
     try {
       const parsed = JSON.parse(cached);
-      if (parsed.pokemon?.length >= 1025 && parsed.pokemon.some(p => p.types?.length) && parsed.pokemon.some(p => p.names?.fr)) {
+      if (parsed.pokemon?.length >= 1025 && parsed.pokemon.some(p => p.types?.length) && parsed.pokemon.some(p => p.names?.fr) && parsed.pokemon.some(p => p.isLegendary)) {
         state.typeLabels = parsed.typeLabels || {}; return parsed.pokemon;
       }
     } catch (_) { /* refresh */ }
@@ -225,12 +305,15 @@ async function loadPokemon() {
       return { id: match ? Number(match[1]) : index + 1, name: item.name };
     }).sort((a, b) => a.id - b.id);
   });
-  const [pokemon, typeMap, localized] = await Promise.all([
-    speciesPromise, fetchTypes().catch(() => new Map()), fetchLocalizations().catch(() => ({ namesById: new Map(), typeLabels: {} })),
+  const [pokemon, typeMap, localized, speciesFlags] = await Promise.all([
+    speciesPromise, fetchTypes().catch(() => new Map()), fetchLocalizations().catch(() => ({ namesById: new Map(), typeLabels: {} })), fetchSpeciesFlags().catch(() => new Map()),
   ]);
   state.typeLabels = localized.typeLabels;
-  const enriched = pokemon.map(p => ({ id: p.id, name: p.name, names: { en: displayName(p.name), ...(localized.namesById.get(p.id) || {}) }, types: typeMap.get(p.id)?.filter(Boolean) || p.types || [] }));
-  localStorage.setItem('whodatpoke-species-v3', JSON.stringify({ pokemon: enriched, typeLabels: state.typeLabels }));
+  const enriched = pokemon.map(p => {
+    const flags = speciesFlags.get(p.id) || {};
+    return { id: p.id, name: p.name, names: { en: displayName(p.name), ...(localized.namesById.get(p.id) || {}) }, types: typeMap.get(p.id)?.filter(Boolean) || p.types || [], isLegendary: flags.isLegendary || LEGENDARY_FALLBACK_IDS.has(p.id), isMythical: Boolean(flags.isMythical) };
+  });
+  localStorage.setItem('whodatpoke-species-v4', JSON.stringify({ pokemon: enriched, typeLabels: state.typeLabels }));
   return enriched;
 }
 
@@ -250,31 +333,46 @@ function setModeLayouts() {
   els.flashcardLayout.classList.toggle('hidden', !isFlashcardMode());
 }
 
-async function startGame(generationValue) {
-  const generation = generationValue === 'all' ? null : GENERATIONS.find(gen => gen.id === Number(generationValue));
-  state.generation = generation;
-  setLoadingGeneration(generationValue, true);
+function poolForScope(kind, value) {
+  if (kind === 'type') return state.allPokemon.filter(p => pokemonTypes(p).includes(value));
+  if (kind === 'collection' && value === 'cute') return state.allPokemon.filter(p => CUTE_POKEMON_IDS.has(p.id));
+  if (kind === 'collection' && value === 'legendary') return state.allPokemon.filter(p => p.isLegendary || LEGENDARY_FALLBACK_IDS.has(p.id));
+  const generation = value === 'all' ? null : GENERATIONS.find(gen => gen.id === Number(value));
+  return generation ? state.allPokemon.filter(p => p.id >= generation.start && p.id <= generation.end) : state.allPokemon.filter(p => p.id <= 1025);
+}
+
+function scopeLabel() {
+  if (!state.scope) return t('allGenerations');
+  if (state.scope.kind === 'type') return t('typeDeck', { type: localizedTypeLabel(state.scope.value) });
+  if (state.scope.kind === 'collection') return t(state.scope.value === 'cute' ? 'cutePokemon' : 'legendaryPokemon');
+  return state.generation ? `${t('generation')} ${state.generation.roman} · ${state.generation.region}` : t('allGenerations');
+}
+
+async function startGame(kind, value, sourceButton = null) {
+  const generation = kind === 'generation' && value !== 'all' ? GENERATIONS.find(gen => gen.id === Number(value)) : null;
+  state.generation = generation; state.scope = { kind, value };
+  setLoadingDeckButton(sourceButton, true);
   try {
     if (!state.allPokemon.length) state.allPokemon = await loadPokemon();
   } catch (_) {
     showToast(t('networkError'));
-    setLoadingGeneration(generationValue, false);
+    setLoadingDeckButton(sourceButton, false);
     return;
   }
-  setLoadingGeneration(generationValue, false);
-  state.pool = generation ? state.allPokemon.filter(p => p.id >= generation.start && p.id <= generation.end) : state.allPokemon.filter(p => p.id <= 1025);
+  setLoadingDeckButton(sourceButton, false);
+  state.pool = poolForScope(kind, value);
+  if (!state.pool.length) { showToast(t('networkError')); return; }
   state.queue = shuffle(state.pool); state.current = null;
   state.completed = 0; state.correct = 0; state.attempts = 0; state.streak = 0; state.bestStreak = 0; state.locked = false;
   state.completedIds = new Set(); state.skippedIds = new Set(); state.retryingSkipped = false;
-  els.sessionGeneration.textContent = generation ? `${t('generation')} ${generation.roman} · ${generation.region}` : t('allGenerations');
+  els.sessionGeneration.textContent = scopeLabel();
   els.gameModeSelect.value = state.mode;
   els.setupScreen.classList.remove('active'); els.gameScreen.classList.add('active'); els.quitButton.classList.remove('hidden');
   setModeLayouts(); window.scrollTo({ top: 0, behavior: 'smooth' }); updateStats();
   if (isBoardMode()) { renderRecallBoard(); setTimeout(() => els.recallInput.focus(), 150); } else nextQuestion();
 }
 
-function setLoadingGeneration(value, loading) {
-  const button = document.querySelector(`[data-generation="${value}"]`);
+function setLoadingDeckButton(button, loading) {
   if (!button) return;
   if (loading) { button.dataset.original = button.innerHTML; button.disabled = true; button.innerHTML = `<span class="roman">···</span><div><h3>${t('openingDex')}</h3><p>${t('justMoment')}</p></div>`; }
   else if (button.dataset.original) { button.innerHTML = button.dataset.original; button.disabled = false; delete button.dataset.original; }
@@ -541,6 +639,7 @@ function applyLanguage(language, announce = false) {
   const nextLanguage = LANGUAGES[language] ? language : 'en';
   state.language = nextLanguage; localStorage.setItem('whodatpoke-language', nextLanguage);
   document.documentElement.lang = LANGUAGES[nextLanguage].html;
+  window.WHODATPOKE_SEO?.applyLanguageMetadata(nextLanguage);
   els.languageSelect.value = nextLanguage;
   document.querySelector('#languageShort').textContent = LANGUAGES[nextLanguage].short;
   els.languageSelect.setAttribute('aria-label', t('language'));
@@ -549,8 +648,9 @@ function applyLanguage(language, announce = false) {
   document.querySelectorAll('[data-i18n-placeholder]').forEach(element => { element.placeholder = t(element.dataset.i18nPlaceholder); });
   document.querySelectorAll('[data-i18n-aria]').forEach(element => { element.setAttribute('aria-label', t(element.dataset.i18nAria)); });
   els.modeDescription.textContent = modeCopy(state.mode).description;
-  renderGenerations();
-  if (state.generation || state.pool.length) els.sessionGeneration.textContent = state.generation ? `${t('generation')} ${state.generation.roman} · ${state.generation.region}` : t('allGenerations');
+  renderDeckOptions();
+  els.namesNote.classList.toggle('hidden', !LANGUAGES[nextLanguage].usesEnglishNames);
+  if (state.scope || state.pool.length) els.sessionGeneration.textContent = scopeLabel();
   if (els.gameScreen.classList.contains('active')) {
     if (isBoardMode()) {
       const pending = els.recallInput.value; renderRecallBoard(); els.recallInput.value = pending;
@@ -576,7 +676,11 @@ function setTheme(theme) {
 }
 
 document.querySelectorAll('.mode-option').forEach(button => button.addEventListener('click', () => selectMode(button.dataset.mode)));
-els.generationGrid.addEventListener('click', event => { const button = event.target.closest('[data-generation]'); if (button) startGame(button.dataset.generation); });
+els.deckTabs.addEventListener('click', event => { const button = event.target.closest('[data-deck-view]'); if (button) selectDeckView(button.dataset.deckView); });
+document.querySelector('.generation-section').addEventListener('click', event => {
+  const button = event.target.closest('[data-scope-kind]');
+  if (button) startGame(button.dataset.scopeKind, button.dataset.scopeValue, button);
+});
 els.answerForm.addEventListener('submit', submitTypedAnswer); els.answerInput.addEventListener('input', autoCheckTypedAnswer);
 els.choiceGrid.addEventListener('click', event => { const button = event.target.closest('.choice-button'); if (button) chooseAnswer(button); });
 els.skipButton.addEventListener('click', skipQuestion); els.retrySkippedButton.addEventListener('click', retrySkipped); els.classicHintButton.addEventListener('click', revealClassicHint);
@@ -585,11 +689,16 @@ els.recallForm.addEventListener('submit', submitRecall); els.recallInput.addEven
 els.recallGrid.addEventListener('click', event => { const button = event.target.closest('[data-hint-id]'); if (button) toggleTileHint(button); });
 els.gameModeSelect.addEventListener('change', event => switchGameMode(event.target.value));
 els.brandButton.addEventListener('click', returnHome); els.quitButton.addEventListener('click', returnHome);
-els.playAgainButton.addEventListener('click', () => { els.resultsDialog.close(); startGame(state.generation ? state.generation.id : 'all'); }); els.changeSetupButton.addEventListener('click', returnHome);
+els.playAgainButton.addEventListener('click', () => { els.resultsDialog.close(); startGame(state.scope?.kind || 'generation', state.scope?.value || 'all'); }); els.changeSetupButton.addEventListener('click', returnHome);
 els.soundButton.addEventListener('click', () => { state.sound = !state.sound; els.soundButton.classList.toggle('muted', !state.sound); els.soundButton.title = state.sound ? 'Sound on' : 'Sound off'; els.soundButton.setAttribute('aria-label', state.sound ? 'Turn sound off' : 'Turn sound on'); });
 els.themeButton.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
-els.languageSelect.addEventListener('change', event => applyLanguage(event.target.value, true));
+els.languageSelect.addEventListener('change', event => {
+  const language = event.target.value; const productionHost = Object.values(window.WHODATPOKE_SEO?.editions || {}).some(edition => edition.host === window.location.hostname);
+  if (productionHost && window.WHODATPOKE_SEO?.editions[language]?.host !== window.location.hostname) window.location.assign(window.WHODATPOKE_SEO.urlFor(language));
+  else applyLanguage(language, true);
+});
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && els.gameScreen.classList.contains('active') && !els.resultsDialog.open) returnHome(); });
 
 setTheme(localStorage.getItem('whodatpoke-theme') || localStorage.getItem('pokerecall-theme') || 'dark');
 applyLanguage(state.language);
+loadPokemon().then(pokemon => { state.allPokemon = pokemon; renderTypes(); renderCollections(); }).catch(() => { /* the selected deck will retry */ });

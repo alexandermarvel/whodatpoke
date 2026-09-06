@@ -1,11 +1,14 @@
 {
   "name": "WhoDatPoke? — Pokémon Name Quiz",
   "short_name": "WhoDatPoke?",
-  "description": "Learn all 1,025 Pokémon names with quizzes and flashcards.",
+  "description": "Learn all 1,025 Pokémon names with quizzes, flashcards, and decks by generation, type, or collection.",
+  "id": "/",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#080c16",
   "theme_color": "#080c16",
+  "categories": ["education", "games"],
   "icons": [
     {
       "src": "/favicon.svg",
