@@ -77,5 +77,8 @@ const I18N_COPY = {
   },
 };
 
-Object.keys(I18N_LANGUAGES).forEach(code => { I18N_COPY[code] = { ...EN_COPY, ...(I18N_COPY[code] || {}) }; });
+Object.keys(I18N_LANGUAGES).forEach(code => {
+  I18N_COPY[code] = { ...EN_COPY, ...(I18N_COPY[code] || {}) };
+  Object.keys(I18N_COPY[code]).forEach(key => { I18N_COPY[code][key] = I18N_COPY[code][key].replaceAll('Who Dat Poké', 'WhoDatPoke?'); });
+});
 window.WHODATPOKE_I18N = { languages: I18N_LANGUAGES, copy: I18N_COPY };

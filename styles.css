@@ -145,6 +145,28 @@ button, a { -webkit-tap-highlight-color: transparent; }
   background: var(--paper);
 }
 
+.brand-mark > span {
+  position: absolute;
+  z-index: 3;
+  top: -6px;
+  right: -7px;
+  width: 15px;
+  height: 15px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--yellow);
+  color: #172015;
+  box-shadow: 0 3px 10px rgba(0,0,0,.28);
+  font-family: 'Manrope', sans-serif;
+  font-size: 10px;
+  font-weight: 900;
+  line-height: 1;
+  transform: rotate(10deg);
+}
+.brand-mark > span::after { content: '?'; }
+
 .header-actions { display: flex; align-items: center; gap: 10px; }
 
 .language-picker {

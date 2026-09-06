@@ -1,6 +1,6 @@
 {
-  "name": "Who Dat Poké — Pokémon Name Quiz",
-  "short_name": "Who Dat Poké",
+  "name": "WhoDatPoke? — Pokémon Name Quiz",
+  "short_name": "WhoDatPoke?",
   "description": "Learn all 1,025 Pokémon names with quizzes and flashcards.",
   "start_url": "/",
   "display": "standalone",

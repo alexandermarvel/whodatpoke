@@ -3,5 +3,6 @@
   <path d="M5 30a28 28 0 0 1 54 0H5Z" fill="#e56f51"/>
   <path d="M5 30h54v6H5z" fill="#18201c"/>
   <circle cx="32" cy="33" r="10" fill="#fff" stroke="#18201c" stroke-width="5"/>
-  <circle cx="32" cy="33" r="3" fill="#28634b"/>
+  <path d="M28.2 29.5c0-2.6 1.7-4.4 4.4-4.4 2.6 0 4.3 1.5 4.3 3.8 0 3.6-4.7 3.8-4.7 6.8" fill="none" stroke="#28634b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32.2" cy="40.5" r="1.8" fill="#28634b"/>
 </svg>
