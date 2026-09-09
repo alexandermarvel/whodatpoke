@@ -2,6 +2,11 @@
   "trailingSlash": false,
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
+    { "source": "/kanto", "destination": "/index.html" },
+    { "source": "/johto", "destination": "/index.html" },
+    { "source": "/hoenn", "destination": "/index.html" },
+    { "source": "/cute-pokemon", "destination": "/index.html" },
+    { "source": "/legendary-pokemon", "destination": "/index.html" },
     { "source": "/privacy", "destination": "/privacy.html" },
     { "source": "/terms", "destination": "/terms.html" }
   ],

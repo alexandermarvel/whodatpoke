@@ -41,6 +41,7 @@
     <link rel="alternate" hreflang="af" href="https://af.whodatpoke.com/" />
     <link rel="alternate" hreflang="x-default" href="https://whodatpoke.com/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://raw.githubusercontent.com" />
     <link rel="preconnect" href="https://pokeapi.co" />
@@ -179,10 +180,23 @@
             <button class="deck-tab" type="button" role="tab" aria-selected="false" data-deck-view="collection" data-i18n="collections">Collections</button>
           </div>
           <p class="names-note hidden" id="namesNote" data-i18n="englishNamesNote">Pokémon names use their official English forms in this edition.</p>
-          <div class="deck-panel active" data-deck-panel="generation"><div class="generation-grid" id="generationGrid"></div></div>
-          <div class="deck-panel" data-deck-panel="type"><div class="type-grid" id="typeGrid"></div></div>
-          <div class="deck-panel" data-deck-panel="collection"><div class="collection-grid" id="collectionGrid"></div></div>
+          <div class="deck-panel active" data-deck-panel="generation"><h3 class="deck-panel-title" data-i18n="generationSets">Generations</h3><div class="generation-grid" id="generationGrid"></div></div>
+          <div class="deck-panel" data-deck-panel="type"><h3 class="deck-panel-title" data-i18n="byType">By type</h3><div class="type-grid" id="typeGrid"></div></div>
+          <div class="deck-panel" data-deck-panel="collection"><h3 class="deck-panel-title" data-i18n="collections">Collections</h3><div class="collection-grid" id="collectionGrid"></div></div>
         </div>
+        <section class="popular-section" aria-labelledby="popularTitle">
+          <div class="section-heading">
+            <div><span class="step-number">★</span><h2 id="popularTitle" data-i18n="popularDecks">Popular Pokémon quizzes</h2></div>
+            <p data-i18n="popularDecksBody">Jump straight into a fan-favorite set.</p>
+          </div>
+          <nav class="popular-decks" id="popularDecks" aria-label="Popular Pokémon quizzes">
+            <a href="/kanto" data-scope-kind="generation" data-scope-value="1"><span>I</span><strong>Kanto</strong><small>151 Pokémon</small></a>
+            <a href="/johto" data-scope-kind="generation" data-scope-value="2"><span>II</span><strong>Johto</strong><small>100 Pokémon</small></a>
+            <a href="/hoenn" data-scope-kind="generation" data-scope-value="3"><span>III</span><strong>Hoenn</strong><small>135 Pokémon</small></a>
+            <a href="/cute-pokemon" data-scope-kind="collection" data-scope-value="cute"><span aria-hidden="true">♡</span><strong data-i18n="cutePokemon">Cute Pokémon</strong><small data-i18n="cutePokemonDesc">A hand-picked cozy collection</small></a>
+            <a href="/legendary-pokemon" data-scope-kind="collection" data-scope-value="legendary"><span aria-hidden="true">✦</span><strong data-i18n="legendaryPokemon">Legendary Pokémon</strong><small data-i18n="legendaryPokemonDesc">The rarest legends from every region</small></a>
+          </nav>
+        </section>
         <section class="learn-section" aria-labelledby="learnTitle">
           <span class="eyebrow"><span></span><b data-i18n="learnEyebrow">Built for recognition and recall</b></span>
           <h2 id="learnTitle" data-i18n="learnTitle">A Pokémon name quiz that grows with you.</h2>
@@ -199,7 +213,7 @@
       <section class="screen game-screen" id="gameScreen" aria-labelledby="gameTitle">
         <div class="game-topbar">
           <div class="session-labels">
-            <span class="session-generation" id="sessionGeneration">Generation I</span>
+            <h1 class="session-generation" id="sessionGeneration">Generation I</h1>
             <label class="live-mode" title="Switch mode without losing progress">
               <span class="sr-only" data-i18n="currentMode">Current game mode</span>
               <select id="gameModeSelect" aria-label="Switch game mode">

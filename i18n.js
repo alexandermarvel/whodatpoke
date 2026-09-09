@@ -40,6 +40,7 @@ const EN_COPY = {
   generation: 'Generation', fullJourney: 'The full journey', completeDex: 'The complete Pokédex', allGenerations: 'All generations', allNine: 'All nine generations',
   generationSets: 'Generations', byType: 'By type', collections: 'Collections', allTypes: 'All generations', typeDeck: '{type} Pokémon', typeDeckDesc: 'Every {type}-type Pokémon',
   cutePokemon: 'Cute Pokémon', cutePokemonDesc: 'A hand-picked cozy collection', legendaryPokemon: 'Legendary Pokémon', legendaryPokemonDesc: 'The rarest legends from every region',
+  popularDecks: 'Popular Pokémon quizzes', popularDecksBody: 'Jump straight into a fan-favorite set.',
   playTypeAria: 'Play the {type}-type Pokémon deck', playCollectionAria: 'Play the {collection} deck', englishNamesNote: 'Pokémon names use their official English forms in this edition.',
   openingDex: 'Opening the Pokédex', justMoment: 'Just a moment', networkError: 'Could not reach the Pokédex. Check your connection and try again.',
   typeFirst: 'Type a name first', notQuite: 'Not quite—keep trying', wrongChoice: 'Not that one—try again', correctDone: 'Correct — nicely done',
@@ -112,6 +113,22 @@ const EXTENDED_COPY = {
 };
 
 Object.entries(EXTENDED_COPY).forEach(([code, additions]) => { I18N_COPY[code] = { ...(I18N_COPY[code] || {}), ...additions }; });
+
+const POPULAR_COPY = {
+  de:{popularDecks:'Beliebte Pokémon-Quizze',popularDecksBody:'Starte direkt mit einem Favoriten.'},
+  fr:{popularDecks:'Quiz Pokémon populaires',popularDecksBody:'Lance directement une sélection favorite.'},
+  es:{popularDecks:'Quizzes Pokémon populares',popularDecksBody:'Empieza directamente con una selección favorita.'},
+  it:{popularDecks:'Quiz Pokémon più popolari',popularDecksBody:'Inizia subito con una raccolta amata dai fan.'},
+  'pt-BR':{popularDecks:'Quizzes Pokémon populares',popularDecksBody:'Comece direto com uma seleção favorita.'},
+  ja:{popularDecks:'人気のポケモンクイズ',popularDecksBody:'人気のセットですぐに始めよう。'},
+  ko:{popularDecks:'인기 포켓몬 퀴즈',popularDecksBody:'인기 세트로 바로 시작하세요.'},
+  'zh-Hans':{popularDecks:'热门宝可梦测验',popularDecksBody:'直接开始大家喜爱的题组。'},
+  'zh-Hant':{popularDecks:'熱門寶可夢測驗',popularDecksBody:'直接開始大家喜愛的題組。'},
+  ru:{popularDecks:'Популярные викторины',popularDecksBody:'Сразу начните с любимого набора.'},
+  nl:{popularDecks:'Populaire Pokémon-quizzen',popularDecksBody:'Begin meteen met een publieksfavoriet.'},
+  af:{popularDecks:'Gewilde Pokémon-vasvrae',popularDecksBody:'Begin dadelik met ’n gunstelingstel.'},
+};
+Object.entries(POPULAR_COPY).forEach(([code, additions]) => { I18N_COPY[code] = { ...(I18N_COPY[code] || {}), ...additions }; });
 
 Object.keys(I18N_LANGUAGES).forEach(code => {
   I18N_COPY[code] = { ...EN_COPY, ...(I18N_COPY[code] || {}) };

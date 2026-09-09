@@ -294,6 +294,7 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
 .deck-tab.selected { background:var(--green); color:#fff; box-shadow:0 6px 18px rgba(40,99,75,.2); }
 .deck-panel { display:none; animation:deckPanelIn .28s ease both; }
 .deck-panel.active { display:block; }
+.deck-panel-title { display:none; margin:0 0 12px; font-family:'Manrope'; font-size:16px; letter-spacing:-.4px; }
 @keyframes deckPanelIn { from { opacity:0; transform:translateY(5px); } }
 .names-note { margin:-7px 0 17px; color:var(--muted); font-size:12px; }
 
@@ -340,12 +341,12 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
 .generation-card:hover .all-arrow { color:var(--paper); background:var(--green); border-color:var(--green); transform:translateX(3px); }
 .generation-card.all-generations { min-height:142px; }
 .type-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
-.type-deck-card { position:relative; min-height:92px; display:grid; grid-template-columns:42px 1fr 28px; align-items:center; gap:13px; padding:16px; overflow:hidden; border:1px solid var(--line); border-radius:16px; background:var(--card); color:var(--ink); text-align:left; cursor:pointer; transition:.22s ease; }
+.type-deck-card { position:relative; min-height:92px; display:grid; grid-template-columns:84px 1fr 28px; align-items:center; gap:13px; padding:16px; overflow:hidden; border:1px solid var(--line); border-radius:16px; background:var(--card); color:var(--ink); text-align:left; cursor:pointer; transition:.22s ease; }
 .type-deck-card::before { content:''; position:absolute; inset:0; background:linear-gradient(112deg, color-mix(in srgb, var(--type-color) 16%, transparent), transparent 65%); pointer-events:none; }
 .type-deck-card > * { position:relative; z-index:1; }
 .type-deck-card:hover { transform:translateY(-2px); border-color:var(--type-color); box-shadow:0 14px 32px color-mix(in srgb, var(--type-color) 14%, transparent); }
-.type-glyph { width:42px; height:42px; display:grid; place-items:center; border-radius:50%; background:var(--type-color); box-shadow:0 7px 18px color-mix(in srgb, var(--type-color) 34%, transparent); }
-.type-glyph::after { content:''; width:14px; height:14px; border:3px solid #fff; border-radius:50%; opacity:.95; }
+.type-glyph { width:84px; min-height:28px; display:grid; place-items:center; }
+.type-glyph img { width:84px; height:auto; display:block; filter:drop-shadow(0 6px 10px color-mix(in srgb, var(--type-color) 24%, transparent)); }
 .type-deck-card strong,.type-deck-card small { display:block; }
 .type-deck-card strong { margin-bottom:4px; font-size:13px; }
 .type-deck-card small { overflow:hidden; color:var(--muted); font-size:10px; text-overflow:ellipsis; white-space:nowrap; }
@@ -370,6 +371,16 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
 .collection-card:hover .collection-art img:nth-child(2) { transform:translateX(4px) rotate(8deg) scale(.97); }
 .data-credit { margin: 34px 0 0; color: #90968f; font-size: 12px; text-align: center; }
 .data-credit a { color: inherit; }
+
+.popular-section { margin-top:54px; }
+.popular-decks { display:grid; grid-template-columns:repeat(5,1fr); gap:11px; }
+.popular-decks a { min-height:112px; display:grid; grid-template-columns:36px 1fr; align-content:center; gap:2px 10px; padding:17px; border:1px solid var(--line); border-radius:16px; background:var(--card); color:var(--ink); text-decoration:none; transition:.22s ease; }
+.popular-decks a:hover { transform:translateY(-2px); border-color:var(--green); box-shadow:0 14px 34px rgba(0,0,0,.14); }
+.popular-decks a > span { grid-row:1 / 3; width:36px; height:36px; display:grid; place-items:center; align-self:center; border-radius:11px; background:var(--green-soft); color:var(--green); font-family:'Manrope'; font-size:12px; font-weight:900; }
+.popular-decks a:nth-last-child(2) > span { background:rgba(239,131,173,.14); color:#ef83ad; font-size:20px; }
+.popular-decks a:last-child > span { background:rgba(180,154,234,.14); color:#b49aea; font-size:18px; }
+.popular-decks strong { align-self:end; font-family:'Manrope'; font-size:14px; }
+.popular-decks small { min-width:0; overflow:hidden; color:var(--muted); font-size:9px; line-height:1.35; text-overflow:ellipsis; white-space:nowrap; }
 
 .learn-section { margin:76px 0 0; padding:48px; border:1px solid var(--line); border-radius:var(--radius); background:linear-gradient(135deg, color-mix(in srgb, var(--card) 92%, var(--green) 8%), var(--card)); box-shadow:var(--shadow); text-align:center; }
 .learn-section h2 { max-width:720px; margin:18px auto 16px; font-family:'Manrope'; font-size:clamp(30px,5vw,48px); line-height:1.05; letter-spacing:-2.2px; }
@@ -404,7 +415,7 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
 .game-screen { padding: 30px 0 70px; }
 .game-topbar { display: flex; align-items: end; justify-content: space-between; }
 .session-labels { display: flex; align-items: center; gap: 10px; }
-.session-generation, .session-mode { padding: 8px 12px; border-radius: 9px; font-size: 12px; font-weight: 700; }
+.session-generation, .session-mode { margin:0; padding: 8px 12px; border-radius: 9px; font-size: 12px; font-weight: 700; line-height:1.2; }
 .session-generation { background: var(--green); color: #fff; }
 .session-mode { background: var(--green-soft); color: var(--green); }
 .live-mode { position:relative; display:flex; align-items:center; border-radius:9px; background:var(--green-soft); color:var(--green); }
@@ -585,6 +596,50 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
 [data-theme="dark"] .secondary-button { background:#172235; color:var(--ink); }
 [data-theme="dark"] .results-dialog::backdrop { background:rgba(2,5,10,.75); }
 
+@media (min-width:1600px) and (min-aspect-ratio:21/9) {
+  .site-header, main, .site-footer { width:calc(100% - clamp(72px,6vw,220px)); max-width:none; }
+  .setup-screen { padding-top:34px; }
+  .hero { margin-bottom:36px; }
+  .hero h1 { font-size:clamp(56px,5vw,88px); }
+  .mode-section { margin-top:38px; }
+  .mode-picker { grid-template-columns:repeat(5,1fr); gap:10px; }
+  .mode-option { min-height:86px; padding:14px 16px; }
+  .generation-section { display:grid; grid-template-columns:1.05fr 1.35fr .9fr; align-items:start; gap:14px; margin-top:40px; }
+  .generation-section > .section-heading, .generation-section > .names-note { grid-column:1 / -1; }
+  .generation-section > .section-heading { margin-bottom:2px; }
+  .deck-tabs { display:none; }
+  .deck-panel, .deck-panel.active { display:block; }
+  .deck-panel-title { display:block; }
+  .generation-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
+  .generation-card, .generation-card.all-generations { min-height:88px; grid-template-columns:42px minmax(95px,1fr) 74px; gap:7px; padding:10px 11px; border-radius:13px; }
+  .generation-card .gen-index small, .generation-card .all-arrow, .generation-card .game-title { display:none; }
+  .generation-card .roman { font-size:24px; }
+  .generation-card h3 { margin:0 0 3px; font-size:16px; letter-spacing:-.5px; }
+  .generation-card p { font-size:8px; }
+  .generation-art { grid-column:3; }
+  .generation-art::before { width:90px; height:50px; filter:blur(25px); }
+  .generation-art img { position:absolute; right:-3px; width:61px; height:68px; margin:0; }
+  .generation-art img:nth-child(2) { right:28px; opacity:.58; }
+  .type-grid { grid-template-columns:repeat(3,1fr); gap:8px; }
+  .type-deck-card { min-height:75px; grid-template-columns:66px minmax(66px,1fr) 16px; gap:8px; padding:10px; border-radius:13px; }
+  .type-glyph, .type-glyph img { width:66px; }
+  .type-deck-card strong { font-size:11px; }
+  .type-deck-card small { font-size:8px; }
+  .collection-grid { grid-template-columns:1fr; gap:10px; }
+  .collection-card { min-height:215px; grid-template-columns:1fr 150px 24px; padding:18px; }
+  .collection-art img { width:102px; height:112px; }
+  .popular-section { margin-top:40px; }
+  .popular-decks { grid-template-columns:repeat(5,1fr); }
+  .learn-section { margin-top:40px; padding:34px; }
+}
+
+@media (min-width:2600px) and (min-aspect-ratio:30/9) {
+  .generation-section { grid-template-columns:1fr 1.5fr 1fr; gap:18px; }
+  .type-grid { grid-template-columns:repeat(4,1fr); }
+  .collection-grid { grid-template-columns:1fr 1fr; }
+  .collection-card { min-height:190px; grid-template-columns:1fr 135px 22px; }
+}
+
 @media (max-width: 900px) {
   .generation-card { grid-template-columns:90px minmax(190px,1fr) minmax(220px,38%) 42px; gap:14px; }
   .generation-art img { width:125px; height:125px; }
@@ -611,6 +666,7 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
   .type-grid { grid-template-columns:repeat(2,1fr); }
   .collection-grid { grid-template-columns:1fr; }
   .collection-card { min-height:168px; }
+  .popular-decks { grid-template-columns:repeat(2,1fr); }
   .learn-section { margin-top:54px; padding:32px 20px; }
   .learn-section h2 { letter-spacing:-1.7px; }
   .site-footer { width:calc(100% - 28px); flex-direction:column; gap:16px; }
@@ -675,10 +731,13 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
   .deck-tab { font-size:10px; }
   .type-grid { grid-template-columns:1fr; gap:9px; }
   .type-deck-card { min-height:76px; }
+  .type-deck-card { grid-template-columns:78px 1fr 22px; }
+  .type-glyph, .type-glyph img { width:78px; }
   .collection-card { min-height:154px; grid-template-columns:1fr 112px; padding:18px; }
   .collection-card .deck-arrow { display:none; }
   .collection-art { height:110px; }
   .collection-art img { width:86px; height:98px; }
+  .popular-decks { grid-template-columns:1fr; }
   .learn-points { grid-template-columns:1fr; }
   .generation-card .roman { font-size:24px; }
   .generation-card h3 { margin-top:14px; }

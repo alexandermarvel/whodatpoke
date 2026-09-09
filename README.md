@@ -12,6 +12,8 @@ A clean, responsive Pokémon name-learning game covering all 1,025 Pokémon acro
 
 Every quiz mode includes hints, and Pokémon types appear as familiar colored badges. Type it and Multiple choice also include a skip bank: skipped Pokémon do not count as complete, can be retried immediately, and return automatically at the end of the run. Sessions can cover a generation, the full Pokédex, any of the 18 types, a curated Cute Pokémon deck, or the official Legendary Pokémon set.
 
+The home page includes crawlable shortcut routes for `/kanto`, `/johto`, `/hoenn`, `/cute-pokemon`, and `/legendary-pokemon`. At 21:9 and wider aspect ratios, generation, type, and collection decks are displayed together in a three-column layout; the 32:9 layout expands the type and collection grids further.
+
 You can switch modes or languages at any point during a session without losing completed Pokémon, skipped Pokémon, score, or streak progress. The site supports official Pokémon names in English, German, French, Spanish, Italian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese, and Traditional Chinese. Russian, Dutch, and Afrikaans interfaces use the official English Pokémon names, as those markets do not have separate official localized name sets. It starts in its starry dark theme and includes a persistent light-theme toggle.
 
 ## Run locally
@@ -31,4 +33,4 @@ Then open the local URL shown in the terminal. Opening `index.html` directly als
 
 The app is prepared for language hosts including `de.whodatpoke.com`, `fr.whodatpoke.com`, `es.whodatpoke.com`, `ja.whodatpoke.com`, and the other mappings in `seo.js`. Before launch, add each hostname to the selected hosting project and create the matching DNS records. The root page contains reciprocal `hreflang` annotations and switches canonical metadata according to the active hostname.
 
-Pokémon species and type data are loaded once from [PokéAPI](https://pokeapi.co/) and cached in the browser. Official artwork is served from the [PokéAPI sprites repository](https://github.com/PokeAPI/sprites).
+Pokémon species and type data are loaded once from [PokéAPI](https://pokeapi.co/) and cached in the browser. Official artwork and Scarlet/Violet-style type badges are served from the [PokéAPI sprites repository](https://github.com/PokeAPI/sprites).

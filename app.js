@@ -34,6 +34,14 @@ const TYPE_NAMES = {
   1: 'normal', 2: 'fighting', 3: 'flying', 4: 'poison', 5: 'ground', 6: 'rock', 7: 'bug', 8: 'ghost', 9: 'steel',
   10: 'fire', 11: 'water', 12: 'grass', 13: 'electric', 14: 'psychic', 15: 'ice', 16: 'dragon', 17: 'dark', 18: 'fairy',
 };
+const TYPE_IDS_BY_NAME = Object.fromEntries(Object.entries(TYPE_NAMES).map(([id, name]) => [name, id]));
+const DEEP_LINK_SCOPES = {
+  '/kanto': { kind: 'generation', value: '1' },
+  '/johto': { kind: 'generation', value: '2' },
+  '/hoenn': { kind: 'generation', value: '3' },
+  '/cute-pokemon': { kind: 'collection', value: 'cute' },
+  '/legendary-pokemon': { kind: 'collection', value: 'legendary' },
+};
 
 const UI_TYPE_LABELS = {
   ru: { normal:'обычный',fighting:'боевой',flying:'летающий',poison:'ядовитый',ground:'земляной',rock:'каменный',bug:'насекомый',ghost:'призрачный',steel:'стальной',fire:'огненный',water:'водный',grass:'травяной',electric:'электрический',psychic:'психический',ice:'ледяной',dragon:'драконий',dark:'тёмный',fairy:'волшебный' },
@@ -97,6 +105,7 @@ const els = {
 
 function artworkUrl(id) { return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png`; }
 function spriteUrl(id) { return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`; }
+function typeArtworkUrl(type) { return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/types/generation-ix/scarlet-violet/${TYPE_IDS_BY_NAME[type]}.png`; }
 function padId(id) { return `#${String(id).padStart(4, '0')}`; }
 function displayName(slug) { return DISPLAY_NAMES[slug] || slug.split('-').map(part => part.charAt(0).toUpperCase() + part.slice(1)).join(' '); }
 function t(key, values = {}) {
@@ -186,7 +195,7 @@ function renderTypes() {
     const label = localizedTypeLabel(type);
     const count = state.allPokemon.filter(p => pokemonTypes(p).includes(type)).length;
     return `<button class="type-deck-card" style="--type-color:${TYPE_COLORS[type]}" type="button" data-scope-kind="type" data-scope-value="${type}" aria-label="${t('playTypeAria', { type: label })}">
-      <span class="type-glyph" aria-hidden="true"></span>
+      <span class="type-glyph" aria-hidden="true"><img src="${typeArtworkUrl(type)}" alt="" loading="lazy"></span>
       <span><strong>${t('typeDeck', { type: label })}</strong><small>${count ? `${count} Pokémon` : t('typeDeckDesc', { type: label })}</small></span>
       <span class="deck-arrow" aria-hidden="true">→</span>
     </button>`;
@@ -215,6 +224,11 @@ function selectDeckView(view) {
     button.classList.toggle('selected', selected); button.setAttribute('aria-selected', String(selected));
   });
   document.querySelectorAll('[data-deck-panel]').forEach(panel => panel.classList.toggle('active', panel.dataset.deckPanel === view));
+}
+
+function scopeFromLocation() {
+  const path = window.location.pathname.replace(/\/$/, '') || '/';
+  return DEEP_LINK_SCOPES[path] || null;
 }
 
 async function fetchTypes() {
@@ -611,10 +625,11 @@ function finishGame() {
   if (!els.resultsDialog.open) els.resultsDialog.showModal(); playTone('finish');
 }
 
-function returnHome() {
+function returnHome(updateUrl = true) {
   clearTimeout(state.autoTimer); clearTimeout(state.questionTimer);
   if (els.resultsDialog.open) els.resultsDialog.close();
   els.gameScreen.classList.remove('active'); els.setupScreen.classList.add('active'); els.quitButton.classList.add('hidden'); window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (updateUrl && scopeFromLocation()) { window.history.pushState({}, '', '/'); window.WHODATPOKE_SEO?.applyLanguageMetadata(state.language); }
 }
 
 function showToast(message) {
@@ -681,6 +696,12 @@ document.querySelector('.generation-section').addEventListener('click', event =>
   const button = event.target.closest('[data-scope-kind]');
   if (button) startGame(button.dataset.scopeKind, button.dataset.scopeValue, button);
 });
+document.querySelector('#popularDecks').addEventListener('click', event => {
+  const link = event.target.closest('a[data-scope-kind]');
+  if (!link) return;
+  event.preventDefault(); window.history.pushState({}, '', link.getAttribute('href')); window.WHODATPOKE_SEO?.applyLanguageMetadata(state.language);
+  startGame(link.dataset.scopeKind, link.dataset.scopeValue);
+});
 els.answerForm.addEventListener('submit', submitTypedAnswer); els.answerInput.addEventListener('input', autoCheckTypedAnswer);
 els.choiceGrid.addEventListener('click', event => { const button = event.target.closest('.choice-button'); if (button) chooseAnswer(button); });
 els.skipButton.addEventListener('click', skipQuestion); els.retrySkippedButton.addEventListener('click', retrySkipped); els.classicHintButton.addEventListener('click', revealClassicHint);
@@ -698,7 +719,11 @@ els.languageSelect.addEventListener('change', event => {
   else applyLanguage(language, true);
 });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && els.gameScreen.classList.contains('active') && !els.resultsDialog.open) returnHome(); });
+window.addEventListener('popstate', () => { const linkedScope = scopeFromLocation(); if (linkedScope) startGame(linkedScope.kind, linkedScope.value); else returnHome(false); });
 
 setTheme(localStorage.getItem('whodatpoke-theme') || localStorage.getItem('pokerecall-theme') || 'dark');
 applyLanguage(state.language);
-loadPokemon().then(pokemon => { state.allPokemon = pokemon; renderTypes(); renderCollections(); }).catch(() => { /* the selected deck will retry */ });
+loadPokemon().then(pokemon => {
+  state.allPokemon = pokemon; renderTypes(); renderCollections();
+  const linkedScope = scopeFromLocation(); if (linkedScope) startGame(linkedScope.kind, linkedScope.value);
+}).catch(() => { /* the selected deck will retry */ });

@@ -15,6 +15,14 @@
     af: { host: 'af.whodatpoke.com', html: 'af', locale: 'af_ZA', title: 'Pokémon-naamvasvra & flitskaarte — WhoDatPoke?', description: 'Leer al 1 025 Pokémon-name met gratis vasvrae, prentborde, flitskaarte en stelle volgens generasie of tipe.' },
   };
 
+  const routeNames = {
+    '/kanto': { default: 'Kanto Pokémon Quiz' },
+    '/johto': { default: 'Johto Pokémon Quiz' },
+    '/hoenn': { default: 'Hoenn Pokémon Quiz' },
+    '/cute-pokemon': { en:'Cute Pokémon Quiz',de:'Quiz: Süße Pokémon',fr:'Quiz Pokémon adorables',es:'Quiz de Pokémon adorables',it:'Quiz Pokémon carini','pt-BR':'Quiz de Pokémon fofos',ja:'かわいいポケモンクイズ',ko:'귀여운 포켓몬 퀴즈','zh-Hans':'可爱宝可梦测验','zh-Hant':'可愛寶可夢測驗',ru:'Викторина: милые покемоны',nl:'Quiz met schattige Pokémon',af:'Oulike Pokémon-vasvra' },
+    '/legendary-pokemon': { en:'Legendary Pokémon Quiz',de:'Quiz: Legendäre Pokémon',fr:'Quiz Pokémon légendaires',es:'Quiz de Pokémon legendarios',it:'Quiz Pokémon leggendari','pt-BR':'Quiz de Pokémon lendários',ja:'伝説のポケモンクイズ',ko:'전설의 포켓몬 퀴즈','zh-Hans':'传说的宝可梦测验','zh-Hant':'傳說的寶可夢測驗',ru:'Викторина: легендарные покемоны',nl:'Quiz met legendarische Pokémon',af:'Legendariese Pokémon-vasvra' },
+  };
+
   const languageFromHost = Object.keys(editions).find(code => editions[code].host === window.location.hostname);
   const requested = new URLSearchParams(window.location.search).get('lang');
   const defaultLanguage = languageFromHost || (editions[requested] ? requested : null) || 'en';
@@ -34,18 +42,28 @@
 
   function applyLanguageMetadata(language) {
     const edition = editions[language] || editions.en;
-    const canonicalUrl = `https://${edition.host}${window.location.pathname === '/index.html' ? '/' : window.location.pathname}`;
+    const pathname = window.location.pathname === '/index.html' ? '/' : window.location.pathname.replace(/\/$/, '') || '/';
+    const route = routeNames[pathname];
+    const routeName = route?.[language] || route?.default;
+    const pageTitle = routeName ? `${routeName} — WhoDatPoke?` : edition.title;
+    const pageDescription = routeName ? `${routeName}. ${edition.description}` : edition.description;
+    const canonicalUrl = `https://${edition.host}${pathname}`;
     document.documentElement.lang = edition.html;
-    document.title = edition.title;
+    document.title = pageTitle;
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', canonicalUrl);
-    setMeta('meta[name="description"]', edition.description);
-    setMeta('meta[property="og:title"]', edition.title);
-    setMeta('meta[property="og:description"]', edition.description);
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(link => {
+      const alternateLanguage = link.getAttribute('hreflang');
+      const alternateEdition = editions[alternateLanguage] || editions.en;
+      link.setAttribute('href', `https://${alternateEdition.host}${pathname}`);
+    });
+    setMeta('meta[name="description"]', pageDescription);
+    setMeta('meta[property="og:title"]', pageTitle);
+    setMeta('meta[property="og:description"]', pageDescription);
     setMeta('meta[property="og:url"]', canonicalUrl);
     setMeta('meta[property="og:locale"]', edition.locale);
     setMeta('meta[property="og:image"]', `https://${edition.host}/social-preview.png`);
-    setMeta('meta[name="twitter:title"]', edition.title);
-    setMeta('meta[name="twitter:description"]', edition.description);
+    setMeta('meta[name="twitter:title"]', pageTitle);
+    setMeta('meta[name="twitter:description"]', pageDescription);
     setMeta('meta[name="twitter:image"]', `https://${edition.host}/social-preview.png`);
   }
 
@@ -54,6 +72,6 @@
     return `https://${edition.host}${path === '/index.html' ? '/' : path}`;
   }
 
-  window.WHODATPOKE_SEO = { editions, defaultLanguage, applyLanguageMetadata, urlFor };
+  window.WHODATPOKE_SEO = { editions, routeNames, defaultLanguage, applyLanguageMetadata, urlFor };
   applyLanguageMetadata(defaultLanguage);
 }());
