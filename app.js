@@ -39,6 +39,8 @@ const DEEP_LINK_SCOPES = {
   '/kanto': { kind: 'generation', value: '1' },
   '/johto': { kind: 'generation', value: '2' },
   '/hoenn': { kind: 'generation', value: '3' },
+  '/most-popular-pokemon': { kind: 'collection', value: 'most-popular' },
+  '/popular-pokemon': { kind: 'collection', value: 'popular' },
   '/cute-pokemon': { kind: 'collection', value: 'cute' },
   '/legendary-pokemon': { kind: 'collection', value: 'legendary' },
 };
@@ -73,6 +75,29 @@ const LEGENDARY_FALLBACK_IDS = new Set([
   772,773,785,786,787,788,789,790,791,792,800,888,889,890,891,892,894,895,
   896,897,898,905,1001,1002,1003,1004,1007,1008,1014,1015,1016,1017,1024,
 ]);
+
+// A deliberately tight group of the franchise's most recognizable mascots and enduring fan favorites.
+const MOST_POPULAR_POKEMON_IDS = new Set([
+  1,4,6,7,25,39,52,54,94,130,131,133,143,149,150,151,197,212,248,249,257,258,
+  282,384,393,445,448,493,658,700,778,906,909,959,
+]);
+
+// The next tier of favorites. Filtering against the first set keeps the collections mutually exclusive.
+const POPULAR_POKEMON_IDS = new Set([
+  9,26,37,38,59,63,65,68,76,92,113,123,134,135,136,144,145,146,
+  154,155,157,158,175,181,196,215,227,242,250,
+  252,255,260,272,303,306,330,350,359,373,376,382,383,
+  387,390,392,395,403,405,407,442,447,468,470,471,475,478,479,483,484,487,492,
+  495,498,501,530,549,570,571,609,612,635,637,643,644,
+  650,653,656,663,669,681,701,706,717,
+  722,724,725,727,728,745,758,759,764,791,792,
+  810,813,816,823,834,845,849,858,861,869,872,887,888,889,
+  912,925,937,956,964,967,973,1000,
+].filter(id => !MOST_POPULAR_POKEMON_IDS.has(id)));
+
+const COLLECTION_LABEL_KEYS = {
+  'most-popular': 'mostPopularPokemon', popular: 'popularPokemon', cute: 'cutePokemon', legendary: 'legendaryPokemon',
+};
 
 const state = {
   mode: 'classic', generation: null, scope: null, allPokemon: [], pool: [], queue: [], current: null,
@@ -203,9 +228,19 @@ function renderTypes() {
 }
 
 function renderCollections() {
+  const mostPopularCount = state.allPokemon.filter(p => MOST_POPULAR_POKEMON_IDS.has(p.id)).length || MOST_POPULAR_POKEMON_IDS.size;
+  const popularCount = state.allPokemon.filter(p => POPULAR_POKEMON_IDS.has(p.id)).length || POPULAR_POKEMON_IDS.size;
   const cuteCount = state.allPokemon.filter(p => CUTE_POKEMON_IDS.has(p.id)).length || CUTE_POKEMON_IDS.size;
   const legendaryCount = state.allPokemon.filter(p => p.isLegendary || LEGENDARY_FALLBACK_IDS.has(p.id)).length || LEGENDARY_FALLBACK_IDS.size;
   els.collectionGrid.innerHTML = `
+    <button class="collection-card most-popular-collection" type="button" data-scope-kind="collection" data-scope-value="most-popular" aria-label="${t('playCollectionAria', { collection: t('mostPopularPokemon') })}">
+      <span class="collection-copy"><small>${t('collections')}</small><strong>${t('mostPopularPokemon')}</strong><span>${t('mostPopularPokemonDesc')} · ${mostPopularCount} Pokémon</span></span>
+      <span class="collection-art" aria-hidden="true"><img src="${artworkUrl(25)}" alt="" loading="lazy"><img src="${artworkUrl(6)}" alt="" loading="lazy"></span><span class="deck-arrow" aria-hidden="true">→</span>
+    </button>
+    <button class="collection-card popular-collection" type="button" data-scope-kind="collection" data-scope-value="popular" aria-label="${t('playCollectionAria', { collection: t('popularPokemon') })}">
+      <span class="collection-copy"><small>${t('collections')}</small><strong>${t('popularPokemon')}</strong><span>${t('popularPokemonDesc')} · ${popularCount} Pokémon</span></span>
+      <span class="collection-art" aria-hidden="true"><img src="${artworkUrl(405)}" alt="" loading="lazy"><img src="${artworkUrl(887)}" alt="" loading="lazy"></span><span class="deck-arrow" aria-hidden="true">→</span>
+    </button>
     <button class="collection-card cute-collection" type="button" data-scope-kind="collection" data-scope-value="cute" aria-label="${t('playCollectionAria', { collection: t('cutePokemon') })}">
       <span class="collection-copy"><small>${t('collections')}</small><strong>${t('cutePokemon')}</strong><span>${t('cutePokemonDesc')} · ${cuteCount} Pokémon</span></span>
       <span class="collection-art" aria-hidden="true"><img src="${artworkUrl(133)}" alt="" loading="lazy"><img src="${artworkUrl(700)}" alt="" loading="lazy"></span><span class="deck-arrow" aria-hidden="true">→</span>
@@ -349,6 +384,8 @@ function setModeLayouts() {
 
 function poolForScope(kind, value) {
   if (kind === 'type') return state.allPokemon.filter(p => pokemonTypes(p).includes(value));
+  if (kind === 'collection' && value === 'most-popular') return state.allPokemon.filter(p => MOST_POPULAR_POKEMON_IDS.has(p.id));
+  if (kind === 'collection' && value === 'popular') return state.allPokemon.filter(p => POPULAR_POKEMON_IDS.has(p.id));
   if (kind === 'collection' && value === 'cute') return state.allPokemon.filter(p => CUTE_POKEMON_IDS.has(p.id));
   if (kind === 'collection' && value === 'legendary') return state.allPokemon.filter(p => p.isLegendary || LEGENDARY_FALLBACK_IDS.has(p.id));
   const generation = value === 'all' ? null : GENERATIONS.find(gen => gen.id === Number(value));
@@ -358,7 +395,7 @@ function poolForScope(kind, value) {
 function scopeLabel() {
   if (!state.scope) return t('allGenerations');
   if (state.scope.kind === 'type') return t('typeDeck', { type: localizedTypeLabel(state.scope.value) });
-  if (state.scope.kind === 'collection') return t(state.scope.value === 'cute' ? 'cutePokemon' : 'legendaryPokemon');
+  if (state.scope.kind === 'collection') return t(COLLECTION_LABEL_KEYS[state.scope.value] || 'collections');
   return state.generation ? `${t('generation')} ${state.generation.roman} · ${state.generation.region}` : t('allGenerations');
 }
 

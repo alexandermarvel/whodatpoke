@@ -19,6 +19,8 @@
     '/kanto': { default: 'Kanto Pokémon Quiz' },
     '/johto': { default: 'Johto Pokémon Quiz' },
     '/hoenn': { default: 'Hoenn Pokémon Quiz' },
+    '/most-popular-pokemon': { en:'Most Popular Pokémon Quiz',de:'Quiz der beliebtesten Pokémon',fr:'Quiz des Pokémon les plus populaires',es:'Quiz de los Pokémon más populares',it:'Quiz dei Pokémon più popolari','pt-BR':'Quiz dos Pokémon mais populares',ja:'最も人気のポケモンクイズ',ko:'최고 인기 포켓몬 퀴즈','zh-Hans':'最受欢迎的宝可梦测验','zh-Hant':'最受歡迎的寶可夢測驗',ru:'Викторина: самые популярные покемоны',nl:'Quiz met de populairste Pokémon',af:'Gewildste Pokémon-vasvra' },
+    '/popular-pokemon': { en:'Popular Pokémon Quiz',de:'Quiz beliebter Pokémon',fr:'Quiz des Pokémon populaires',es:'Quiz de Pokémon populares',it:'Quiz dei Pokémon popolari','pt-BR':'Quiz dos Pokémon populares',ja:'人気のポケモンクイズ',ko:'인기 포켓몬 퀴즈','zh-Hans':'热门宝可梦测验','zh-Hant':'熱門寶可夢測驗',ru:'Викторина: популярные покемоны',nl:'Quiz met populaire Pokémon',af:'Gewilde Pokémon-vasvra' },
     '/cute-pokemon': { en:'Cute Pokémon Quiz',de:'Quiz: Süße Pokémon',fr:'Quiz Pokémon adorables',es:'Quiz de Pokémon adorables',it:'Quiz Pokémon carini','pt-BR':'Quiz de Pokémon fofos',ja:'かわいいポケモンクイズ',ko:'귀여운 포켓몬 퀴즈','zh-Hans':'可爱宝可梦测验','zh-Hant':'可愛寶可夢測驗',ru:'Викторина: милые покемоны',nl:'Quiz met schattige Pokémon',af:'Oulike Pokémon-vasvra' },
     '/legendary-pokemon': { en:'Legendary Pokémon Quiz',de:'Quiz: Legendäre Pokémon',fr:'Quiz Pokémon légendaires',es:'Quiz de Pokémon legendarios',it:'Quiz Pokémon leggendari','pt-BR':'Quiz de Pokémon lendários',ja:'伝説のポケモンクイズ',ko:'전설의 포켓몬 퀴즈','zh-Hans':'传说的宝可梦测验','zh-Hant':'傳說的寶可夢測驗',ru:'Викторина: легендарные покемоны',nl:'Quiz met legendarische Pokémon',af:'Legendariese Pokémon-vasvra' },
   };

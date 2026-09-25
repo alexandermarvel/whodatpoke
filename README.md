@@ -10,7 +10,7 @@ A clean, responsive Pokémon name-learning game covering all 1,025 Pokémon acro
 - **Picture board** — see every Pokémon image and type names in any order.
 - **Flashcards** — flip from artwork to artwork plus a large type-colored name, then mark each card learned or study it again.
 
-Every quiz mode includes hints, and Pokémon types appear as familiar colored badges. Type it and Multiple choice also include a skip bank: skipped Pokémon do not count as complete, can be retried immediately, and return automatically at the end of the run. Sessions can cover a generation, the full Pokédex, any of the 18 types, a curated Cute Pokémon deck, or the official Legendary Pokémon set.
+Every quiz mode includes hints, and Pokémon types appear as familiar colored badges. Type it and Multiple choice also include a skip bank: skipped Pokémon do not count as complete, can be retried immediately, and return automatically at the end of the run. Sessions can cover a generation, the full Pokédex, any of the 18 types, tightly curated Most Popular and Popular Pokémon tiers, a Cute Pokémon deck, or the official Legendary Pokémon set. The two popularity tiers are mutually exclusive.
 
 The home page includes crawlable shortcut routes for `/kanto`, `/johto`, `/hoenn`, `/cute-pokemon`, and `/legendary-pokemon`. At 21:9 and wider aspect ratios, generation, type, and collection decks are displayed together in a three-column layout; the 32:9 layout expands the type and collection grids further.
 

@@ -130,6 +130,23 @@ const POPULAR_COPY = {
 };
 Object.entries(POPULAR_COPY).forEach(([code, additions]) => { I18N_COPY[code] = { ...(I18N_COPY[code] || {}), ...additions }; });
 
+const COLLECTION_POPULARITY_COPY = {
+  en:{mostPopularPokemon:'Most Popular Pokémon',mostPopularPokemonDesc:'The icons everyone knows',popularPokemon:'Popular Pokémon',popularPokemonDesc:'Fan favorites from every generation'},
+  de:{mostPopularPokemon:'Die beliebtesten Pokémon',mostPopularPokemonDesc:'Die Ikonen, die jeder kennt',popularPokemon:'Beliebte Pokémon',popularPokemonDesc:'Fanlieblinge aus jeder Generation'},
+  fr:{mostPopularPokemon:'Pokémon les plus populaires',mostPopularPokemonDesc:'Les icônes que tout le monde connaît',popularPokemon:'Pokémon populaires',popularPokemonDesc:'Les favoris de chaque génération'},
+  es:{mostPopularPokemon:'Pokémon más populares',mostPopularPokemonDesc:'Los iconos que todos conocen',popularPokemon:'Pokémon populares',popularPokemonDesc:'Favoritos de todas las generaciones'},
+  it:{mostPopularPokemon:'Pokémon più popolari',mostPopularPokemonDesc:'Le icone che tutti conoscono',popularPokemon:'Pokémon popolari',popularPokemonDesc:'I preferiti di ogni generazione'},
+  'pt-BR':{mostPopularPokemon:'Pokémon mais populares',mostPopularPokemonDesc:'Os ícones que todos conhecem',popularPokemon:'Pokémon populares',popularPokemonDesc:'Favoritos de todas as gerações'},
+  ja:{mostPopularPokemon:'最も人気のポケモン',mostPopularPokemonDesc:'誰もが知っている人気者',popularPokemon:'人気のポケモン',popularPokemonDesc:'各世代のファンお気に入り'},
+  ko:{mostPopularPokemon:'최고 인기 포켓몬',mostPopularPokemonDesc:'누구나 아는 대표 포켓몬',popularPokemon:'인기 포켓몬',popularPokemonDesc:'모든 세대의 팬 인기 포켓몬'},
+  'zh-Hans':{mostPopularPokemon:'最受欢迎的宝可梦',mostPopularPokemonDesc:'人人都认识的经典宝可梦',popularPokemon:'热门宝可梦',popularPokemonDesc:'各世代的粉丝最爱'},
+  'zh-Hant':{mostPopularPokemon:'最受歡迎的寶可夢',mostPopularPokemonDesc:'人人都認識的經典寶可夢',popularPokemon:'熱門寶可夢',popularPokemonDesc:'各世代的粉絲最愛'},
+  ru:{mostPopularPokemon:'Самые популярные покемоны',mostPopularPokemonDesc:'Знаменитые покемоны, которых знают все',popularPokemon:'Популярные покемоны',popularPokemonDesc:'Любимцы фанатов из всех поколений'},
+  nl:{mostPopularPokemon:'Populairste Pokémon',mostPopularPokemonDesc:'De iconen die iedereen kent',popularPokemon:'Populaire Pokémon',popularPokemonDesc:'Fanfavorieten uit elke generatie'},
+  af:{mostPopularPokemon:'Gewildste Pokémon',mostPopularPokemonDesc:'Die ikone wat almal ken',popularPokemon:'Gewilde Pokémon',popularPokemonDesc:'Aanhangergunstelinge uit elke generasie'},
+};
+Object.entries(COLLECTION_POPULARITY_COPY).forEach(([code, additions]) => { I18N_COPY[code] = { ...(I18N_COPY[code] || {}), ...additions }; });
+
 Object.keys(I18N_LANGUAGES).forEach(code => {
   I18N_COPY[code] = { ...EN_COPY, ...(I18N_COPY[code] || {}) };
   Object.keys(I18N_COPY[code]).forEach(key => { I18N_COPY[code][key] = I18N_COPY[code][key].replaceAll('Who Dat Poké', 'WhoDatPoke?'); });
