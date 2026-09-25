@@ -29,7 +29,7 @@
         <p class="legal-lede">WhoDatPoke? is designed as a simple, account-free learning game. This policy explains what happens when you use the site.</p>
 
         <h2>Information we collect</h2>
-        <p>WhoDatPoke? does not ask you to create an account or submit your name, email address, or other personal information. At launch, the site does not use advertising cookies, analytics trackers, contact forms, or payment systems.</p>
+        <p>WhoDatPoke? does not ask you to create an account or submit your name, email address, or other personal information. The site does not use advertising cookies, contact forms, or payment systems. It uses Vercel Web Analytics to collect anonymized, cookie-free usage information such as page views, approximate location, device type, browser, and referring site.</p>
 
         <h2>Information stored on your device</h2>
         <p>The game uses your browser’s local storage to remember your theme preference and cache public Pokémon species and type data so the game can load faster. This information stays in your browser and is not transmitted to the site operator. You can remove it at any time by clearing site data in your browser.</p>
@@ -38,6 +38,7 @@
         <p>When you visit WhoDatPoke?, your browser connects to services needed to deliver the site and its public game data:</p>
         <ul>
           <li>Vercel hosts and serves the website.</li>
+          <li>Vercel Web Analytics provides anonymous, aggregated traffic measurements without using cookies.</li>
           <li>PokéAPI provides Pokémon species data.</li>
           <li>GitHub’s raw-content service provides type data and artwork from the PokéAPI repositories.</li>
           <li>Google Fonts may provide the site’s typefaces.</li>
@@ -48,17 +49,21 @@
         <p>WhoDatPoke? is a general-audience educational game and does not knowingly collect personal information from children. If data-collecting features are added later, this policy and the site’s consent practices will be updated before those features launch.</p>
 
         <h2>Data retention and security</h2>
-        <p>The site operator does not receive or retain quiz answers or browser-storage data. Infrastructure providers may retain technical logs according to their own security and retention practices.</p>
+        <p>The site operator does not receive or retain quiz answers or browser-storage data. Vercel retains aggregated analytics and technical logs according to its own security, privacy, and retention practices.</p>
 
         <h2>Changes and questions</h2>
         <p>This policy may be updated as the site changes. A public operator contact or repository link will be added before any feature that collects information directly from visitors is enabled. Until then, privacy questions can be directed to the person who shared the site with you.</p>
 
-        <span class="legal-updated">Effective September 5, 2026</span>
+        <span class="legal-updated">Updated September 25, 2026</span>
       </article>
     </main>
     <footer class="site-footer">
       <p>WhoDatPoke? is an unofficial educational fan project and is not affiliated with Nintendo, Game Freak, Creatures, or The Pokémon Company.</p>
       <nav aria-label="Legal and site information"><a href="/">Home</a><a href="/terms">Terms</a><a href="/sitemap.xml">Sitemap</a></nav>
     </footer>
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
   </body>
 </html>
