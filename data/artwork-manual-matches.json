@@ -1,0 +1,81 @@
+{
+  "ecard2-50a": {
+    "name": "Golduck",
+    "number": "50a",
+    "productId": 85813,
+    "url": "https://product-images.tcgplayer.com/fit-in/1000x1000/85813.jpg",
+    "source": "https://unboxtcg.com/pages/pokemon-aquapolis-golduck"
+  },
+  "ecard2-50b": {
+    "name": "Golduck",
+    "number": "50b",
+    "productId": 85814,
+    "url": "https://product-images.tcgplayer.com/fit-in/1000x1000/85814.jpg",
+    "source": "https://unboxtcg.com/pages/pokemon-aquapolis-golduck"
+  },
+  "ecard2-74a": {
+    "name": "Drowzee",
+    "number": "74a",
+    "productId": 84971,
+    "url": "https://product-images.tcgplayer.com/fit-in/1000x1000/84971.jpg",
+    "source": "https://unboxtcg.com/pages/pokemon-aquapolis-drowzee"
+  },
+  "ecard2-74b": {
+    "name": "Drowzee",
+    "number": "74b",
+    "productId": 84972,
+    "url": "https://product-images.tcgplayer.com/fit-in/1000x1000/84972.jpg",
+    "source": "https://unboxtcg.com/pages/pokemon-aquapolis-drowzee"
+  },
+  "ecard2-95a": {
+    "name": "Mr. Mime",
+    "number": "95a",
+    "productId": 87590,
+    "url": "https://product-images.tcgplayer.com/fit-in/1000x1000/87590.jpg",
+    "source": "https://unboxtcg.com/pages/pokemon-aquapolis-mr-mime"
+  },
+  "ecard2-95b": {
+    "name": "Mr. Mime",
+    "number": "95b",
+    "productId": 87591,
+    "url": "https://product-images.tcgplayer.com/fit-in/1000x1000/87591.jpg",
+    "source": "https://unboxtcg.com/pages/pokemon-aquapolis-mr-mime"
+  },
+  "ecard2-103a": {
+    "name": "Porygon",
+    "number": "103a",
+    "productId": 88306,
+    "url": "https://product-images.tcgplayer.com/fit-in/1000x1000/88306.jpg",
+    "source": "https://unboxtcg.com/pages/pokemon-aquapolis-porygon"
+  },
+  "ecard2-103b": {
+    "name": "Porygon",
+    "number": "103b",
+    "productId": 88307,
+    "url": "https://product-images.tcgplayer.com/fit-in/1000x1000/88307.jpg",
+    "source": "https://unboxtcg.com/pages/pokemon-aquapolis-porygon"
+  },
+  "hgssp-HGSS18": {
+    "name": "Tropical Tidal Wave",
+    "number": "HGSS18",
+    "productId": 90052,
+    "url": "https://www.pokevalues.com/cards/90052_400.jpg",
+    "source": "https://www.pokevalues.com/card/tropical-tidal-wave-worlds-10-participation-hgss-promos-hgss18"
+  },
+  "mfb-33": {
+    "name": "Potion",
+    "number": "33",
+    "productId": 524026,
+    "url": "https://i.ebayimg.com/images/g/KqMAAOSwVflliL0h/s-l1200.jpg",
+    "source": "https://www.ebay.com/itm/364644274662",
+    "printing": "Bulbasaur mini deck"
+  },
+  "mfb-34": {
+    "name": "Switch",
+    "number": "34",
+    "productId": 524037,
+    "url": "https://images.pkmnprices.com/cards/821659e7403df8a3.webp",
+    "source": "https://www.pkmnprices.com/catalog/cards/109173",
+    "printing": "Bulbasaur mini deck"
+  }
+}

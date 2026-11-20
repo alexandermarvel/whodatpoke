@@ -57,18 +57,6 @@ const TYPE_COLORS = {
   electric: '#fac000', psychic: '#ef4179', ice: '#3fd8ff', dragon: '#5060e1', dark: '#624d4e', fairy: '#ef70ef', unknown: '#687386',
 };
 
-const CUTE_POKEMON_IDS = new Set([
-  1, 4, 7, 25, 27, 35, 37, 39, 43, 52, 54, 58, 77, 79, 104, 113, 133, 147,
-  152, 155, 158, 172, 173, 174, 175, 179, 183, 187, 190, 194, 209, 216, 220, 231,
-  252, 255, 258, 263, 270, 273, 280, 300, 311, 312, 327, 333, 349, 351, 359,
-  387, 390, 393, 403, 406, 417, 427, 431, 440, 446, 447, 459,
-  495, 498, 501, 506, 519, 546, 548, 570, 572, 585, 587, 613,
-  650, 653, 656, 659, 669, 677, 684, 700, 702, 704, 712,
-  722, 725, 728, 731, 734, 742, 759, 761, 764, 774, 778, 789,
-  810, 813, 816, 819, 831, 833, 848, 854, 868, 872, 876, 885,
-  906, 909, 912, 915, 921, 924, 926, 931, 938, 940, 955, 968, 999,
-]);
-
 const LEGENDARY_FALLBACK_IDS = new Set([
   144,145,146,150,243,244,245,249,250,377,378,379,380,381,382,383,384,
   480,481,482,483,484,485,486,487,488,638,639,640,641,642,643,644,645,646,
@@ -76,11 +64,7 @@ const LEGENDARY_FALLBACK_IDS = new Set([
   896,897,898,905,1001,1002,1003,1004,1007,1008,1014,1015,1016,1017,1024,
 ]);
 
-// A deliberately tight group of the franchise's most recognizable mascots and enduring fan favorites.
-const MOST_POPULAR_POKEMON_IDS = new Set([
-  1,4,6,7,25,39,52,54,94,130,131,133,143,149,150,151,197,212,248,249,257,258,
-  282,384,393,445,448,493,658,700,778,906,909,959,
-]);
+const {MOST_POPULAR_POKEMON_IDS, CUTE_POKEMON_IDS} = window;
 
 // The next tier of favorites. Filtering against the first set keeps the collections mutually exclusive.
 const POPULAR_POKEMON_IDS = new Set([
@@ -471,7 +455,7 @@ function refillQueueIfNeeded() {
 function nextQuestion() {
   clearTimeout(state.questionTimer);
   if (!refillQueueIfNeeded()) { finishGame(); return; }
-  state.current = state.queue.shift(); state.locked = false;
+  state.current = state.queue.shift(); state.locked = false; state.choiceMissed = false;
   clearTransientFocus();
   if (isFlashcardMode()) renderFlashcard(); else renderClassicQuestion();
 }
@@ -525,6 +509,7 @@ function chooseAnswer(button) {
   state.attempts += 1;
   if (Number(button.dataset.id) === state.current.id) { button.classList.add('correct'); button.blur(); handleCorrect(); }
   else {
+    state.choiceMissed = true; state.skippedIds.add(state.current.id);
     state.streak = 0; updateStats(); playTone('wrong'); button.classList.add('wrong'); button.disabled = true;
     els.answerFeedback.textContent = t('wrongChoice'); els.answerFeedback.className = 'answer-feedback incorrect';
     button.blur();
@@ -537,10 +522,14 @@ function clearTransientFocus() {
 }
 
 function handleCorrect() {
-  clearTimeout(state.autoTimer); state.locked = true; state.completedIds.add(state.current.id); state.skippedIds.delete(state.current.id);
-  state.completed = state.completedIds.size; state.correct += 1; state.streak += 1; state.bestStreak = Math.max(state.bestStreak, state.streak);
+  clearTimeout(state.autoTimer); state.locked = true;
+  const needsRetry = state.mode === 'choice' && state.choiceMissed;
+  if (!needsRetry) { state.completedIds.add(state.current.id); state.skippedIds.delete(state.current.id); }
+  state.completed = state.completedIds.size; state.correct += 1;
+  state.streak = needsRetry ? 0 : state.streak + 1; state.bestStreak = Math.max(state.bestStreak, state.streak);
   updateStats(); playTone('correct');
   els.answerInput.disabled = true; els.answerFeedback.textContent = t('correctDone'); els.answerFeedback.className = 'answer-feedback correct';
+  if (needsRetry) els.answerFeedback.textContent = t('banked', { name: localizedName(state.current) });
   els.revealName.textContent = localizedName(state.current); els.revealName.classList.add('visible'); els.pokemonImage.alt = localizedName(state.current); els.pokemonImage.classList.add('answer-reveal');
   if (state.mode === 'choice') els.choiceGrid.querySelectorAll('button').forEach(button => { button.disabled = true; if (Number(button.dataset.id) === state.current.id) button.classList.add('correct'); });
   state.questionTimer = setTimeout(nextQuestion, 1050);
@@ -666,7 +655,7 @@ function returnHome(updateUrl = true) {
   clearTimeout(state.autoTimer); clearTimeout(state.questionTimer);
   if (els.resultsDialog.open) els.resultsDialog.close();
   els.gameScreen.classList.remove('active'); els.setupScreen.classList.add('active'); els.quitButton.classList.add('hidden'); window.scrollTo({ top: 0, behavior: 'smooth' });
-  if (updateUrl && scopeFromLocation()) { window.history.pushState({}, '', '/'); window.WHODATPOKE_SEO?.applyLanguageMetadata(state.language); }
+  if (updateUrl && scopeFromLocation()) { window.history.pushState({}, '', gameLanguageUrl('game.html')); window.WHODATPOKE_SEO?.applyLanguageMetadata(state.language); }
 }
 
 function showToast(message) {
@@ -722,6 +711,13 @@ function applyLanguage(language, announce = false) {
   if (announce) showToast(t('languageChanged', { language: LANGUAGES[nextLanguage].label }));
 }
 
+function gameLanguageUrl(path) {
+  const url=new URL(path,location.href);
+  if(state.language==='en')url.searchParams.delete('lang');
+  else url.searchParams.set('lang',state.language);
+  return url.href;
+}
+
 function setTheme(theme) {
   document.documentElement.dataset.theme = theme; localStorage.setItem('whodatpoke-theme', theme);
   const lightNext = theme === 'dark'; els.themeButton.setAttribute('aria-label', lightNext ? 'Switch to light theme' : 'Switch to dark theme'); els.themeButton.title = lightNext ? 'Switch to light theme' : 'Switch to dark theme';
@@ -736,7 +732,7 @@ document.querySelector('.generation-section').addEventListener('click', event =>
 document.querySelector('#popularDecks').addEventListener('click', event => {
   const link = event.target.closest('a[data-scope-kind]');
   if (!link) return;
-  event.preventDefault(); window.history.pushState({}, '', link.getAttribute('href')); window.WHODATPOKE_SEO?.applyLanguageMetadata(state.language);
+  event.preventDefault(); window.history.pushState({}, '', gameLanguageUrl(link.getAttribute('href'))); window.WHODATPOKE_SEO?.applyLanguageMetadata(state.language);
   startGame(link.dataset.scopeKind, link.dataset.scopeValue);
 });
 els.answerForm.addEventListener('submit', submitTypedAnswer); els.answerInput.addEventListener('input', autoCheckTypedAnswer);
@@ -751,9 +747,8 @@ els.playAgainButton.addEventListener('click', () => { els.resultsDialog.close();
 els.soundButton.addEventListener('click', () => { state.sound = !state.sound; els.soundButton.classList.toggle('muted', !state.sound); els.soundButton.title = state.sound ? 'Sound on' : 'Sound off'; els.soundButton.setAttribute('aria-label', state.sound ? 'Turn sound off' : 'Turn sound on'); });
 els.themeButton.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
 els.languageSelect.addEventListener('change', event => {
-  const language = event.target.value; const productionHost = Object.values(window.WHODATPOKE_SEO?.editions || {}).some(edition => edition.host === window.location.hostname);
-  if (productionHost && window.WHODATPOKE_SEO?.editions[language]?.host !== window.location.hostname) window.location.assign(window.WHODATPOKE_SEO.urlFor(language));
-  else applyLanguage(language, true);
+  applyLanguage(event.target.value, true);
+  history.replaceState(history.state,'',gameLanguageUrl(location.href));
 });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && els.gameScreen.classList.contains('active') && !els.resultsDialog.open) returnHome(); });
 window.addEventListener('popstate', () => { const linkedScope = scopeFromLocation(); if (linkedScope) startGame(linkedScope.kind, linkedScope.value); else returnHome(false); });

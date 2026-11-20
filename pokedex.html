@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the National Pokédex. Find Pokémon game locations, Pokédex entries, level-up moves, anime appearances, evolution families, and trading cards.">
+  <title>Pokédex — WhoDatPoke?</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="explorer.css">
+  <link rel="stylesheet" href="cosmic.css">
+  <link rel="stylesheet" href="site-chrome.css">
+  <link rel="stylesheet" href="pokemon-cards.css">
+  <link rel="stylesheet" href="pokedex.css">
+  <script src="seo-pages.js" defer></script><script src="seo.js" defer></script><script src="collector-i18n.js" defer></script>
+  <script src="data/by-pokemon/pokedex.js" defer></script>
+  <script src="species-card-catalog.js" defer></script>
+  <script src="data/by-pokemon/species-profiles.js" defer></script>
+  <script src="pokemon-popularity.js" defer></script>
+  <script src="pokemon-catalog-filters.js" defer></script>
+  <script src="pokedex-lore.js" defer></script>
+  <script src="pokedex.js" defer></script>
+  <script src="site-chrome.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="wordmark" href="index.html">WhoDatPoke?</a><nav aria-label="Main navigation"></nav></header>
+  <main class="pokemon-cards-main national-dex">
+    <section id="nationalDirectory" aria-labelledby="nationalTitle">
+      <header class="dex-heading"><h1 id="nationalTitle">Pokédex</h1>
+        <div class="dex-heading-actions">
+          <label class="searchbox dex-search"><span aria-hidden="true">⌕</span><input id="nationalSearch" type="search" autocomplete="off" placeholder="Search name or number…" aria-label="Search Pokémon by name or number"></label>
+          <a id="randomSpecies" class="dex-clear">Surprise me</a>
+        </div>
+      </header>
+      <div id="nationalTypes" class="dex-types" role="group" aria-label="Filter by type"></div>
+      <div class="dex-filters">
+        <label><span>Generation</span><select id="nationalGeneration"><option value="">All generations</option></select></label>
+        <label><span>Debut region</span><select id="nationalRegion"><option value="">All regions</option></select></label>
+        <label><span>Category</span><select id="nationalCategory"><option value="">All Pokémon</option><option value="starter">Starter families</option><option value="legendary">Legendary</option><option value="mythical">Mythical</option><option value="pseudo">Pseudo-legendaries</option><option value="cute">Cute Pokémon</option><option value="baby">Baby Pokémon</option><option value="forms">Multiple forms</option></select></label>
+        <label><span>Sort by</span><select id="nationalSort"><option value="number">Pokédex number</option><option value="name">Name A–Z</option><option value="stats">Base stat total</option><option value="speed">Speed</option><option value="height">Tallest</option><option value="weight">Heaviest</option></select></label>
+        <button id="nationalClear" type="button" class="dex-clear">Clear filters</button>
+      </div>
+      <p id="nationalCount" class="dex-count" role="status"></p>
+      <div id="nationalGrid" class="dex-grid"></div>
+      <div id="nationalMore"></div>
+    </section>
+    <section id="speciesRecord" hidden aria-labelledby="speciesName"></section>
+    <footer><div><a href="https://pokeapi.co/docs/v2">Pokémon game data and artwork · PokéAPI</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="sky-credit">Night sky · <a href="https://www.eso.org/public/images/eso0932a/">ESO/S. Brunier</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></footer>
+  </main>
+</body>
+</html>

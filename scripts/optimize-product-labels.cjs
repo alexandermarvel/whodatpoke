@@ -1,0 +1,2 @@
+const sharp=require('sharp'),fs=require('node:fs'),path=require('node:path');
+(async()=>{const dir=path.resolve(__dirname,'../assets/product-labels');for(const file of fs.readdirSync(dir).filter(n=>n.endsWith('.png'))){const p=path.join(dir,file);if(!(await sharp(p).metadata()).hasAlpha)throw Error(file+' needs alpha');await sharp(p).trim().resize({width:700,withoutEnlargement:true}).webp({quality:90,alphaQuality:100}).toFile(p.replace('.png','.webp'));}console.log('Product labels optimized; PNG masters retained.');})().catch(e=>{console.error(e);process.exit(1)});

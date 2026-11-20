@@ -1,0 +1,42 @@
+{
+  "reviewed": "2026-11-18",
+  "edition": "en",
+  "setsAudited": 221,
+  "cardsAudited": 23912,
+  "missingBefore": 1781,
+  "recovered": 1780,
+  "remaining": 0,
+  "setsWithoutArtworkBefore": 30,
+  "setsWithoutArtworkAfter": 4,
+  "unresolvedSets": [
+    {
+      "id": "jumbo",
+      "name": "Jumbo cards",
+      "total": 0
+    },
+    {
+      "id": "wp",
+      "name": "W Promotional",
+      "total": 0
+    },
+    {
+      "id": "sp",
+      "name": "Sample",
+      "total": 0
+    },
+    {
+      "id": "rc",
+      "name": "Radiant Collection",
+      "total": 0
+    }
+  ],
+  "unresolvedCards": [],
+  "blocked": [
+    {
+      "id": "det1-25",
+      "status": "edition-exception",
+      "reason": "Lt. Yoshida is a Japanese Great Detective Pikachu promo, mistakenly listed in the English set. No English scan is substituted.",
+      "source": "https://github.com/tcgdex/cards-database/issues/2589"
+    }
+  ]
+}

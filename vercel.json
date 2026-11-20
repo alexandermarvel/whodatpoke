@@ -1,33 +1,225 @@
 {
-  "trailingSlash": false,
-  "rewrites": [
-    { "source": "/", "destination": "/index.html" },
-    { "source": "/kanto", "destination": "/index.html" },
-    { "source": "/johto", "destination": "/index.html" },
-    { "source": "/hoenn", "destination": "/index.html" },
-    { "source": "/most-popular-pokemon", "destination": "/index.html" },
-    { "source": "/popular-pokemon", "destination": "/index.html" },
-    { "source": "/cute-pokemon", "destination": "/index.html" },
-    { "source": "/legendary-pokemon", "destination": "/index.html" },
-    { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/terms", "destination": "/terms.html" }
-  ],
-  "headers": [
+  "functions": {
+    "api/public-page.js": {
+      "includeFiles": "{*.html,data/all-cards-en.js,data/by-pokemon/pokedex.js,data/card-rarity-en.js,card-artwork-data.js}"
+    }
+  },
+  "routes": [
     {
-      "source": "/(.*)",
-      "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://raw.githubusercontent.com data:; connect-src 'self' https://pokeapi.co https://raw.githubusercontent.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests" }
-      ]
+      "src": "^/.*$",
+      "headers": {
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Frame-Options": "DENY",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://raw.githubusercontent.com https://assets.tcgdex.net https://images.scrydex.com https://images.pokemontcg.io https://pokemonproductimages.pokedata.io https://tiles.openfreemap.org data:; connect-src 'self' https://pokeapi.co https://raw.githubusercontent.com https://api.tcgdex.net https://tiles.openfreemap.org; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
+      },
+      "continue": true
     },
     {
-      "source": "/(favicon.svg|social-preview.png)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400, s-maxage=31536000, immutable" }
-      ]
+      "src": "^/(favicon\\.svg|social-preview\\.png)$",
+      "headers": {
+        "Cache-Control": "public, max-age=86400, s-maxage=31536000, immutable"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/$",
+      "dest": "/api/public-page?seoRoute=home",
+      "override": true
+    },
+    {
+      "src": "^/index\\.html$",
+      "dest": "/api/public-page?seoRoute=home",
+      "override": true
+    },
+    {
+      "src": "^/sets$",
+      "dest": "/api/public-page?seoRoute=sets",
+      "override": true
+    },
+    {
+      "src": "^/sets\\.html$",
+      "dest": "/api/public-page?seoRoute=sets",
+      "override": true
+    },
+    {
+      "src": "^/card$",
+      "dest": "/api/public-page?seoRoute=card",
+      "override": true
+    },
+    {
+      "src": "^/card\\.html$",
+      "dest": "/api/public-page?seoRoute=card",
+      "override": true
+    },
+    {
+      "src": "^/pokemon-cards$",
+      "dest": "/api/public-page?seoRoute=pokemon-cards",
+      "override": true
+    },
+    {
+      "src": "^/pokemon-cards\\.html$",
+      "dest": "/api/public-page?seoRoute=pokemon-cards",
+      "override": true
+    },
+    {
+      "src": "^/pokedex$",
+      "dest": "/api/public-page?seoRoute=pokedex",
+      "override": true
+    },
+    {
+      "src": "^/pokedex\\.html$",
+      "dest": "/api/public-page?seoRoute=pokedex",
+      "override": true
+    },
+    {
+      "src": "^/artists$",
+      "dest": "/api/public-page?seoRoute=artists",
+      "override": true
+    },
+    {
+      "src": "^/artists\\.html$",
+      "dest": "/api/public-page?seoRoute=artists",
+      "override": true
+    },
+    {
+      "src": "^/card-analytics$",
+      "dest": "/api/public-page?seoRoute=card-analytics",
+      "override": true
+    },
+    {
+      "src": "^/card-analytics\\.html$",
+      "dest": "/api/public-page?seoRoute=card-analytics",
+      "override": true
+    },
+    {
+      "src": "^/store-globe$",
+      "dest": "/api/public-page?seoRoute=store-globe",
+      "override": true
+    },
+    {
+      "src": "^/store-globe\\.html$",
+      "dest": "/api/public-page?seoRoute=store-globe",
+      "override": true
+    },
+    {
+      "src": "^/game$",
+      "dest": "/api/public-page?seoRoute=game",
+      "override": true
+    },
+    {
+      "src": "^/learn$",
+      "dest": "/api/public-page?seoRoute=game",
+      "override": true
+    },
+    {
+      "src": "^/game\\.html$",
+      "dest": "/api/public-page?seoRoute=game",
+      "override": true
+    },
+    {
+      "src": "^/card-quiz$",
+      "dest": "/api/public-page?seoRoute=card-quiz",
+      "override": true
+    },
+    {
+      "src": "^/card-quiz\\.html$",
+      "dest": "/api/public-page?seoRoute=card-quiz",
+      "override": true
+    },
+    {
+      "src": "^/collection$",
+      "dest": "/api/public-page?seoRoute=collection",
+      "override": true
+    },
+    {
+      "src": "^/collection\\.html$",
+      "dest": "/api/public-page?seoRoute=collection",
+      "override": true
+    },
+    {
+      "src": "^/privacy$",
+      "dest": "/api/public-page?seoRoute=privacy",
+      "override": true
+    },
+    {
+      "src": "^/privacy\\.html$",
+      "dest": "/api/public-page?seoRoute=privacy",
+      "override": true
+    },
+    {
+      "src": "^/terms$",
+      "dest": "/api/public-page?seoRoute=terms",
+      "override": true
+    },
+    {
+      "src": "^/terms\\.html$",
+      "dest": "/api/public-page?seoRoute=terms",
+      "override": true
+    },
+    {
+      "src": "^/most-popular-pokemon$",
+      "dest": "/api/public-page?seoRoute=most-popular-pokemon",
+      "override": true
+    },
+    {
+      "src": "^/popular-pokemon$",
+      "dest": "/api/public-page?seoRoute=popular-pokemon",
+      "override": true
+    },
+    {
+      "src": "^/cute-pokemon$",
+      "dest": "/api/public-page?seoRoute=cute-pokemon",
+      "override": true
+    },
+    {
+      "src": "^/legendary-pokemon$",
+      "dest": "/api/public-page?seoRoute=legendary-pokemon",
+      "override": true
+    },
+    {
+      "src": "^/kanto$",
+      "dest": "/api/public-page?seoRoute=kanto",
+      "override": true
+    },
+    {
+      "src": "^/johto$",
+      "dest": "/api/public-page?seoRoute=johto",
+      "override": true
+    },
+    {
+      "src": "^/hoenn$",
+      "dest": "/api/public-page?seoRoute=hoenn",
+      "override": true
+    },
+    {
+      "src": "^/sitemap\\.xml$",
+      "dest": "/api/public-page?seoRoute=sitemap-index",
+      "override": true
+    },
+    {
+      "src": "^/sitemap-pages\\.xml$",
+      "dest": "/api/public-page?seoRoute=sitemap-pages",
+      "override": true
+    },
+    {
+      "src": "^/sitemap-sets\\.xml$",
+      "dest": "/api/public-page?seoRoute=sitemap-sets",
+      "override": true
+    },
+    {
+      "src": "^/sitemap-dex\\.xml$",
+      "dest": "/api/public-page?seoRoute=sitemap-dex",
+      "override": true
+    },
+    {
+      "src": "^/sitemap-cards\\.xml$",
+      "dest": "/api/public-page?seoRoute=sitemap-cards",
+      "override": true
+    },
+    {
+      "handle": "filesystem"
     }
   ]
 }

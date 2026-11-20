@@ -759,6 +759,53 @@ main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
   .results-dialog { padding:36px 22px; }
 }
 
+/* Scale the active game with available height as well as width. Keep the
+   artwork and answers together even on very wide desktop displays. */
+@media (min-width: 1100px) and (min-height: 700px) {
+  main:has(.game-screen.active) { width: min(2600px, calc(100% - clamp(48px, 6vw, 220px))); }
+  .game-screen {
+    width: min(100%, 2400px);
+    margin-inline: auto;
+    --game-art-size: clamp(420px, 51vh, 820px);
+  }
+  .classic-layout {
+    min-height: min(78vh, 1100px);
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: clamp(36px, 5vw, 160px);
+    max-width: min(100%, 2100px);
+    margin-inline: auto;
+  }
+  .pokemon-stage { min-height: calc(var(--game-art-size) + 110px); }
+  .pokemon-stage img { width: min(var(--game-art-size), 90%); height: var(--game-art-size); }
+  .pokemon-stage::before { width: min(calc(var(--game-art-size) + 40px), 96%); }
+  .stage-orbit { width: min(var(--game-art-size), 88%); }
+  .answer-panel { width: 100%; max-width: 800px; }
+  .answer-panel h2 { font-size: clamp(48px, 5.5vh, 84px); }
+  .choice-button { min-height: clamp(70px, 9vh, 132px); font-size: clamp(18px, 2.2vh, 30px); }
+  .game-screen .answer-field input { height: clamp(48px, 6vh, 80px); font-size: clamp(20px, 2.4vh, 32px); }
+  .flashcard-layout { max-width: 1400px; }
+  .flashcard { width: min(760px, 62vh, 100%); }
+  .recall-grid { grid-template-columns: repeat(auto-fit, minmax(clamp(140px, 10vw, 230px), 1fr)); }
+}
+
+@media (min-width: 1600px) and (min-aspect-ratio: 21/9) {
+  .game-screen { padding-top: 18px; }
+  .classic-layout { min-height: min(75vh, 1100px); }
+  .answer-panel { padding: clamp(24px, 2vw, 52px); border: 1px solid var(--line); border-radius: 28px; background: var(--card); box-shadow: var(--shadow); }
+  .game-topbar { font-size: clamp(16px, 1vw, 24px); }
+}
+
+@media (min-width:560px) and (max-width:1099px) and (max-height:540px) and (orientation:landscape) {
+  .classic-layout { min-height:0; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:14px; align-items:start; }
+  .classic-layout .pokemon-stage { min-height:clamp(190px,65dvh,335px); }
+  .classic-layout .pokemon-stage img { height:clamp(135px,47dvh,260px); width:min(83%,clamp(135px,47dvh,260px)); }
+  .classic-layout .answer-panel { max-width:none; }
+  .classic-layout .choice-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+
+.product-nav { display:flex; gap:12px; width:min(1120px,calc(100% - 40px)); margin:0 auto 20px; border-bottom:1px solid var(--line); padding:0 0 15px; }
+.product-nav a { padding:10px 16px; border-radius:8px; color:var(--muted); font-size:13px; text-decoration:none; }
+.product-nav a[aria-current] { color:var(--green); background:var(--green-soft); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
 }

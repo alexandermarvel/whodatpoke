@@ -1,0 +1,3895 @@
+{
+  "method": "BiRefNet-General-Lite alpha segmentation; original RGB retained",
+  "products": {
+    "7457": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "967393d8c66ad75cc66868e5c853ab756213e76fef5d071dd91afaa52f7657ec",
+      "rgbPreserved": true,
+      "width": 1350,
+      "height": 764,
+      "foregroundFraction": 0.6588,
+      "path": "assets/products/cutouts/7457.png"
+    },
+    "9021": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f5969ca5d733e38079ec989c10a9a56e82154a634683757dda6896dc2b804646",
+      "rgbPreserved": true,
+      "width": 1719,
+      "height": 973,
+      "foregroundFraction": 0.5221,
+      "path": "assets/products/cutouts/9021.png"
+    },
+    "234": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "bfdd4576db70cce6ac9761afbfc3ee6df316819c4dd1789e3c7ddbb35cca7594",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3644,
+      "path": "assets/products/cutouts/234.png"
+    },
+    "7451": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "fbc7c1f5207ed91d20d1dbddc952ef6e81809a1b1d2f21ecc817a8f34496c803",
+      "rgbPreserved": true,
+      "width": 1299,
+      "height": 735,
+      "foregroundFraction": 0.5532,
+      "path": "assets/products/cutouts/7451.png"
+    },
+    "3014": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "1a464490279f0d86c50f9d6657d6754ca213147626086765cf944d50c5ef7cd9",
+      "rgbPreserved": true,
+      "width": 919,
+      "height": 520,
+      "foregroundFraction": 0.3466,
+      "path": "assets/products/cutouts/3014.png"
+    },
+    "3033": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b9e19430b9a8c16dc488eff0f0e872f58ea07ce79dc05a4ce6717733bfb2cca1",
+      "rgbPreserved": true,
+      "width": 302,
+      "height": 171,
+      "foregroundFraction": 0.5395,
+      "path": "assets/products/cutouts/3033.png"
+    },
+    "2971": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6a1416d5c6da7dc06c24367e7d8c5393011502ec7e962f81da87d05da708ccd0",
+      "rgbPreserved": true,
+      "width": 514,
+      "height": 291,
+      "foregroundFraction": 0.3138,
+      "path": "assets/products/cutouts/2971.png"
+    },
+    "90": {
+      "status": "ready",
+      "mode": "reviewed package outline: The source is already a frontal product scan. Its printed package frame must be kept intact.",
+      "sourceSha256": "4e423cb579b83c28d464a6a7a6de9b9ff40b0227ee0afb256e823f7d49a8c7fb",
+      "rgbPreserved": true,
+      "width": 1582,
+      "height": 950,
+      "foregroundFraction": 0.9712,
+      "path": "assets/products/cutouts/90.png"
+    },
+    "1773": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f49316955b3059c639df442c3979b5e95b19df3b0757d2373c1bca2b103d6a68",
+      "rgbPreserved": true,
+      "width": 1392,
+      "height": 788,
+      "foregroundFraction": 0.4338,
+      "path": "assets/products/cutouts/1773.png"
+    },
+    "440": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "462f8966d1a0d99b3433b8e56d60fdf8279e1f866ec91cf5f2c9416eae2bebcc",
+      "rgbPreserved": true,
+      "width": 588,
+      "height": 331,
+      "foregroundFraction": 0.5625,
+      "path": "assets/products/cutouts/440.png"
+    },
+    "1901": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "908805fb12ca4d57f13c3ecd81a2285f6c7972ad6f9558b2287cc5e1fc0dfb84",
+      "rgbPreserved": true,
+      "width": 1064,
+      "height": 602,
+      "foregroundFraction": 0.4451,
+      "path": "assets/products/cutouts/1901.png"
+    },
+    "441": {
+      "status": "ready",
+      "mode": "reviewed package outline: The catalog photo shows three variants; isolate the named Chespin product on the left.",
+      "sourceSha256": "530609085c01e5fcb31e17c878d661b9f2d1135932c9e6d6a9e8e59f99b9ec7e",
+      "rgbPreserved": true,
+      "width": 588,
+      "height": 331,
+      "foregroundFraction": 0.2175,
+      "path": "assets/products/cutouts/441.png"
+    },
+    "402": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "361777c5c3b0cccf343dc93648757d9dd22841f122f3b47267beeee211af927f",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4417,
+      "path": "assets/products/cutouts/402.png"
+    },
+    "313": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "3362780a77bc87d1f090d93104f599e3ea74295ddbe8aae5e890b52455ca2e0b",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2287,
+      "path": "assets/products/cutouts/313.png"
+    },
+    "423": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "3644a69801a6641fae3ac96e605055e6720fd461de1289e9b7a00804d368cc8f",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.7407,
+      "path": "assets/products/cutouts/423.png"
+    },
+    "7260": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f4a85d6fed5e2d37b14760ba1f7f1bc62c333f82cef4ee026502ec131f1a64f5",
+      "rgbPreserved": true,
+      "width": 360,
+      "height": 204,
+      "foregroundFraction": 0.4649,
+      "path": "assets/products/cutouts/7260.png"
+    },
+    "426": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "a1e4d605f26c32b76580c372e6a7588384b2913f63309071797a777bbd63e475",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4092,
+      "path": "assets/products/cutouts/426.png"
+    },
+    "306": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "81ffce1141f5093ed4a031f42272bb861faa124effe132c15ce70fa76b99b0af",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4152,
+      "path": "assets/products/cutouts/306.png"
+    },
+    "420": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "f7fdb98f6f0b4ceea7e8705678c6b456932be77f8ea795023682b12692aa4184",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4106,
+      "path": "assets/products/cutouts/420.png"
+    },
+    "296": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "6babd2930325b2758ec5d9be7915cfe60c5e524357aa31c50934f8137300a367",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3894,
+      "path": "assets/products/cutouts/296.png"
+    },
+    "409": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "7ef55d6023b6f7751af1067a540ba30552736a58f575fac56be0f87cddd11739",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4374,
+      "path": "assets/products/cutouts/409.png"
+    },
+    "403": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "f6741f97bdbfece7449d770bfef8d451de1f2e944db32a1481c7bfd94fd16471",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4129,
+      "path": "assets/products/cutouts/403.png"
+    },
+    "2117": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "07e613bdc805dc6b3df5934399783e97023a9f6da09883780b677ccb4771ba9f",
+      "rgbPreserved": true,
+      "width": 408,
+      "height": 231,
+      "foregroundFraction": 0.3906,
+      "path": "assets/products/cutouts/2117.png"
+    },
+    "253": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "c18910b5c0f0de030e480258fd6fdf75d3713fbcd2e7a0e85173c652ce3bd92f",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3913,
+      "path": "assets/products/cutouts/253.png"
+    },
+    "89": {
+      "status": "ready",
+      "mode": "reviewed package outline: The source is already a frontal product scan. Its printed package frame must be kept intact.",
+      "sourceSha256": "984dc0c417eafdc27507769ef902b416c432ba6236b2e12708d67d5eb2991807",
+      "rgbPreserved": true,
+      "width": 1588,
+      "height": 956,
+      "foregroundFraction": 0.9714,
+      "path": "assets/products/cutouts/89.png"
+    },
+    "389": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "e3e311eee7df5520d7a5d9f5f4a7b35a65d1592f29feb644158af57d5df5e96f",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5896,
+      "path": "assets/products/cutouts/389.png"
+    },
+    "3149": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "bb6c196a806d35e27ee834aff290b75349346951a23348131d3e36a08ea543b5",
+      "rgbPreserved": true,
+      "width": 521,
+      "height": 295,
+      "foregroundFraction": 0.3526,
+      "path": "assets/products/cutouts/3149.png"
+    },
+    "3145": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "21f34499fff396e5b33291b114e1a28e91c85efaec224c51f22e85c55447f478",
+      "rgbPreserved": true,
+      "width": 364,
+      "height": 206,
+      "foregroundFraction": 0.5219,
+      "path": "assets/products/cutouts/3145.png"
+    },
+    "591": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b14d98818ba66c11b1148d5e831c4ea0f10957d8ecafff31b300bb2192066d94",
+      "rgbPreserved": true,
+      "width": 661,
+      "height": 374,
+      "foregroundFraction": 0.4698,
+      "path": "assets/products/cutouts/591.png"
+    },
+    "251": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "3c294b602d152627fd1ed27e08f3b8dad0978f700b6538d69e1a1cfeef72c4f6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4129,
+      "path": "assets/products/cutouts/251.png"
+    },
+    "3152": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e5495ee0e2490ca24fe875eef396d66dbb1eac67285cfc0d50daf608974d662a",
+      "rgbPreserved": true,
+      "width": 436,
+      "height": 247,
+      "foregroundFraction": 0.3455,
+      "path": "assets/products/cutouts/3152.png"
+    },
+    "323": {
+      "status": "ready",
+      "mode": "reviewed package outline: Retain the dark side panel of the white Generations ETB, which blends into the promotional backdrop.",
+      "sourceSha256": "c48e0185489ba5f292ad50c52ec84e44362399c41ab1fd13dfcd57db46a793c2",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3403,
+      "path": "assets/products/cutouts/323.png"
+    },
+    "289": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "25edde247e6c63d5a425221bb442a1e7c4b7fc937a021cdc4e05c59d4c01caa9",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3948,
+      "path": "assets/products/cutouts/289.png"
+    },
+    "315": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "ed61b46ccd471c45471b81235b6661c610b58fb42ea53eedec7767e82da72086",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5571,
+      "path": "assets/products/cutouts/315.png"
+    },
+    "263": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "78909b79943651db87f5b94144147ccfdbc8555808d6a62ef9374c66ac535312",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.441,
+      "path": "assets/products/cutouts/263.png"
+    },
+    "3184": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6a731ecc616f7dbec47813e6a0c24b56e6b23ae331245612c19b9e98dfbadc62",
+      "rgbPreserved": true,
+      "width": 1368,
+      "height": 774,
+      "foregroundFraction": 0.5265,
+      "path": "assets/products/cutouts/3184.png"
+    },
+    "290": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "0642e4eeea2d9743cc8cec64197594ea8adf7be6c92f841bab760a87052b1190",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5966,
+      "path": "assets/products/cutouts/290.png"
+    },
+    "3253": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "63d8f00129a784f3ce91c7105d0ae9ab843c395b928faa5f9c33f3e4888f3380",
+      "rgbPreserved": true,
+      "width": 1071,
+      "height": 606,
+      "foregroundFraction": 0.581,
+      "path": "assets/products/cutouts/3253.png"
+    },
+    "3249": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "17d8a9b772ac7690bac8711e91680a03371e243dfcdbb30165070de3dfbde1cf",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3756,
+      "path": "assets/products/cutouts/3249.png"
+    },
+    "1421": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d0c179f0fcc4277690ba3daa0a09cfa498515d11915f4878e360b7d748454aba",
+      "rgbPreserved": true,
+      "width": 1755,
+      "height": 993,
+      "foregroundFraction": 0.5303,
+      "path": "assets/products/cutouts/1421.png"
+    },
+    "1518": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "3d2060150f2ff95afe89725917deeafc482beae20434d3227ef2489e1116999b",
+      "rgbPreserved": true,
+      "width": 1479,
+      "height": 837,
+      "foregroundFraction": 0.5741,
+      "path": "assets/products/cutouts/1518.png"
+    },
+    "1900": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f7b59ef732fe8a9c220de065dd22457b2f0f830e40730be97f8f87973708e940",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.4072,
+      "path": "assets/products/cutouts/1900.png"
+    },
+    "2011": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5c379d9daa73c5fa3958f958a60e8eaf83e6fe4fe3747a080c78969e99e79cb1",
+      "rgbPreserved": true,
+      "width": 2071,
+      "height": 1172,
+      "foregroundFraction": 0.3248,
+      "path": "assets/products/cutouts/2011.png"
+    },
+    "1538": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "96051a43f1926e8b095b10d61daa50019fec8f070bbbf0d5402b4141752eaf5c",
+      "rgbPreserved": true,
+      "width": 2152,
+      "height": 1218,
+      "foregroundFraction": 0.5619,
+      "path": "assets/products/cutouts/1538.png"
+    },
+    "2693": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "162563a4fcc03bde27712e786e4e00028e816bd531f0dc87e96ab39c89e003ea",
+      "rgbPreserved": true,
+      "width": 1663,
+      "height": 941,
+      "foregroundFraction": 0.2959,
+      "path": "assets/products/cutouts/2693.png"
+    },
+    "1694": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c186fd67547684ec22ac76ab7ebae84d79e6815be8d0a9642ab928f99dd2f914",
+      "rgbPreserved": true,
+      "width": 2154,
+      "height": 1219,
+      "foregroundFraction": 0.5661,
+      "path": "assets/products/cutouts/1694.png"
+    },
+    "2665": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "35110100a0a243ffc188735b26b3b03ece1f6beeb268180c3a366a082e9148f7",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3837,
+      "path": "assets/products/cutouts/2665.png"
+    },
+    "1724": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "11496585d09390e53b9a717a2585c78c504fbcdbba994425ae42e3d5db44381d",
+      "rgbPreserved": true,
+      "width": 1580,
+      "height": 894,
+      "foregroundFraction": 0.2602,
+      "path": "assets/products/cutouts/1724.png"
+    },
+    "1772": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "76a8b9b5e0d1112eb936f35c1ef676637bc927c35b1c30b91291e383e55565e4",
+      "rgbPreserved": true,
+      "width": 2154,
+      "height": 1219,
+      "foregroundFraction": 0.651,
+      "path": "assets/products/cutouts/1772.png"
+    },
+    "2079": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "69d18b9a3dec0cc4ae39eeec8dddcac7b71d69353062453c156c7abb3a073065",
+      "rgbPreserved": true,
+      "width": 4003,
+      "height": 2265,
+      "foregroundFraction": 0.6736,
+      "path": "assets/products/cutouts/2079.png"
+    },
+    "1846": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c5358a75134d7b892e90ac271153b768957e5e840472021b54a66add4c86c91d",
+      "rgbPreserved": true,
+      "width": 2152,
+      "height": 1218,
+      "foregroundFraction": 0.5283,
+      "path": "assets/products/cutouts/1846.png"
+    },
+    "1845": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ef182ec6cda4f42e063fede946e43ad1e1bc2222939e3fcc7b05ab51841d44c7",
+      "rgbPreserved": true,
+      "width": 1923,
+      "height": 1088,
+      "foregroundFraction": 0.5449,
+      "path": "assets/products/cutouts/1845.png"
+    },
+    "1841": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "6d2ac4b86d40f80977ef8448fb45d869f1a03076410a6085d0f1b7d950a09a9f",
+      "rgbPreserved": true,
+      "width": 889,
+      "height": 503,
+      "foregroundFraction": 0.3118,
+      "path": "assets/products/cutouts/1841.png"
+    },
+    "2103": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "59261cca6edeb6adf40f8ca68964b05ff5b16d5a21e2f65e9663e8f00ceb83da",
+      "rgbPreserved": true,
+      "width": 1956,
+      "height": 1107,
+      "foregroundFraction": 0.6896,
+      "path": "assets/products/cutouts/2103.png"
+    },
+    "1978": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "96d53ffa82213377d830b42daa960775685cec08675f25c321bc67acf7b963e5",
+      "rgbPreserved": true,
+      "width": 1585,
+      "height": 897,
+      "foregroundFraction": 0.3598,
+      "path": "assets/products/cutouts/1978.png"
+    },
+    "2119": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "cdd935895899f045775cc2f80141fd998374f7935e8ecbac00b969c3eaa6db03",
+      "rgbPreserved": true,
+      "width": 1069,
+      "height": 605,
+      "foregroundFraction": 0.7109,
+      "path": "assets/products/cutouts/2119.png"
+    },
+    "2061": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2243275d360bc950d959fd0014e97db0aebc1f80e81e7513cceeab46beaf0e40",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3603,
+      "path": "assets/products/cutouts/2061.png"
+    },
+    "2080": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5a481aac63adbf276b4498af145395363a663feca108b18f9f34813b1f380511",
+      "rgbPreserved": true,
+      "width": 3270,
+      "height": 1850,
+      "foregroundFraction": 0.5813,
+      "path": "assets/products/cutouts/2080.png"
+    },
+    "3551": {
+      "status": "ready",
+      "mode": "reviewed package outline: This image is already a front scan of the physical product; the black and white framing is printed packaging, not a removable studio backdrop.",
+      "sourceSha256": "2789054f661be18c86829b9350e65a5168e670c52f25e80c3379dacc7cd2717c",
+      "rgbPreserved": true,
+      "width": 1537,
+      "height": 870,
+      "foregroundFraction": 0.9699,
+      "path": "assets/products/cutouts/3551.png"
+    },
+    "8874": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f412816840f8144ae8b9080484e39dc1a46e0e03d3b9b53e8ec080888d78a016",
+      "rgbPreserved": true,
+      "width": 1166,
+      "height": 660,
+      "foregroundFraction": 0.2521,
+      "path": "assets/products/cutouts/8874.png"
+    },
+    "2094": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7724af6c78b0896b635881078a40d9cf509489b9927ceda43c43a4431d1606f7",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3067,
+      "path": "assets/products/cutouts/2094.png"
+    },
+    "2082": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "17468666b0bb8e98bef1fcc8a6b9291eec7f8abc02bbc0055dcfbc69ddb37653",
+      "rgbPreserved": true,
+      "width": 3270,
+      "height": 1850,
+      "foregroundFraction": 0.5811,
+      "path": "assets/products/cutouts/2082.png"
+    },
+    "8875": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ad4f63be28da9608ba5abdc0acb2909424361bc288fe020f1dda999c6f14dd91",
+      "rgbPreserved": true,
+      "width": 1166,
+      "height": 660,
+      "foregroundFraction": 0.2484,
+      "path": "assets/products/cutouts/8875.png"
+    },
+    "31": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "82e9d6b9da00bfa8431e8adefdb41c39bf99ed23e0ecd85b10dca4c57c7587e9",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4271,
+      "path": "assets/products/cutouts/31.png"
+    },
+    "119": {
+      "status": "ready",
+      "mode": "reviewed package outline: Manual outline separates the physical Mythical Squishy package from the matching decorative backdrop.",
+      "sourceSha256": "ab28843a5d4947d410852a542b2de11cf1756315db257b7bb0d67a3ecc49af17",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5181,
+      "path": "assets/products/cutouts/119.png"
+    },
+    "50": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "c1263ad13deadbb633d1b5ba20c29a24bd4d85c4c7c89d1d920a9f5c427bb446",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3884,
+      "path": "assets/products/cutouts/50.png"
+    },
+    "626": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "57fa649f8a2c3cb196b28a8eed7114c078388ee3c70e296ca9a216ea96f65f58",
+      "rgbPreserved": true,
+      "width": 807,
+      "height": 457,
+      "foregroundFraction": 0.3235,
+      "path": "assets/products/cutouts/626.png"
+    },
+    "45": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "edcf4288014369526e4e247e93080c39ca7a35378670d9d8c1f792145e6f1023",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3895,
+      "path": "assets/products/cutouts/45.png"
+    },
+    "1675": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "342a131ded459ba0f60736d9fdf761eaec71d145e6089e713aad78353d2b4331",
+      "rgbPreserved": true,
+      "width": 5346,
+      "height": 3025,
+      "foregroundFraction": 0.5617,
+      "path": "assets/products/cutouts/1675.png"
+    },
+    "22": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "c8a3852ca63db944e5146a35b7995ba954b225c79947f4d26f954e72c322bd12",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3907,
+      "path": "assets/products/cutouts/22.png"
+    },
+    "4": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "984670659b43d8c34748a20e68c72f05aab03cb226d808a3881a60872d182eeb",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5171,
+      "path": "assets/products/cutouts/4.png"
+    },
+    "349": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "e3c593c558ad32f8e411ddb4d1888248fa92a3a9904b0843fa104e8b607aa468",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.7443,
+      "path": "assets/products/cutouts/349.png"
+    },
+    "94": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "a867045548c0c71ce67321219ba7986c930687fe5d04327fef55243c3c6666a2",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5623,
+      "path": "assets/products/cutouts/94.png"
+    },
+    "98": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8d1ba6ef568acecf411eca521ce7307410cfdd28f7b4a2dbe64393e8d3fe9277",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5259,
+      "path": "assets/products/cutouts/98.png"
+    },
+    "1392": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "827ec80bae5071c6c78f2d821f89d995e5bf46ac5e310610e2bb8d26e4570dc8",
+      "rgbPreserved": true,
+      "width": 1580,
+      "height": 894,
+      "foregroundFraction": 0.4889,
+      "path": "assets/products/cutouts/1392.png"
+    },
+    "355": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "e37036bd045db252255d01707d135e6ddcc5f5093fe0a2f4d183af3bf59da87c",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4673,
+      "path": "assets/products/cutouts/355.png"
+    },
+    "577": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "f1400a14cafe95c47c549da74bb824d3a9cc289c12035d403418bc5258ac4584",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4566,
+      "path": "assets/products/cutouts/577.png"
+    },
+    "1358": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f94e54ae9bb854380e7259d18a02d75a5cc71ea9dde5c0e51ac57ee2eed78c5b",
+      "rgbPreserved": true,
+      "width": 2138,
+      "height": 1210,
+      "foregroundFraction": 0.6689,
+      "path": "assets/products/cutouts/1358.png"
+    },
+    "967": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b440e57f59496363bf5cc05712b4b7847610a89967c9dc898c179f3b4a787c87",
+      "rgbPreserved": true,
+      "width": 2297,
+      "height": 1300,
+      "foregroundFraction": 0.4827,
+      "path": "assets/products/cutouts/967.png"
+    },
+    "1352": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4f62f9cbcd854c2c1243d229a54c5b3ab4b7b0fd6c1b615400dfa98213b314f5",
+      "rgbPreserved": true,
+      "width": 2577,
+      "height": 1458,
+      "foregroundFraction": 0.5267,
+      "path": "assets/products/cutouts/1352.png"
+    },
+    "1349": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ba9e92482df4b995a2a15545404d5631c8d730b34f3531c55bd2a140679cfdbf",
+      "rgbPreserved": true,
+      "width": 1944,
+      "height": 1100,
+      "foregroundFraction": 0.6025,
+      "path": "assets/products/cutouts/1349.png"
+    },
+    "1395": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "a2e937d804b019eb1479790e65c2e02079dcb1b4a9418a9d6d4958f3f6a6f0c5",
+      "rgbPreserved": true,
+      "width": 1505,
+      "height": 852,
+      "foregroundFraction": 0.4952,
+      "path": "assets/products/cutouts/1395.png"
+    },
+    "2519": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "916b53f81c6710bbb16705210acf836b059922f49630edbbfdeb411fb45adaab",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3623,
+      "path": "assets/products/cutouts/2519.png"
+    },
+    "3529": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "fbdb9cd9a9a48de01f4cb330439ab54e3dd87f98b9007243af09c09aa402b8e8",
+      "rgbPreserved": true,
+      "width": 1719,
+      "height": 973,
+      "foregroundFraction": 0.526,
+      "path": "assets/products/cutouts/3529.png"
+    },
+    "3540": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d1e0f966235b28194d57e3aa46efa1c2840b97cc950fb95fa003873bf8994df6",
+      "rgbPreserved": true,
+      "width": 1396,
+      "height": 790,
+      "foregroundFraction": 0.7047,
+      "path": "assets/products/cutouts/3540.png"
+    },
+    "8996": {
+      "status": "ready",
+      "mode": "reviewed package outline: The source is already a frontal product scan. Its printed package frame must be kept intact.",
+      "sourceSha256": "2afa5072fb1092802c0464eccb974bbcdbbecc18e5a044bd3b04219ad5e0a9d6",
+      "rgbPreserved": true,
+      "width": 963,
+      "height": 545,
+      "foregroundFraction": 0.9705,
+      "path": "assets/products/cutouts/8996.png"
+    },
+    "3542": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "aca9f55cd1fa38fc1542fc4b7d3c2e820a824b176ba8f3b5375de4cdb067ccc3",
+      "rgbPreserved": true,
+      "width": 1362,
+      "height": 771,
+      "foregroundFraction": 0.7244,
+      "path": "assets/products/cutouts/3542.png"
+    },
+    "7426": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "acfc9d3becb595bb415a8abd5aacc66ffa5b15c5d8df5c0da5292c68d779f9a5",
+      "rgbPreserved": true,
+      "width": 1719,
+      "height": 973,
+      "foregroundFraction": 0.5233,
+      "path": "assets/products/cutouts/7426.png"
+    },
+    "8851": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b0f865360994e6ca8db81da32f34b4a309008a801f3fa5c5f23c02fa956e96c9",
+      "rgbPreserved": true,
+      "width": 1703,
+      "height": 964,
+      "foregroundFraction": 0.53,
+      "path": "assets/products/cutouts/8851.png"
+    },
+    "8857": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "eb6b61494e014449bb605642ccac022ecc4023012b40273355d1f3e368b56416",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.333,
+      "path": "assets/products/cutouts/8857.png"
+    },
+    "8932": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5607e3003c1b659036eb3c9f4474c99ea8ca71edf18affdf954180639c6eb172",
+      "rgbPreserved": true,
+      "width": 1719,
+      "height": 973,
+      "foregroundFraction": 0.5224,
+      "path": "assets/products/cutouts/8932.png"
+    },
+    "8927": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f71fa344044f6216d86037e312efb696f77003ad75afadd93970e85ec478ebe9",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3337,
+      "path": "assets/products/cutouts/8927.png"
+    },
+    "8961": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "fa703c907fc6ca64710b33a9b6631f8b24db4298a7bbc63aab8e466f376474da",
+      "rgbPreserved": true,
+      "width": 1719,
+      "height": 973,
+      "foregroundFraction": 0.5222,
+      "path": "assets/products/cutouts/8961.png"
+    },
+    "8989": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e77e59e2b676a226dddf99c9a79fdc9f28395fb4c8c522d2091a31fe46b251b6",
+      "rgbPreserved": true,
+      "width": 1483,
+      "height": 839,
+      "foregroundFraction": 0.607,
+      "path": "assets/products/cutouts/8989.png"
+    },
+    "8990": {
+      "status": "ready",
+      "mode": "reviewed package outline: Preserve the complete white-and-green UPC package front; its white printed face is not studio background.",
+      "sourceSha256": "b725e21de4df393f79d6dd11dea743ff58816f3896d0852dfe0517f280cbb41f",
+      "rgbPreserved": true,
+      "width": 1071,
+      "height": 606,
+      "foregroundFraction": 0.902,
+      "path": "assets/products/cutouts/8990.png"
+    },
+    "8974": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "11922470f15651ec2af1ed011c943dac4a80cf287e87930f68c57372ca9fddd4",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3701,
+      "path": "assets/products/cutouts/8974.png"
+    },
+    "9016": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c2a3539093da9caf8aaa636d3e652050a6eb88e3328ff4abe43e5da0bff3bcf9",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3334,
+      "path": "assets/products/cutouts/9016.png"
+    },
+    "273": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "9c913bd40f6e85fe04483ef66dfb76b330cb40eb9c0aa291b07ea2858718e122",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.608,
+      "path": "assets/products/cutouts/273.png"
+    },
+    "265": {
+      "status": "ready",
+      "mode": "reviewed package outline: Select the named Entei blister from the three photographed variants.",
+      "sourceSha256": "c096a99eb058c8f7ca1f1bb9ffc8b71dad41bcf6eaea6c16e7d30c722a8d0d5f",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.1824,
+      "path": "assets/products/cutouts/265.png"
+    },
+    "3298": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e495c4952ed946b57a23e8c009a33ae5785dcb9dec7209f8f322e247c236c972",
+      "rgbPreserved": true,
+      "width": 1624,
+      "height": 919,
+      "foregroundFraction": 0.5261,
+      "path": "assets/products/cutouts/3298.png"
+    },
+    "3297": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "bb186fa4e5fc02013a20bbe20102e521a07dad8ed6120a6b736bf14a7576f262",
+      "rgbPreserved": true,
+      "width": 846,
+      "height": 479,
+      "foregroundFraction": 0.4125,
+      "path": "assets/products/cutouts/3297.png"
+    },
+    "262": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "a327d7463f2e6cd95c76c46a86e49a94ab712c2615e79aadb09f4adc7cb0652b",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3678,
+      "path": "assets/products/cutouts/262.png"
+    },
+    "3316": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f51be273212f9f773a21119e35763e6ba8a3bd5f8839a3f115f1c4db93ded00a",
+      "rgbPreserved": true,
+      "width": 1246,
+      "height": 705,
+      "foregroundFraction": 0.611,
+      "path": "assets/products/cutouts/3316.png"
+    },
+    "3318": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "863be0e79b7a8b21aa0feba56c7ccbd6ff7ad98e147b0d82901a1fd10dd6bc53",
+      "rgbPreserved": true,
+      "width": 1094,
+      "height": 619,
+      "foregroundFraction": 0.3553,
+      "path": "assets/products/cutouts/3318.png"
+    },
+    "246": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "852da38a69ab4098b46f4eb65b2ed865f99856f9fb6cc13b103b6e2b9d8793d6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3402,
+      "path": "assets/products/cutouts/246.png"
+    },
+    "3328": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "3affc9e36cb5a42d1a51f8673b313f1f541c91761ac3865b5ac6c73d581f42a8",
+      "rgbPreserved": true,
+      "width": 1661,
+      "height": 940,
+      "foregroundFraction": 0.5498,
+      "path": "assets/products/cutouts/3328.png"
+    },
+    "3322": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "23ffe2e75ed69c95016264321035a00fe13ffb5f486e7d109180320ca156862c",
+      "rgbPreserved": true,
+      "width": 1599,
+      "height": 905,
+      "foregroundFraction": 0.5892,
+      "path": "assets/products/cutouts/3322.png"
+    },
+    "3330": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8487845c7041a660790e039734d0ef8c81eedafcf3c689502a99c4b35c201183",
+      "rgbPreserved": true,
+      "width": 673,
+      "height": 381,
+      "foregroundFraction": 0.3626,
+      "path": "assets/products/cutouts/3330.png"
+    },
+    "236": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "ed7fdeaecc30e04164c910a7ce314a012fdee8469675f13888c173b8efd20052",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5618,
+      "path": "assets/products/cutouts/236.png"
+    },
+    "3338": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "a8fb6b76594b092f7b7455b9f2239eea9f20dd2119fa02ea00cb5cea87518178",
+      "rgbPreserved": true,
+      "width": 355,
+      "height": 201,
+      "foregroundFraction": 0.5792,
+      "path": "assets/products/cutouts/3338.png"
+    },
+    "226": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "73167e9ae18556b2274e57b443d2a8ccee2d9ba73e94af8fd153c231112f423d",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3831,
+      "path": "assets/products/cutouts/226.png"
+    },
+    "215": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "2e8fa64bf029ae96cc4e239a4f88a5c1d8bf7db123f5cbe51182549e80700404",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.585,
+      "path": "assets/products/cutouts/215.png"
+    },
+    "3355": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d8589f74827c8bffba1bbd06ade40e67faa304f77f03c8413607e41ff3634972",
+      "rgbPreserved": true,
+      "width": 1656,
+      "height": 937,
+      "foregroundFraction": 0.5177,
+      "path": "assets/products/cutouts/3355.png"
+    },
+    "203": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "3f8b96ad388b00f7a6b1f4515ec8e65db93c39aed061b67e7a17c1ccf96f2827",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3983,
+      "path": "assets/products/cutouts/203.png"
+    },
+    "3373": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "490ed2ae3a69443475be6c63413d6ab47cbfe8f79517213c825b319589de18c9",
+      "rgbPreserved": true,
+      "width": 811,
+      "height": 459,
+      "foregroundFraction": 0.4453,
+      "path": "assets/products/cutouts/3373.png"
+    },
+    "197": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "cd07a06997bcb52b6727731ced59cb6d06e5f6bd40d9a543b0f1b4337a02fd0f",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3682,
+      "path": "assets/products/cutouts/197.png"
+    },
+    "3385": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "91dea6bd1159f14b070d748b370309347ee0392f6418bc62936012ceafd1a02b",
+      "rgbPreserved": true,
+      "width": 733,
+      "height": 415,
+      "foregroundFraction": 0.4572,
+      "path": "assets/products/cutouts/3385.png"
+    },
+    "191": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "c5db12932e7c146b05d4e411d3ccf94f758ebb3d41771af27abe63c9dcb52c3b",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.427,
+      "path": "assets/products/cutouts/191.png"
+    },
+    "195": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "5f712436a605f47c14dd5050611793d68f81d5304ee87ab8d8287a9f2b655145",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4798,
+      "path": "assets/products/cutouts/195.png"
+    },
+    "183": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "751a64d791624ae85bdf0e63cff1d577c7c3ba1b1cfbd2e971dc2b9014eb5153",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3966,
+      "path": "assets/products/cutouts/183.png"
+    },
+    "189": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "8dc64f240a14d8cadcf9abe78f885b2ca03da17c5f4c772219dbdab2f88ec8b7",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3942,
+      "path": "assets/products/cutouts/189.png"
+    },
+    "182": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "277c9d3070100e48d23cb5bd44e89ab0b8a27453bd615a94ae6ef3e715c18481",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3233,
+      "path": "assets/products/cutouts/182.png"
+    },
+    "3399": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7074c5e0df7c2ee623d1131c37be9bba3fa16fd29e99ac18743a947b15e555df",
+      "rgbPreserved": true,
+      "width": 1209,
+      "height": 684,
+      "foregroundFraction": 0.7039,
+      "path": "assets/products/cutouts/3399.png"
+    },
+    "1995": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2af3c3d2e4639c527030bf750d380221cc890e40a3cd787c0770a70f69a0a6e6",
+      "rgbPreserved": true,
+      "width": 1594,
+      "height": 902,
+      "foregroundFraction": 0.4836,
+      "path": "assets/products/cutouts/1995.png"
+    },
+    "163": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "2b952b39e8a26367ca3ae2d8c6f17a8138d401fea59d7ce5c2f58ab6c51c0fdb",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3597,
+      "path": "assets/products/cutouts/163.png"
+    },
+    "152": {
+      "status": "ready",
+      "mode": "reviewed package outline: This SKU is the Charizard tin. Follow the visible left tin, leaving out the separately sold Mewtwo tin and the promotional backdrop.",
+      "sourceSha256": "8981778b1964e83782dde1199b46b6db0cc933ebe0b7f434482e500b310b3a31",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2161,
+      "path": "assets/products/cutouts/152.png"
+    },
+    "154": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "4de54584988217c2d4577080a6595b1ce02fee2fd8b3ed8eb949b09572c3323e",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3558,
+      "path": "assets/products/cutouts/154.png"
+    },
+    "147": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "f86e053fa1435b7e21a3ae90e1a5e8d066ab97602a6a6881febed630a962c014",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3621,
+      "path": "assets/products/cutouts/147.png"
+    },
+    "68": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "0821dc9c4c89c4ccee54b69a105d9874a75b362c389eee3d16edccd966eec7d6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4324,
+      "path": "assets/products/cutouts/68.png"
+    },
+    "129": {
+      "status": "ready",
+      "mode": "reviewed package outline: Reviewed outline preserves the complete physical package and removes the promotional backdrop.",
+      "sourceSha256": "fffa02ba67ee1699a1776b58c4a47260a690e37e870583eaffae1efc7ecb26dc",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3562,
+      "path": "assets/products/cutouts/129.png"
+    },
+    "7395": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d66fd2510ebe82fee16e43f832b067d72af976f2339388527d1b432f1b9c01fd",
+      "rgbPreserved": true,
+      "width": 1332,
+      "height": 754,
+      "foregroundFraction": 0.586,
+      "path": "assets/products/cutouts/7395.png"
+    },
+    "7314": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "58d4b1f6b18bc5bdc258bdd32ca66be8d7349d85ce6a5e148abfe51ccead9256",
+      "rgbPreserved": true,
+      "width": 1649,
+      "height": 933,
+      "foregroundFraction": 0.395,
+      "path": "assets/products/cutouts/7314.png"
+    },
+    "961": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "92a661e23b256f0b2119446f09f13dfb5ed3bc6d881f1e427228c67255f46aae",
+      "rgbPreserved": true,
+      "width": 721,
+      "height": 408,
+      "foregroundFraction": 0.3805,
+      "path": "assets/products/cutouts/961.png"
+    },
+    "452": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "cdc4fd1dfe4abec944164ea0306f7d59180c35bab10ba5ba95fa2643ea4981bb",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3595,
+      "path": "assets/products/cutouts/452.png"
+    },
+    "456": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "1d3c0c71b264f22d12abc420a426f5b792bf6db26460caeb98bc68d91464e3ad",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5849,
+      "path": "assets/products/cutouts/456.png"
+    },
+    "459": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c74b2bce24641a9ad181570c102652a4cf1e1a5eba671c666657181eaab982e3",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3564,
+      "path": "assets/products/cutouts/459.png"
+    },
+    "462": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7b1b130a5ed2a264d5390994267f91fc229207b7665f226692a6f6117d64e76a",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5996,
+      "path": "assets/products/cutouts/462.png"
+    },
+    "478": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "726258b07bea76371c477b8ac3226c532af5f8a7e7d457447499a60b96a271ed",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5288,
+      "path": "assets/products/cutouts/478.png"
+    },
+    "2977": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "cf30c48b87df3f68a2d3987ce652b944ef8e833612bb04baddb5fae8e7cdef66",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.2959,
+      "path": "assets/products/cutouts/2977.png"
+    },
+    "482": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "18952347d8247debbdfe62bf53c4bdd813f482adb9993be4eeedac32c6c7fae1",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4087,
+      "path": "assets/products/cutouts/482.png"
+    },
+    "486": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "88ec9ace3dae5b352dd01421e3fdd3e78fd246a348d322374885036f71b504e4",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3655,
+      "path": "assets/products/cutouts/486.png"
+    },
+    "474": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7b34efe1908fe95870d224c9a85de2fb69949392bda440b4b96dd232c74660a8",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6002,
+      "path": "assets/products/cutouts/474.png"
+    },
+    "466": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2dcc8deccbcc411192dbe9cb38b43982cc65bd1056ede18a9d370d649ee50549",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4891,
+      "path": "assets/products/cutouts/466.png"
+    },
+    "470": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "76949ecef10c645a63408ddd8260ec67e74dbe7221fafa9aca8d933705fdd001",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5889,
+      "path": "assets/products/cutouts/470.png"
+    },
+    "490": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e202c701092c47f0d80bfd2bd8eba263d756fea1050a341079a98a1a67252127",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6144,
+      "path": "assets/products/cutouts/490.png"
+    },
+    "492": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "eb8fcd18078f0662bbce7b4a8bb286c67e9e2f82875e3c83e5deac7509024588",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5855,
+      "path": "assets/products/cutouts/492.png"
+    },
+    "494": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "9a123e6abbbbdf3db2c707b13ee44ff105000b177aad38ee0926333dcc3741fc",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6128,
+      "path": "assets/products/cutouts/494.png"
+    },
+    "496": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8184829a926de88b597ae24a443312361484a372590da9b436e6e2e7c2b4a5d0",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6072,
+      "path": "assets/products/cutouts/496.png"
+    },
+    "1624": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "99f7f34aaec92fd31bc6f14581dd407fed6e5378b5aef469ffad3c64747077d1",
+      "rgbPreserved": true,
+      "width": 654,
+      "height": 370,
+      "foregroundFraction": 0.4418,
+      "path": "assets/products/cutouts/1624.png"
+    },
+    "530": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8d18feb8a95712ec38870b70d1b0bf184988de2234eb8e35e3fbaa8dcb5b81ba",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3832,
+      "path": "assets/products/cutouts/530.png"
+    },
+    "1623": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "13d170db8b87a1a94cff26f9fe8d42830140d502baae4419139be8371d5c64c0",
+      "rgbPreserved": true,
+      "width": 654,
+      "height": 370,
+      "foregroundFraction": 0.4472,
+      "path": "assets/products/cutouts/1623.png"
+    },
+    "532": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f124998bc0f771adfec8895b2ef82cb468f79ecda8ddec17a537d5535737c8b1",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6179,
+      "path": "assets/products/cutouts/532.png"
+    },
+    "1622": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "65f2f3ae3e2b6d69c8ddb2940a869e61a29940f4b49474a69d0fc9f7e9bd4aef",
+      "rgbPreserved": true,
+      "width": 654,
+      "height": 370,
+      "foregroundFraction": 0.4763,
+      "path": "assets/products/cutouts/1622.png"
+    },
+    "534": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4d08af92efef1857292e58a6d6a81ba458038de90299e5933e8b5c62e48ab491",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6115,
+      "path": "assets/products/cutouts/534.png"
+    },
+    "1621": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "607dcb6116b918c1481c90334b02bf9fffddb8c8b61dc47baf77c656662a574b",
+      "rgbPreserved": true,
+      "width": 1613,
+      "height": 913,
+      "foregroundFraction": 0.4239,
+      "path": "assets/products/cutouts/1621.png"
+    },
+    "536": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "caf28192dbd0a7608e00bb1313dc1da969ad1729c47913fb692d63ce5a5f6e11",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4245,
+      "path": "assets/products/cutouts/536.png"
+    },
+    "1620": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ca44f567267005d52c88003266c270b4673de90af3104e80cbf24b07c07d9474",
+      "rgbPreserved": true,
+      "width": 919,
+      "height": 520,
+      "foregroundFraction": 0.5231,
+      "path": "assets/products/cutouts/1620.png"
+    },
+    "538": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f3e54094d2a729aaa9ce437e1cb1eef39ee20e3863293da462c2bea3db911dd4",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5313,
+      "path": "assets/products/cutouts/538.png"
+    },
+    "1619": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "970234dba0be764b21e4784cb8fdca3fb2157ddf0f352641d94892013cf37faf",
+      "rgbPreserved": true,
+      "width": 848,
+      "height": 480,
+      "foregroundFraction": 0.565,
+      "path": "assets/products/cutouts/1619.png"
+    },
+    "540": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "607368bea1e62f44e426f17a3aa1a54759503f8788a38c4e0f38e50e131f493e",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2607,
+      "path": "assets/products/cutouts/540.png"
+    },
+    "1618": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c77ceb344e3b6ddb9f79d582b149d6c8621b6ec39b0b7ebd876620e8e2906ffa",
+      "rgbPreserved": true,
+      "width": 756,
+      "height": 428,
+      "foregroundFraction": 0.5615,
+      "path": "assets/products/cutouts/1618.png"
+    },
+    "542": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "90818afdfe38bc1e3bb337be876e9c4de5d62030024ae2f5cd8b64807aea54f2",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.421,
+      "path": "assets/products/cutouts/542.png"
+    },
+    "2960": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "53bddc688e96c9b75946c090a2c335ab4c48095d4c56340fa2ad06d051b7a218",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.2885,
+      "path": "assets/products/cutouts/2960.png"
+    },
+    "498": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "898080d3ef73adc3174741c6d405f835bc80c709d321ee06f74bea655052c57d",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5957,
+      "path": "assets/products/cutouts/498.png"
+    },
+    "500": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ae3f13468ffbe4c51e6452b62da16311b0341bf61d2abc6407aebbeb579d0021",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6193,
+      "path": "assets/products/cutouts/500.png"
+    },
+    "502": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "86835f6d58d39e57d9a4593221e4c93385541ba38aae0eec60120ec10f97f4f2",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4459,
+      "path": "assets/products/cutouts/502.png"
+    },
+    "504": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "93a0662b7a72f8241296503a7406f415303579b0f9ce262c6631717ec7b0d64e",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5854,
+      "path": "assets/products/cutouts/504.png"
+    },
+    "506": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c17bdf5a4f7457cdf58b1a3f0fd3706b1aa2e3a1100ea983fa5dfd129cb63c3a",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3099,
+      "path": "assets/products/cutouts/506.png"
+    },
+    "508": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "3ced5c7f393766306d45f649eb58d46b5217ab335ba1c503ede8bdeac33b52a6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2656,
+      "path": "assets/products/cutouts/508.png"
+    },
+    "2994": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5e9a04d02e7412289d77fcd1f3b7bc96ba899377d7893e7cc833265fbc994b3b",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.2859,
+      "path": "assets/products/cutouts/2994.png"
+    },
+    "510": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "87e4f86d90d063194a42acd2d4ce4e6293d0ac2842c3283d71d9a8a69058344b",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.5955,
+      "path": "assets/products/cutouts/510.png"
+    },
+    "512": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "45a56c816d072bb4ef8a0827f73e0d96d2a7441b2954ee06460347ffa415ad1d",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6082,
+      "path": "assets/products/cutouts/512.png"
+    },
+    "514": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e7b6c165f6e79c7cb7f972a2633ecb1a1109ba3659db3e61ca1d77c1ac9cfb25",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6109,
+      "path": "assets/products/cutouts/514.png"
+    },
+    "516": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d5e13d00a620a101cfada4831e1a7841ddeb3ffe3b8ccd9602b114a5b45b72a6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3407,
+      "path": "assets/products/cutouts/516.png"
+    },
+    "518": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "731b4e384b244c6ddcc5bc365befb4ca9c33e333ac14cd8607d07da785544481",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3351,
+      "path": "assets/products/cutouts/518.png"
+    },
+    "520": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "3d9092fea2f0df018a0bf1ba62f4388ccb9cc2084bd2bb6824611578f1c56364",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6013,
+      "path": "assets/products/cutouts/520.png"
+    },
+    "522": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "55f65c906c84927397c65bde2bae59a90ce67d6aee57b34936a50e6e1709fa8c",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3282,
+      "path": "assets/products/cutouts/522.png"
+    },
+    "524": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "46f10c12afb6a5477c54ff59c09131f0f99e19b2ced374710ef2ef31e31576de",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2544,
+      "path": "assets/products/cutouts/524.png"
+    },
+    "1626": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6531783f4896638b7b17b43c80269da36ec45bf47365d0861925e149fd755388",
+      "rgbPreserved": true,
+      "width": 371,
+      "height": 210,
+      "foregroundFraction": 0.4137,
+      "path": "assets/products/cutouts/1626.png"
+    },
+    "526": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "02aec3922dcd304585d1fcca878e6f22d3419ff0e13efe8eb6e351266a7d6f71",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3868,
+      "path": "assets/products/cutouts/526.png"
+    },
+    "1625": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ced4e6ca8b67d97ec06ddbc5012f6dabe8840aa513be488fe61695fc0e9b3d8d",
+      "rgbPreserved": true,
+      "width": 1626,
+      "height": 920,
+      "foregroundFraction": 0.3468,
+      "path": "assets/products/cutouts/1625.png"
+    },
+    "528": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "9d5d9414b9f5ed5934478933becd088820ad5ff5f099db8c2bead24b142990c8",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6105,
+      "path": "assets/products/cutouts/528.png"
+    },
+    "1617": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "001c0de9f6e51801e32f4d51e3a09fbca4fd75d09c3bc5c7b7767f27cf571ed7",
+      "rgbPreserved": true,
+      "width": 768,
+      "height": 435,
+      "foregroundFraction": 0.557,
+      "path": "assets/products/cutouts/1617.png"
+    },
+    "1616": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ba2cd595619c64eecfc9770e797ed0983519e84bdeaf7d998f218b61d703d514",
+      "rgbPreserved": true,
+      "width": 1272,
+      "height": 720,
+      "foregroundFraction": 0.4537,
+      "path": "assets/products/cutouts/1616.png"
+    },
+    "546": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "94fbd9a3cabfe4017ebd76e30189e63ab3161de8512029b73b91be11040c80b9",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.63,
+      "path": "assets/products/cutouts/546.png"
+    },
+    "548": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6e17e05f0367865b4972b6752abd67dd3e5180542034926471c3511707fb3717",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.6203,
+      "path": "assets/products/cutouts/548.png"
+    },
+    "1614": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "36937103bd5a9ac96b811887c0eb311bb2a2a38b7e8dc73a6047e018e745bd86",
+      "rgbPreserved": true,
+      "width": 851,
+      "height": 482,
+      "foregroundFraction": 0.5389,
+      "path": "assets/products/cutouts/1614.png"
+    },
+    "550": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8e00d1ce807e284e8f859b54bac30880926126b7db6b0c8b64002d8429cf3dab",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3583,
+      "path": "assets/products/cutouts/550.png"
+    },
+    "1612": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "81ab3c41e49ed25de546dfad32ae2d6ba1e3d1e4566dc297097aa4bbd15f0ae3",
+      "rgbPreserved": true,
+      "width": 1336,
+      "height": 756,
+      "foregroundFraction": 0.5501,
+      "path": "assets/products/cutouts/1612.png"
+    },
+    "554": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e7a5a65fcaf6908eb218e3bed4cb4f33532e6dc5d9455c541cb104835193c7a6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4652,
+      "path": "assets/products/cutouts/554.png"
+    },
+    "1611": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "183afff28f691b6570b2ea4cce760365019c47d1b356ea005ccc0d35a1cdc43b",
+      "rgbPreserved": true,
+      "width": 767,
+      "height": 434,
+      "foregroundFraction": 0.559,
+      "path": "assets/products/cutouts/1611.png"
+    },
+    "556": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b91892864ac5bcd85c90d2ea5818d7c4dc9577cc2940f0f9e66944165aaba8c4",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3558,
+      "path": "assets/products/cutouts/556.png"
+    },
+    "1610": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "1aeef6e0c4c17c9f7d7e551ddb7ee6706bb1e38e5dc20488ee23bd7f9091a5d2",
+      "rgbPreserved": true,
+      "width": 765,
+      "height": 433,
+      "foregroundFraction": 0.5352,
+      "path": "assets/products/cutouts/1610.png"
+    },
+    "558": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b99f3e2cf2770cabcd35ad7c169867622759d07b3004e3bce6f0f7b639e9e42c",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.336,
+      "path": "assets/products/cutouts/558.png"
+    },
+    "1613": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "baf011d757bd6a53617eeaab64aa2a4a4d4e43f97ae57eb8babada9bd99b7824",
+      "rgbPreserved": true,
+      "width": 654,
+      "height": 370,
+      "foregroundFraction": 0.4767,
+      "path": "assets/products/cutouts/1613.png"
+    },
+    "560": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "aeb82764ba98eda15db97f6947145c656e7926ad8990e6ea6e6cc6051007a4b6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3472,
+      "path": "assets/products/cutouts/560.png"
+    },
+    "3193": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2332d3c5702ddf6334758e242770c8a967083a1ba7ad27c9b25a6e991f6ff37f",
+      "rgbPreserved": true,
+      "width": 1329,
+      "height": 752,
+      "foregroundFraction": 0.5892,
+      "path": "assets/products/cutouts/3193.png"
+    },
+    "1607": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8c5725ccae1260e36efb3b1f15f0781e369f4beb1b760b6d0c70ff57efb223ab",
+      "rgbPreserved": true,
+      "width": 790,
+      "height": 447,
+      "foregroundFraction": 0.5229,
+      "path": "assets/products/cutouts/1607.png"
+    },
+    "1606": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f459636a897673351b24fb84090e3326d013060ca67a5015c7210e7eb6cddf1e",
+      "rgbPreserved": true,
+      "width": 1270,
+      "height": 719,
+      "foregroundFraction": 0.4414,
+      "path": "assets/products/cutouts/1606.png"
+    },
+    "1605": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f89243b1f1d7c91f11be7083b5ae038650bc3d738afc0b3c760d88393a3dd8d7",
+      "rgbPreserved": true,
+      "width": 1272,
+      "height": 720,
+      "foregroundFraction": 0.423,
+      "path": "assets/products/cutouts/1605.png"
+    },
+    "7341": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "25d8d1da1acf9b7aa1725ca33dfa7b313a5f448823ae8c7bc87f383c74b3d76c",
+      "rgbPreserved": true,
+      "width": 1057,
+      "height": 598,
+      "foregroundFraction": 0.5776,
+      "path": "assets/products/cutouts/7341.png"
+    },
+    "570": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4a48087cf0bf29bda8d56a2597e95cedff38b80be2c16962a6bc79be1a46f2dc",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3411,
+      "path": "assets/products/cutouts/570.png"
+    },
+    "1603": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "1e1d8e5ef2470da34b5c2bb5c257e013559226cc081fc07b60c9db74e7adfaf5",
+      "rgbPreserved": true,
+      "width": 1272,
+      "height": 720,
+      "foregroundFraction": 0.4402,
+      "path": "assets/products/cutouts/1603.png"
+    },
+    "572": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "0ae1998ceb4b0f51a2ed44a46b99ce5222d3d0de91ba48cfeca523724aede2ee",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3749,
+      "path": "assets/products/cutouts/572.png"
+    },
+    "1601": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f1875cc3bdf799096e8ecd1544cd346367287db781c780942163528733f22136",
+      "rgbPreserved": true,
+      "width": 1394,
+      "height": 789,
+      "foregroundFraction": 0.61,
+      "path": "assets/products/cutouts/1601.png"
+    },
+    "1602": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5b9882ed409fa3fc0221769efe1483229803a6e8511d58cf32a109b93dadc3f7",
+      "rgbPreserved": true,
+      "width": 1272,
+      "height": 720,
+      "foregroundFraction": 0.4383,
+      "path": "assets/products/cutouts/1602.png"
+    },
+    "574": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "bedc5752b4b26eaf55d89ea5ec25be64b781aabbaf3347488aced681836fbf2c",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3565,
+      "path": "assets/products/cutouts/574.png"
+    },
+    "3040": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5ccc1e93b2cb8c2d1825357e9ee73e494c69680e0958683ba602db55e6809593",
+      "rgbPreserved": true,
+      "width": 362,
+      "height": 205,
+      "foregroundFraction": 0.505,
+      "path": "assets/products/cutouts/3040.png"
+    },
+    "576": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d9dba1b2b1a21c86a1723408402653d3edc9c90778a704fb3e1fa2a48cf6ad13",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4342,
+      "path": "assets/products/cutouts/576.png"
+    },
+    "1599": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "180581b47027a7b77c3b53d7adb13b061b0f9a037d6d2e1084f86327467bff16",
+      "rgbPreserved": true,
+      "width": 760,
+      "height": 430,
+      "foregroundFraction": 0.572,
+      "path": "assets/products/cutouts/1599.png"
+    },
+    "7271": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "38e6f46035b25244f9df7c1c546b900e59a975b91252e8fa8fc0c772a93e5292",
+      "rgbPreserved": true,
+      "width": 486,
+      "height": 275,
+      "foregroundFraction": 0.3116,
+      "path": "assets/products/cutouts/7271.png"
+    },
+    "1598": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "cba9305c83320eb94a253a1bce0caaa25458414a26b4e66c0aa43cfb23023d34",
+      "rgbPreserved": true,
+      "width": 1732,
+      "height": 980,
+      "foregroundFraction": 0.3643,
+      "path": "assets/products/cutouts/1598.png"
+    },
+    "1556": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "343ebfe9de3e878c34f79a519d55f40add4aba00a73050b16985c37d0055d670",
+      "rgbPreserved": true,
+      "width": 1580,
+      "height": 894,
+      "foregroundFraction": 0.3661,
+      "path": "assets/products/cutouts/1556.png"
+    },
+    "438": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "4de4e8fa6189f2acc101d258884181112b17abc333939e277169bf905992fbaa",
+      "rgbPreserved": true,
+      "width": 588,
+      "height": 331,
+      "foregroundFraction": 0.6316,
+      "path": "assets/products/cutouts/438.png"
+    },
+    "3065": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f1dfa207fe69da66768c513c111833ad77c5a4cab55847c6f1b54de4401c1c71",
+      "rgbPreserved": true,
+      "width": 357,
+      "height": 202,
+      "foregroundFraction": 0.4855,
+      "path": "assets/products/cutouts/3065.png"
+    },
+    "3058": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "49e02f080e54144d3bb8717f7e7242a221f6111119bbe0bd980e26d5166f7f5e",
+      "rgbPreserved": true,
+      "width": 1011,
+      "height": 572,
+      "foregroundFraction": 0.5782,
+      "path": "assets/products/cutouts/3058.png"
+    },
+    "3078": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "a96ba4941c67b803ec4224bb209249d1db63ad4e80cb84543507f03f340c4b4e",
+      "rgbPreserved": true,
+      "width": 357,
+      "height": 202,
+      "foregroundFraction": 0.5095,
+      "path": "assets/products/cutouts/3078.png"
+    },
+    "3074": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8d52f2f0500ffe628fa9f9d1f24bded23b0be002cab63f1681e5133d054ce126",
+      "rgbPreserved": true,
+      "width": 355,
+      "height": 201,
+      "foregroundFraction": 0.5048,
+      "path": "assets/products/cutouts/3074.png"
+    },
+    "3081": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "32aec47d4c3a11899d7d1e21cda7056b73005ab25588235a1c894e9055e7992c",
+      "rgbPreserved": true,
+      "width": 1094,
+      "height": 619,
+      "foregroundFraction": 0.6039,
+      "path": "assets/products/cutouts/3081.png"
+    },
+    "3098": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ea34d1acd64b7c889d89e476cb14f3554292ef8ad6be77503280e6ad47a51320",
+      "rgbPreserved": true,
+      "width": 358,
+      "height": 203,
+      "foregroundFraction": 0.5087,
+      "path": "assets/products/cutouts/3098.png"
+    },
+    "3097": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "facc601578427d881643d5dc666181f19d92dfc3a842068cd06b421b73a71604",
+      "rgbPreserved": true,
+      "width": 357,
+      "height": 202,
+      "foregroundFraction": 0.501,
+      "path": "assets/products/cutouts/3097.png"
+    },
+    "1593": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "0b06eb63fbca3884d091629ef08ae6e38c6bfc67971acccd4745eb81d3d090aa",
+      "rgbPreserved": true,
+      "width": 1456,
+      "height": 824,
+      "foregroundFraction": 0.5831,
+      "path": "assets/products/cutouts/1593.png"
+    },
+    "446": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "1e10e0b5416830551c862e05021306f588dd6105ec7dee8e43de11a5b3585ac7",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3839,
+      "path": "assets/products/cutouts/446.png"
+    },
+    "2859": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "455a27aebe9829984db1afa8442282c3b72c9debca2e6e0b55ea9de2bdb2c73d",
+      "rgbPreserved": true,
+      "width": 360,
+      "height": 204,
+      "foregroundFraction": 0.5063,
+      "path": "assets/products/cutouts/2859.png"
+    },
+    "3113": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "76ceccd35345126fd4e558928fdea6ba9a5812b79f73430a9df57cec53b4e5d0",
+      "rgbPreserved": true,
+      "width": 1095,
+      "height": 620,
+      "foregroundFraction": 0.58,
+      "path": "assets/products/cutouts/3113.png"
+    },
+    "3115": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d6eb349da3c2ba4540ff4b300a6d0d73a464b05353b1d1eada7b93c896453aa9",
+      "rgbPreserved": true,
+      "width": 360,
+      "height": 204,
+      "foregroundFraction": 0.5039,
+      "path": "assets/products/cutouts/3115.png"
+    },
+    "3118": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b4e9cd1533d557b4fe862c13bb5eab8457a90457ec40340de05e3dd14b06c419",
+      "rgbPreserved": true,
+      "width": 360,
+      "height": 204,
+      "foregroundFraction": 0.5076,
+      "path": "assets/products/cutouts/3118.png"
+    },
+    "3132": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7f2bd96b83519dcb857467f90f9f4ac82b3c850b541e1c781f32f2482c80308a",
+      "rgbPreserved": true,
+      "width": 392,
+      "height": 222,
+      "foregroundFraction": 0.5187,
+      "path": "assets/products/cutouts/3132.png"
+    },
+    "3159": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2a25969ee593de06552f44b81a87ba32eede59916774ef6110df52613fe2196f",
+      "rgbPreserved": true,
+      "width": 390,
+      "height": 221,
+      "foregroundFraction": 0.5203,
+      "path": "assets/products/cutouts/3159.png"
+    },
+    "3171": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8e62d85a921451b93c15a0021d6003310261eb99876cb5760b5c410570db719e",
+      "rgbPreserved": true,
+      "width": 394,
+      "height": 223,
+      "foregroundFraction": 0.5058,
+      "path": "assets/products/cutouts/3171.png"
+    },
+    "1588": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "543dd3e709993befcdeecdc9c57f0939fed6cc51423eb8c489c3292b48b3d194",
+      "rgbPreserved": true,
+      "width": 1460,
+      "height": 826,
+      "foregroundFraction": 0.5807,
+      "path": "assets/products/cutouts/1588.png"
+    },
+    "3183": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "0ff47247f4d552fa58d18407eff29baad68dd3b31feba6910c7336bd47accf13",
+      "rgbPreserved": true,
+      "width": 1320,
+      "height": 747,
+      "foregroundFraction": 0.5757,
+      "path": "assets/products/cutouts/3183.png"
+    },
+    "1586": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e0dd5f7199c5ab8557fd245425918ddad95b6b50d0a7de1f3d3ddc5f2b6d15a5",
+      "rgbPreserved": true,
+      "width": 1435,
+      "height": 812,
+      "foregroundFraction": 0.5799,
+      "path": "assets/products/cutouts/1586.png"
+    },
+    "1517": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "56c03850745fbe59fa4f80635b114fee84008446bd15fcd6771a549f965a54d2",
+      "rgbPreserved": true,
+      "width": 1475,
+      "height": 835,
+      "foregroundFraction": 0.7199,
+      "path": "assets/products/cutouts/1517.png"
+    },
+    "1474": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e9f148e341783b062b417969b99ee69ba2e8ff3ff0487722b96954b7b80787f3",
+      "rgbPreserved": true,
+      "width": 2783,
+      "height": 1575,
+      "foregroundFraction": 0.6513,
+      "path": "assets/products/cutouts/1474.png"
+    },
+    "2746": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "032aed50eb4b26f4ab49d363d91a63e24a3add85b7bf6f456e15287f21561e9e",
+      "rgbPreserved": true,
+      "width": 1449,
+      "height": 820,
+      "foregroundFraction": 0.5847,
+      "path": "assets/products/cutouts/2746.png"
+    },
+    "2731": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "0384008170eccd330edc1a2ae1dcba326e616d7133f84bef83ef31d6c0909691",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.5012,
+      "path": "assets/products/cutouts/2731.png"
+    },
+    "2694": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "bb31163bca9f07b9bd882c4f6171c7332418f393f35ee08d68876a99a7029c77",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5887,
+      "path": "assets/products/cutouts/2694.png"
+    },
+    "1866": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4cb66e4f86d8e379621ee34c192e109bbadf4b03a122c93a9afac6dc4fd1b0e9",
+      "rgbPreserved": true,
+      "width": 2152,
+      "height": 1218,
+      "foregroundFraction": 0.5345,
+      "path": "assets/products/cutouts/1866.png"
+    },
+    "1834": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "805224d6113bea44c2d5840a8403f10bf1150298d09dbce852124600161d1e2f",
+      "rgbPreserved": true,
+      "width": 2152,
+      "height": 1218,
+      "foregroundFraction": 0.4536,
+      "path": "assets/products/cutouts/1834.png"
+    },
+    "1833": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5b1ab3c443385a0eef2fc033d73b8b9943ad93442ed9824a11f9c5441fc3c9b3",
+      "rgbPreserved": true,
+      "width": 2154,
+      "height": 1219,
+      "foregroundFraction": 0.5972,
+      "path": "assets/products/cutouts/1833.png"
+    },
+    "1867": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "a6d44695acdd688f228db87f80553171e64b9a208e18b860bc74f0cc5e426efa",
+      "rgbPreserved": true,
+      "width": 2154,
+      "height": 1219,
+      "foregroundFraction": 0.2748,
+      "path": "assets/products/cutouts/1867.png"
+    },
+    "1974": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "424fdd7a39d3c881d3bb86b24735850ac7bccbdf65d95b6810a7a0507c949655",
+      "rgbPreserved": true,
+      "width": 2152,
+      "height": 1218,
+      "foregroundFraction": 0.5978,
+      "path": "assets/products/cutouts/1974.png"
+    },
+    "2037": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6d6d583adb70165175c8265a45b05784d92c234fa10238c8e01836429ee85e19",
+      "rgbPreserved": true,
+      "width": 533,
+      "height": 302,
+      "foregroundFraction": 0.3404,
+      "path": "assets/products/cutouts/2037.png"
+    },
+    "2041": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b690cc3c1eaca3f7841ba93a9d3385b42a1b73ee4c8632cd2db7956c6c402d6e",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5921,
+      "path": "assets/products/cutouts/2041.png"
+    },
+    "2064": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c7416c312bd0e3d2188c2acc3f7322c9dc930f1ecfd3a095635c63f71f982983",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5925,
+      "path": "assets/products/cutouts/2064.png"
+    },
+    "598": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "68c3a887a5d0623bff1304b2cd9c8b1a49ebf9732cf59d680fa3a796a211fc94",
+      "rgbPreserved": true,
+      "width": 809,
+      "height": 458,
+      "foregroundFraction": 0.4306,
+      "path": "assets/products/cutouts/598.png"
+    },
+    "1719": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d31da87315108973d354502a3ebb47b965c57abc57c23238316583220cd213a1",
+      "rgbPreserved": true,
+      "width": 1580,
+      "height": 894,
+      "foregroundFraction": 0.3011,
+      "path": "assets/products/cutouts/1719.png"
+    },
+    "1657": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "10cdb93027b0517f6bee436c912bf5e0f59e2d0d319b1bea40625f2c7c1ca02a",
+      "rgbPreserved": true,
+      "width": 1703,
+      "height": 964,
+      "foregroundFraction": 0.2955,
+      "path": "assets/products/cutouts/1657.png"
+    },
+    "2125": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7250648a7a031faffca1eb9fc4b082e21b221091156406ea8296c6bbe3367152",
+      "rgbPreserved": true,
+      "width": 1619,
+      "height": 916,
+      "foregroundFraction": 0.5531,
+      "path": "assets/products/cutouts/2125.png"
+    },
+    "2148": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "54ed25866cb5ed95ab0cd3fc43aad2070bf59a342c381e957e492f02b15acf86",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3061,
+      "path": "assets/products/cutouts/2148.png"
+    },
+    "2136": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "67417615aadb4200e53451618107cbde6980c0495f28991006d4ccf005093065",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5927,
+      "path": "assets/products/cutouts/2136.png"
+    },
+    "2525": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4a927340a0e044fe71647b7b485e084f67a5c9cb3ad5d3613455973d73475730",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5927,
+      "path": "assets/products/cutouts/2525.png"
+    },
+    "7418": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5a743dbb1eb1350cf1f3330f6ddf25d7763baf1de959ba41fc977a3cdff5a125",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5932,
+      "path": "assets/products/cutouts/7418.png"
+    },
+    "7419": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "429db774915000b25d2804778feaa32d85d633dd6bc729928ece19ccc5a7c008",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3208,
+      "path": "assets/products/cutouts/7419.png"
+    },
+    "8859": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c55bee0bdfc0bec261c4ce9a474123f36f5c81d6bdeb2716b77792a369b4d840",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5923,
+      "path": "assets/products/cutouts/8859.png"
+    },
+    "8845": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "68c1cc23e70557323995a5ac63560014c679886c2be1ea94c756b6c90411eaf4",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3203,
+      "path": "assets/products/cutouts/8845.png"
+    },
+    "8923": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4350370075a8836147f0b3966fd9ae61032b6131b6ea8b2e2b3ff25dc11ac26a",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.593,
+      "path": "assets/products/cutouts/8923.png"
+    },
+    "8924": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b97591606bc0331574986669cfb4f5f53b4829e8d14277acf67aa7cf723e3832",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3141,
+      "path": "assets/products/cutouts/8924.png"
+    },
+    "9012": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6c8cb70206711e55f4ff067462ecb129ec940e7790e8b256ee3128c9b83feb37",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5917,
+      "path": "assets/products/cutouts/9012.png"
+    },
+    "9013": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "3899d9ee4a1d978665befbf9f64fe81c3cf9c6870a20a0bfe39a2e8167bda64a",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3214,
+      "path": "assets/products/cutouts/9013.png"
+    },
+    "3304": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "9ef6f1777f2b97257876b9b901430a11bd93dcbce6adb298a3c050f239c63040",
+      "rgbPreserved": true,
+      "width": 752,
+      "height": 426,
+      "foregroundFraction": 0.5399,
+      "path": "assets/products/cutouts/3304.png"
+    },
+    "2031": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "cc236109b51cdd122acedbec2365ced1c2bd2d7742bf1526b624e676a885ad33",
+      "rgbPreserved": true,
+      "width": 1564,
+      "height": 885,
+      "foregroundFraction": 0.5481,
+      "path": "assets/products/cutouts/2031.png"
+    },
+    "3351": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6a3be71138b00206e87fc8545e3b189c7e4a19de8f6a5b833c451da479bf6366",
+      "rgbPreserved": true,
+      "width": 1095,
+      "height": 620,
+      "foregroundFraction": 0.3659,
+      "path": "assets/products/cutouts/3351.png"
+    },
+    "3357": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "a7b7ad0697e8c2eb2b2a64b0dd796642d38b7f94aa9172b25863065b23716b95",
+      "rgbPreserved": true,
+      "width": 1094,
+      "height": 619,
+      "foregroundFraction": 0.5705,
+      "path": "assets/products/cutouts/3357.png"
+    },
+    "3376": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "486ad383c21f839f72da7d14b4749e09574d6c595d3976403a369357e844401b",
+      "rgbPreserved": true,
+      "width": 1626,
+      "height": 920,
+      "foregroundFraction": 0.3852,
+      "path": "assets/products/cutouts/3376.png"
+    },
+    "3392": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4652a6bcd13e0acfbc92246e7965ec54811d2b7047d97aa910be238d69ee769b",
+      "rgbPreserved": true,
+      "width": 919,
+      "height": 520,
+      "foregroundFraction": 0.4476,
+      "path": "assets/products/cutouts/3392.png"
+    },
+    "3400": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "cf4a66267bfa419e5c9361f8afa2bd353d13f3a706b5949c55bdab6ae9705fa8",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5902,
+      "path": "assets/products/cutouts/3400.png"
+    },
+    "3414": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "a069f190d705215c1b760e810bd49f12a60ac4ed584af21aedf473c79155cd91",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.5911,
+      "path": "assets/products/cutouts/3414.png"
+    },
+    "361": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "0723fe7c2ff2b4d7662222cb10e36d79f314723706102d584f6d560ec5d7b3a9",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.4157,
+      "path": "assets/products/cutouts/361.png"
+    },
+    "3228": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "a4d6e9cf03772ad74c88173c757936a4749f20eaa7ae050b273b6d81264f91fa",
+      "rgbPreserved": true,
+      "width": 1636,
+      "height": 926,
+      "foregroundFraction": 0.5573,
+      "path": "assets/products/cutouts/3228.png"
+    },
+    "362": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "3d6d654429c4c823bfca797aa60d5731741b99e58fc8791ae2618f6df4f2dcf0",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3687,
+      "path": "assets/products/cutouts/362.png"
+    },
+    "3418": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ad403d32d67beaf5add633619b33cb48900d7f6ce2a98a840d063bb0f5d00a5a",
+      "rgbPreserved": true,
+      "width": 883,
+      "height": 500,
+      "foregroundFraction": 0.5452,
+      "path": "assets/products/cutouts/3418.png"
+    },
+    "363": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4631e5aa1f21f2f799f7d0f589aedbddd4050cd69e39af1e2f1238bd9e696e73",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3658,
+      "path": "assets/products/cutouts/363.png"
+    },
+    "3436": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "bd7158a9aa8f8a1b0587a8053a25d98f522abb4933de90fd19e6506d6a37209d",
+      "rgbPreserved": true,
+      "width": 1659,
+      "height": 939,
+      "foregroundFraction": 0.5886,
+      "path": "assets/products/cutouts/3436.png"
+    },
+    "360": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "fbd1689cb46360c3198e0365d7666a5ac1a9df23c98c920eadd9778c34e629b9",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3611,
+      "path": "assets/products/cutouts/360.png"
+    },
+    "3015": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "dd9a71df939bb7eb4e6bc51c34c38ec3f0b931d903f18fa437ec0f6dc19df478",
+      "rgbPreserved": true,
+      "width": 1087,
+      "height": 615,
+      "foregroundFraction": 0.3497,
+      "path": "assets/products/cutouts/3015.png"
+    },
+    "1000001": {
+      "status": "ready",
+      "mode": "original transparency",
+      "sourceSha256": "49dd6c09b09ef8fcf817c0d803b52ec3b318e81f7d2af7ea687753dd4044b531",
+      "rgbPreserved": true,
+      "width": 700,
+      "height": 700,
+      "foregroundFraction": 0.5849,
+      "path": "assets/products/cutouts/1000001.png"
+    },
+    "3034": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "a473a5b9e097d8fea40fce455e2e1bcc225cde55dee1a6347a83e66d13c7d04a",
+      "rgbPreserved": true,
+      "width": 302,
+      "height": 171,
+      "foregroundFraction": 0.5442,
+      "path": "assets/products/cutouts/3034.png"
+    },
+    "2970": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5b36306767ff89c34215e6ba72c573d6b2de81a461d900c29699fd7c308e50c5",
+      "rgbPreserved": true,
+      "width": 524,
+      "height": 297,
+      "foregroundFraction": 0.3437,
+      "path": "assets/products/cutouts/2970.png"
+    },
+    "575": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "81a524bf89ba4719cdd49f0df87737e17f59a37b3f0324e19b1a7d32b89d57a6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3007,
+      "path": "assets/products/cutouts/575.png"
+    },
+    "7262": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4a40d2eae24eced82c1cee9dbdaf6dfc3c921054b2dbbf5df46ba1c3da8d6786",
+      "rgbPreserved": true,
+      "width": 760,
+      "height": 430,
+      "foregroundFraction": 0.2433,
+      "path": "assets/products/cutouts/7262.png"
+    },
+    "7263": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "06af9b629747b23c9e658a0d60a760551d30b84a4f31a89e29c3813bffdebd36",
+      "rgbPreserved": true,
+      "width": 758,
+      "height": 429,
+      "foregroundFraction": 0.2447,
+      "path": "assets/products/cutouts/7263.png"
+    },
+    "7264": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "380eab124e067f8556c910fe29015cb41a6b8ce32bfef2e98c3b5a284a4d9515",
+      "rgbPreserved": true,
+      "width": 763,
+      "height": 432,
+      "foregroundFraction": 0.2446,
+      "path": "assets/products/cutouts/7264.png"
+    },
+    "3073": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "0b32ca1b9301108b22fbb63c660597bff6da7fe3a18bf28020a7f13869db95ca",
+      "rgbPreserved": true,
+      "width": 360,
+      "height": 204,
+      "foregroundFraction": 0.5063,
+      "path": "assets/products/cutouts/3073.png"
+    },
+    "3090": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c65488ad4ea64e3b22d605c850b4b77e6f8c17a41a0f5102ff0e4b3c7c25f927",
+      "rgbPreserved": true,
+      "width": 351,
+      "height": 199,
+      "foregroundFraction": 0.4791,
+      "path": "assets/products/cutouts/3090.png"
+    },
+    "3112": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "438362e5423943ec44f075aca9b3fad7ef1275ab0d794c8a3d635a41ccf05215",
+      "rgbPreserved": true,
+      "width": 358,
+      "height": 203,
+      "foregroundFraction": 0.5129,
+      "path": "assets/products/cutouts/3112.png"
+    },
+    "260": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "268da653e0a5aed8d1e28b1bcf052acc6b254732e389d5f1fa789df02619a52b",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.41,
+      "path": "assets/products/cutouts/260.png"
+    },
+    "2048": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "746108e15de3d45bec8c1955d1a95c04a53a816eb13f728ddac933da187608db",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3028,
+      "path": "assets/products/cutouts/2048.png"
+    },
+    "2049": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5620b194ad567a95223bf6a62f658e280a7ccdeab8321628548dc86c3a6476d8",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.301,
+      "path": "assets/products/cutouts/2049.png"
+    },
+    "1996": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "d99c5239ae36a3682990849002dd10e43227f8763631f25c9ba58f12f649a89d",
+      "rgbPreserved": true,
+      "width": 2425,
+      "height": 1372,
+      "foregroundFraction": 0.5508,
+      "path": "assets/products/cutouts/1996.png"
+    },
+    "1871": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c57ab191bba3d435b140abdd195f138b885d016ca5be3686e71eeaa455fb0d73",
+      "rgbPreserved": true,
+      "width": 1514,
+      "height": 857,
+      "foregroundFraction": 0.3597,
+      "path": "assets/products/cutouts/1871.png"
+    },
+    "1980": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ac8e5dcef5f175582a31446bac4f6274191fc367580127bb672affec4ca1c2e2",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3499,
+      "path": "assets/products/cutouts/1980.png"
+    },
+    "2085": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "dd3218a2505f343d50aff3c4d51d32a805efc793fa6b7bdfce349adc9482554f",
+      "rgbPreserved": true,
+      "width": 3429,
+      "height": 1940,
+      "foregroundFraction": 0.3965,
+      "path": "assets/products/cutouts/2085.png"
+    },
+    "2101": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f1be9dbee73497b79dad1ea7aa8e9baa369ed2bc6ccee7f956f4d038aee24fc2",
+      "rgbPreserved": true,
+      "width": 2156,
+      "height": 1220,
+      "foregroundFraction": 0.5955,
+      "path": "assets/products/cutouts/2101.png"
+    },
+    "2517": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "84992e3401b7585c2b5b07ee4fd95bd59e3caa93153098930846c12574d16fc7",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3098,
+      "path": "assets/products/cutouts/2517.png"
+    },
+    "3348": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "802f7a2334eb6a9ca8dcbd2355923de4bd92c24889958b26b01a4f7b95c535f3",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.34,
+      "path": "assets/products/cutouts/3348.png"
+    },
+    "3349": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "51cd8b2d3bc14286516c87b8ea5e206fb669017e371ddbecf5e41ec3c3ff1997",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3465,
+      "path": "assets/products/cutouts/3349.png"
+    },
+    "3365": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "cd0386808ada534a2343cf36f0f1d906118e938667803886394bcbc640885cf7",
+      "rgbPreserved": true,
+      "width": 1000,
+      "height": 750,
+      "foregroundFraction": 0.6192,
+      "path": "assets/products/cutouts/3365.png"
+    },
+    "3367": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "46219da15094e5d1469c73b128a08e4ddea0b29f6330f6c7005d4c990563194d",
+      "rgbPreserved": true,
+      "width": 1095,
+      "height": 620,
+      "foregroundFraction": 0.4658,
+      "path": "assets/products/cutouts/3367.png"
+    },
+    "3390": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "deb2b3b8ea6bf23e2b983eea9a4d68006cb64901fd3a56153ce906fe85718af1",
+      "rgbPreserved": true,
+      "width": 733,
+      "height": 415,
+      "foregroundFraction": 0.4618,
+      "path": "assets/products/cutouts/3390.png"
+    },
+    "158": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "e248ee2d2aeba39869e637fa23ce98c8787fc60ec77bfee2c56b5210d587201f",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2877,
+      "path": "assets/products/cutouts/158.png"
+    },
+    "3229": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6f0955e3af7cb3be4db322f9108d64dcd362c0ed651d36b44e9a8a43760444bb",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.323,
+      "path": "assets/products/cutouts/3229.png"
+    },
+    "3415": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "162c72ecee9f24abd3d3a1ffa6095790a3a927e81599649eeee6edae9ea1a749",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3063,
+      "path": "assets/products/cutouts/3415.png"
+    },
+    "168": {
+      "status": "ready",
+      "mode": "BiRefNet alpha with package silhouette cleanup",
+      "sourceSha256": "42531a03fd42f3ef5bf6f6ffeb134ee0c7ad4d7bb46acba3739438aaf3e954df",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.732,
+      "path": "assets/products/cutouts/168.png"
+    },
+    "7281": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "807171dbf132e4a12e2fc082aa836057e564e46dfa3a8b5602c83c306db2b0c2",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3757,
+      "path": "assets/products/cutouts/7281.png"
+    },
+    "960": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "478832a435abd9ceabc2a0062eb88cbcaa06d6e3b845da120f5767796de92e5b",
+      "rgbPreserved": true,
+      "width": 807,
+      "height": 457,
+      "foregroundFraction": 0.2994,
+      "path": "assets/products/cutouts/960.png"
+    },
+    "450": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7a627962522f07a47f3c2ced54258b9fb48753643073fa956595fd95fd12b837",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3358,
+      "path": "assets/products/cutouts/450.png"
+    },
+    "454": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6342e4af3645eb548bbcdb90feb879de2a6e3323a8acdf6404c5b39f2a42e4de",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3127,
+      "path": "assets/products/cutouts/454.png"
+    },
+    "458": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8b1558acc879526a8b0af77656dc17b1de5f7492361227545fb86123c30b70e0",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3186,
+      "path": "assets/products/cutouts/458.png"
+    },
+    "460": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "85a9573f37208d5c5e950db3a5934fe44d9c0bec00d9092747df356b293ec0c0",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3272,
+      "path": "assets/products/cutouts/460.png"
+    },
+    "476": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f417672c32b3c10e7409a992c8635f6061bb9b0eef8a72e6a21c11f32b6cef9e",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3166,
+      "path": "assets/products/cutouts/476.png"
+    },
+    "480": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "be595c3fbae50d4f4ac5bfe2df7dcdd2ef5198f2d035301a1ebc8dbc938432d7",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3215,
+      "path": "assets/products/cutouts/480.png"
+    },
+    "2860": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ca15df5b443fb00c3c5899768b5659050800bceb9629b8340903fe9fc027a3f1",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.4407,
+      "path": "assets/products/cutouts/2860.png"
+    },
+    "484": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "774c177b346c67baf02c583d548ed00512b38f52680ed732f5f3acf3556ecc65",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3009,
+      "path": "assets/products/cutouts/484.png"
+    },
+    "472": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2d025cd30e8e2aa46a62da329c3f0605ca15ce6ee27b87059ec336d20746fb40",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3086,
+      "path": "assets/products/cutouts/472.png"
+    },
+    "464": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "3d0c7a5b2eacd6ef14c6c816f6618e26f18cb7c58be21fe4a6ee754949ae5360",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3208,
+      "path": "assets/products/cutouts/464.png"
+    },
+    "468": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "969899ec9dfefb6278de8335420eca6ba21f963add64ccb696516d87afb21c38",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3095,
+      "path": "assets/products/cutouts/468.png"
+    },
+    "489": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5e80b03cd23700aa8c8a57b69e4c53d3f1b92cbf0ae007fd00e7554bec11c968",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3146,
+      "path": "assets/products/cutouts/489.png"
+    },
+    "491": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8881fcfacce8ea7acad7598b32714c3c768e069e13d793bd7a1d6ed88b7fc046",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3021,
+      "path": "assets/products/cutouts/491.png"
+    },
+    "493": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "305d9c15b22c8cb42f456a3ee97647c13094ba7d092a18f8cc4c2ccf2cd6f312",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3159,
+      "path": "assets/products/cutouts/493.png"
+    },
+    "495": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "32f9b405530bd5706e4bf625858942d1952412eb9d0bfe57b6e84979ca085d86",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2848,
+      "path": "assets/products/cutouts/495.png"
+    },
+    "1663": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6fefe977f25bb9bebc46da6fa1d46b7faf1374c9553296cd7ce4ebbcd5d1a39b",
+      "rgbPreserved": true,
+      "width": 919,
+      "height": 520,
+      "foregroundFraction": 0.8185,
+      "path": "assets/products/cutouts/1663.png"
+    },
+    "1664": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "c1ae0aff153157c4a270ae78c813fc91370adb3ce977af080ef3f6e6d00339c4",
+      "rgbPreserved": true,
+      "width": 919,
+      "height": 520,
+      "foregroundFraction": 0.7952,
+      "path": "assets/products/cutouts/1664.png"
+    },
+    "1661": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ab41435dd71e866a554601b2fb8356bde21b21bd0da43250a196175d1de2b0f7",
+      "rgbPreserved": true,
+      "width": 662,
+      "height": 375,
+      "foregroundFraction": 0.5912,
+      "path": "assets/products/cutouts/1661.png"
+    },
+    "1662": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "e411149570b8202d7d78cc62402276e4c1c2ca80f64ff79ff5184ff1af74a0f0",
+      "rgbPreserved": true,
+      "width": 1590,
+      "height": 900,
+      "foregroundFraction": 0.6043,
+      "path": "assets/products/cutouts/1662.png"
+    },
+    "1665": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f4824226184728617614091ceca2585ac763a2bc618681c64ae71636aba166ff",
+      "rgbPreserved": true,
+      "width": 1525,
+      "height": 863,
+      "foregroundFraction": 0.4569,
+      "path": "assets/products/cutouts/1665.png"
+    },
+    "1666": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "10a5368a0c7c338d83eec59e6a3f366f146e64658df6cb53483db0c66a1c83d1",
+      "rgbPreserved": true,
+      "width": 2152,
+      "height": 1218,
+      "foregroundFraction": 0.5541,
+      "path": "assets/products/cutouts/1666.png"
+    },
+    "1667": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "652cbedb2354d233d2548cdc908e3d278967c803fa4b79aed930d94599ee88c5",
+      "rgbPreserved": true,
+      "width": 1095,
+      "height": 620,
+      "foregroundFraction": 0.511,
+      "path": "assets/products/cutouts/1667.png"
+    },
+    "1668": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "9b12a3a90e0aaf3b69f1916d56fc5793fe6d83d720ba185c1cecafa2d9d2cb45",
+      "rgbPreserved": true,
+      "width": 629,
+      "height": 356,
+      "foregroundFraction": 0.493,
+      "path": "assets/products/cutouts/1668.png"
+    },
+    "1669": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "35d478a7a31cc84d61988ddd3fe398d2e35fb94d40bb309f47ab10e40ab541a8",
+      "rgbPreserved": true,
+      "width": 1302,
+      "height": 737,
+      "foregroundFraction": 0.5484,
+      "path": "assets/products/cutouts/1669.png"
+    },
+    "1670": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "eae030965d40c61d93e140ba81cf7fb27854a12333bd9e4fa54c948f145aec99",
+      "rgbPreserved": true,
+      "width": 2114,
+      "height": 1196,
+      "foregroundFraction": 0.5456,
+      "path": "assets/products/cutouts/1670.png"
+    },
+    "529": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "af7be2e9d8212c47c256b8420f33228b945c80ee0e2f688e8036aa4b78a2e049",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2952,
+      "path": "assets/products/cutouts/529.png"
+    },
+    "531": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b5a676ff1b26b76a0a1008614f5345bd0da3739bb1df0250e12f57310448abdc",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2998,
+      "path": "assets/products/cutouts/531.png"
+    },
+    "533": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "24616872677026ec7bef4a112b4bbb3c72d04baa8a13897f2fa53cd800490e03",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.277,
+      "path": "assets/products/cutouts/533.png"
+    },
+    "535": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2ddee18804e874bfc5cb4a5cf3eff06b09967d101b60416e34c04812760a3051",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3065,
+      "path": "assets/products/cutouts/535.png"
+    },
+    "537": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "baf4889f638c4a2f11a798145499abdc74ea2e50be71b17f0a000a016fb33a5f",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2965,
+      "path": "assets/products/cutouts/537.png"
+    },
+    "539": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7a9261131d9972421bf0f40713cfd3f33f174d82d94efb78f89bbe50d755dfc4",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2477,
+      "path": "assets/products/cutouts/539.png"
+    },
+    "541": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4f8e9314ab18d6a8932a8479fa269c11ad95cd6b6baf461663cbbe21d6dd2300",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2772,
+      "path": "assets/products/cutouts/541.png"
+    },
+    "497": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "7a4727ed8ea939d019db30f3fd2af58fc3a62b2a8e9dbd43cb290e627c4b56fe",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3085,
+      "path": "assets/products/cutouts/497.png"
+    },
+    "499": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6c4a083cfff1e013c828ef5e1286c9f85c040c76fcf0aec1d41c652955327ec9",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3021,
+      "path": "assets/products/cutouts/499.png"
+    },
+    "501": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "cd0fe72292c457dc872436ca7d712476385aa3b0e3a1ad154de3d52416fbdf91",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2947,
+      "path": "assets/products/cutouts/501.png"
+    },
+    "503": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "31c7c84199a2e4a9552968dab4e25767e628f1f1044b713029b8f7fcd565c86a",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3083,
+      "path": "assets/products/cutouts/503.png"
+    },
+    "505": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8e4f2b9054db1d588d53f1a9815b10f421c13a12b8a7c28338d66185e65bffe2",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2896,
+      "path": "assets/products/cutouts/505.png"
+    },
+    "7289": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "18846faa3e78203a6bbc9778cd0c04cb03a71a492c3c52345bd164209b2ccf47",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.2896,
+      "path": "assets/products/cutouts/7289.png"
+    },
+    "507": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "62056c0e39f7050443d0cfb88e10753468d0758f31cf90b65253132e36fd568d",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2539,
+      "path": "assets/products/cutouts/507.png"
+    },
+    "509": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "563af23e6440eac638c72c6338a8144550a1c9ce36fa2847e3ca92327d5b12b2",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.218,
+      "path": "assets/products/cutouts/509.png"
+    },
+    "511": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "964fcabb0df61b9b1b1f3ac704c52f9f19b9134fd847370ae53edd48b76f5002",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3061,
+      "path": "assets/products/cutouts/511.png"
+    },
+    "513": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "8141c6897d9b468cd3734438f4f11a83f3f4785a51fb7d73c925f92d6837b178",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2553,
+      "path": "assets/products/cutouts/513.png"
+    },
+    "515": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "5337093a202802b96dd8cce3ee8ddb0571f18568ffbaec9cb3be85ebf5f9538c",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2085,
+      "path": "assets/products/cutouts/515.png"
+    },
+    "517": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6197f3cc1454acc6a27eb5692ded9f6b663e5a7c0e886d6e917fcc88c1da32e6",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2174,
+      "path": "assets/products/cutouts/517.png"
+    },
+    "519": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "323d4419156ba10fcd526decbb969139697e79d0327ac204165de70a9850fb6c",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3092,
+      "path": "assets/products/cutouts/519.png"
+    },
+    "521": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "0d556cef3825d0a0f6d4ce506f12ebdba991bfdcff2031361228121138e90270",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2961,
+      "path": "assets/products/cutouts/521.png"
+    },
+    "523": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "ba47368fe69677e9e32bdc22f3863cc08e641461c913c324e4fa5be0539c4437",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2655,
+      "path": "assets/products/cutouts/523.png"
+    },
+    "525": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "9a7853aedaa635c5c246f67592baad360f66a61f4d647e7c436c31013916cc39",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2834,
+      "path": "assets/products/cutouts/525.png"
+    },
+    "527": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "658eb128535b3ada477db842b8088a360eacc5274deb36241a02ac0352636a85",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3162,
+      "path": "assets/products/cutouts/527.png"
+    },
+    "1884": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b9876f5c384cecfb38f0a444115625af9de55814ae1bfe5d7bb092a72d246d79",
+      "rgbPreserved": true,
+      "width": 1657,
+      "height": 938,
+      "foregroundFraction": 0.2985,
+      "path": "assets/products/cutouts/1884.png"
+    },
+    "1883": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2bd1a815a300ddb5610e908b6896908e2237037b3ea0781b1a382d3a3aa357c1",
+      "rgbPreserved": true,
+      "width": 1645,
+      "height": 931,
+      "foregroundFraction": 0.2963,
+      "path": "assets/products/cutouts/1883.png"
+    },
+    "1882": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f295cd39e03c0be15bb0962675fc867e9fa55db6211a9355b9f66e05f6459de1",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.305,
+      "path": "assets/products/cutouts/1882.png"
+    },
+    "1881": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "849662c09788a7df68682f6c6ea7fd0f68d86422630311d85b8124c68a1bbdbf",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.2981,
+      "path": "assets/products/cutouts/1881.png"
+    },
+    "1880": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6d66d3673176721da8d0d8bb59a62942d30e66dc3259852c13173df59d2ea3fb",
+      "rgbPreserved": true,
+      "width": 1760,
+      "height": 996,
+      "foregroundFraction": 0.2685,
+      "path": "assets/products/cutouts/1880.png"
+    },
+    "1879": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b2f7de24c20e2c400c247325b1958f93dd92945a568ee3757d816626379f8bd8",
+      "rgbPreserved": true,
+      "width": 830,
+      "height": 470,
+      "foregroundFraction": 0.3013,
+      "path": "assets/products/cutouts/1879.png"
+    },
+    "1878": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "67e281e1f13148bb4b3b5706ac36757aff858d7b39d732cafffcc5d1a9f4fe52",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.2677,
+      "path": "assets/products/cutouts/1878.png"
+    },
+    "1877": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "16c54ec45be300eaa9d1066ea699a01c53acbafdb2e7474fdad22afa7bab48bd",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.2708,
+      "path": "assets/products/cutouts/1877.png"
+    },
+    "1885": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "9ea8ba21015e252a7f8adf48e44091227545434535a8b01e13c46629117995cf",
+      "rgbPreserved": true,
+      "width": 1087,
+      "height": 615,
+      "foregroundFraction": 0.2347,
+      "path": "assets/products/cutouts/1885.png"
+    },
+    "545": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "3002d8cd7a9c1bc5699d364d90a3d3a521fad0a4f388e3c05303aa94124eef10",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2951,
+      "path": "assets/products/cutouts/545.png"
+    },
+    "547": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "9d9c892e8a9e86b489efa1b1023ec54a6e399af6e192b5aed8c605207b614c72",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.298,
+      "path": "assets/products/cutouts/547.png"
+    },
+    "1609": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4d5dff60746f4a0ce5608c12219efea33a22564939c8ac93035c3cd809326fb8",
+      "rgbPreserved": true,
+      "width": 851,
+      "height": 482,
+      "foregroundFraction": 0.5624,
+      "path": "assets/products/cutouts/1609.png"
+    },
+    "553": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "31990be792ab7dae496035afa60149bead6856ab8da9b013041f003dbbf221f8",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.298,
+      "path": "assets/products/cutouts/553.png"
+    },
+    "555": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "2f50e529fbd5e0ae81599716216692a7fb11407dfab3bd25239820afaff171c8",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2988,
+      "path": "assets/products/cutouts/555.png"
+    },
+    "557": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "cc2b3c0f0eec06cd0a4fe85ce4b4a047a91881fa870441a83c2d5990faf1f6e4",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3021,
+      "path": "assets/products/cutouts/557.png"
+    },
+    "559": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "24bb573dbed5e9557a2f336ee12e78898ccb3fddce3a6f218a08a14781b27fad",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2907,
+      "path": "assets/products/cutouts/559.png"
+    },
+    "569": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "f90ba361e498d70e08f46d287d8e811dcb722e7565d876e6cea71c8b7e51b2ad",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2964,
+      "path": "assets/products/cutouts/569.png"
+    },
+    "571": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "4269c7d177d8bf2c791d780c1509c1a15425f32ce898bd07d37a1345852c24d2",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2986,
+      "path": "assets/products/cutouts/571.png"
+    },
+    "7279": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "115ada976cae29f7f264c591963512dd00d0e57b3cd75b008be54c8bd584201b",
+      "rgbPreserved": true,
+      "width": 648,
+      "height": 367,
+      "foregroundFraction": 0.2893,
+      "path": "assets/products/cutouts/7279.png"
+    },
+    "573": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "196d92d4af76e67314f2ca02a0d8a5dfda05bf74726620f25bd95ebb52c61ada",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2739,
+      "path": "assets/products/cutouts/573.png"
+    },
+    "1891": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "af36a9cdbb4288873d432ba3eb2b5d15c66554e30f5cb210113bbf1677c56dc3",
+      "rgbPreserved": true,
+      "width": 650,
+      "height": 368,
+      "foregroundFraction": 0.2874,
+      "path": "assets/products/cutouts/1891.png"
+    },
+    "1555": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "bc41209fea7ea475f0b6af96f545e39b28e3fbdf8f016e3a1e7203e684c6dd99",
+      "rgbPreserved": true,
+      "width": 1580,
+      "height": 894,
+      "foregroundFraction": 0.2602,
+      "path": "assets/products/cutouts/1555.png"
+    },
+    "612": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "001df79c2e5e8b032c66204535c51b8bf63c9c00bf4624eefb67c6a9844321f5",
+      "rgbPreserved": true,
+      "width": 809,
+      "height": 458,
+      "foregroundFraction": 0.2823,
+      "path": "assets/products/cutouts/612.png"
+    },
+    "2857": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "44a0f8197b27f28de54e01342653d7390206b4918409e9786917c61ea4ef6aa0",
+      "rgbPreserved": true,
+      "width": 1233,
+      "height": 698,
+      "foregroundFraction": 0.2784,
+      "path": "assets/products/cutouts/2857.png"
+    },
+    "345": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b5415f91f5eb7f7e4c9d8c332f241bc4953cf545516dba2a920c92bc6c98fe9b",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.2715,
+      "path": "assets/products/cutouts/345.png"
+    },
+    "179": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "df8a456768224be533c6dc52ad66bda7ad7e534a025839e40905ebf82f2027d5",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.302,
+      "path": "assets/products/cutouts/179.png"
+    },
+    "7371": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b5ace955de21f7c1843d7d4c81c2ac335b38ccd37de35d01dcb31ae5be4f4ebe",
+      "rgbPreserved": true,
+      "width": 1693,
+      "height": 958,
+      "foregroundFraction": 0.2845,
+      "path": "assets/products/cutouts/7371.png"
+    },
+    "7350": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "030f49814fbebdff1bb648c9f138c143eeed0644a0311a9c2399408de1774248",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3316,
+      "path": "assets/products/cutouts/7350.png"
+    },
+    "7349": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "6e165c2863a3e30bba4348111c45b802ff4518446bf9d79b3cc7adfd64364316",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.3322,
+      "path": "assets/products/cutouts/7349.png"
+    },
+    "7423": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "826316ffbffe854c9e0afd04af1049f0feec0c6c549da33f8a57e755a4d74904",
+      "rgbPreserved": true,
+      "width": 1802,
+      "height": 1020,
+      "foregroundFraction": 0.2982,
+      "path": "assets/products/cutouts/7423.png"
+    },
+    "155": {
+      "status": "ready",
+      "mode": "reviewed package outline: The Charizard-GX Case File sits on the right of a separate promotional logo. Preserve the retail carton only.",
+      "sourceSha256": "05564a0a5eb5d9dd2ee1ed640c147b3e0044554598028d56de042ffdef1cadb2",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3736,
+      "path": "assets/products/cutouts/155.png"
+    },
+    "3236": {
+      "status": "ready",
+      "mode": "edge-connected white studio backdrop",
+      "sourceSha256": "b70302fdaa00e34beaebc1034d4a413f5fcbc9162735688c69497557e9f2d22f",
+      "rgbPreserved": true,
+      "width": 1095,
+      "height": 620,
+      "foregroundFraction": 0.4852,
+      "path": "assets/products/cutouts/3236.png"
+    },
+    "156": {
+      "status": "ready",
+      "mode": "reviewed package outline: The Greninja-GX Case File sits on the right of a separate promotional logo. Preserve the retail carton only.",
+      "sourceSha256": "aeacdafe5354ab10c32785a9c0415f819a876d4c0777b8787c5dbd769796c2e7",
+      "rgbPreserved": true,
+      "width": 578,
+      "height": 327,
+      "foregroundFraction": 0.3553,
+      "path": "assets/products/cutouts/156.png"
+    }
+  }
+}

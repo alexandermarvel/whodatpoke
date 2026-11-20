@@ -1,0 +1,6590 @@
+{
+  "source": "TCGdex English card records, 2026-11-17. Compact independent printing snapshots; no editorial acquisition routes.",
+  "records": {
+    "basep-1": {
+      "id": "basep-1",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-edition-error"
+          ],
+          "variantId": "zqq5g2u9n315kaa1q7ordzv42kgf7pxg"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pikachu-tail"
+          ],
+          "variantId": "23hmnvtwdrr6jf51awzjk0vcmfgo"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "grey-star"
+          ],
+          "variantId": "3a83wf50txqozws4btmootyde"
+        }
+      ]
+    },
+    "basep-2": {
+      "id": "basep-2",
+      "name": "Electabuzz",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-movie-inverted"
+          ],
+          "variantId": "us0ioug2avlzsvzo3l1p89ztq94zgllrr"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-movie"
+          ],
+          "variantId": "3a83wf50ts0izkobrpvrjbdwt"
+        }
+      ]
+    },
+    "basep-3": {
+      "id": "basep-3",
+      "name": "Mewtwo",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-movie-inverted"
+          ],
+          "variantId": "us0ioug2avlzsvzo3l1p89ztq94zgllrr"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-movie"
+          ],
+          "variantId": "3a83wf50ts0izkobrpvrjbdwt"
+        }
+      ]
+    },
+    "basep-4": {
+      "id": "basep-4",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-movie-inverted"
+          ],
+          "variantId": "us0ioug2avlzsvzo3l1p89ztq94zgllrr"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-movie"
+          ],
+          "variantId": "3a83wf50ts0izkobrpvrjbdwt"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pikachu-tail"
+          ],
+          "variantId": "23hmnvtwdrr6jf51awzjk0vcmfgo"
+        }
+      ]
+    },
+    "basep-5": {
+      "id": "basep-5",
+      "name": "Dragonite",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-movie-inverted"
+          ],
+          "variantId": "us0ioug2avlzsvzo3l1p89ztq94zgllrr"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "1st-movie"
+          ],
+          "variantId": "3a83wf50ts0izkobrpvrjbdwt"
+        }
+      ]
+    },
+    "basep-6": {
+      "id": "basep-6",
+      "name": "Arcanine",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-7": {
+      "id": "basep-7",
+      "name": "Jigglypuff",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-8": {
+      "id": "basep-8",
+      "name": "Mew",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "subtype": "glossy",
+          "size": "standard",
+          "variantId": "555jb0efonoh63hxg1oxjp"
+        }
+      ]
+    },
+    "basep-9": {
+      "id": "basep-9",
+      "name": "Mew",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "basep-10": {
+      "id": "basep-10",
+      "name": "Meowth",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "basep-11": {
+      "id": "basep-11",
+      "name": "Eevee",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "jr-stamp-rally"
+          ],
+          "variantId": "1jz5lzkp5fbgk5bflsg6atpk0cp0yx"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "basep-12": {
+      "id": "basep-12",
+      "name": "Mewtwo",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-13": {
+      "id": "basep-13",
+      "name": "Venusaur",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-14": {
+      "id": "basep-14",
+      "name": "Mewtwo",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-15": {
+      "id": "basep-15",
+      "name": "Cool Porygon",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-16": {
+      "id": "basep-16",
+      "name": "Computer Error",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-17": {
+      "id": "basep-17",
+      "name": "Dark Persian",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "subtype": "missing-hp",
+          "size": "standard",
+          "variantId": "3takscxpcpyc339v4xlghuvs"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "basep-18": {
+      "id": "basep-18",
+      "name": "Team Rocket's Meowth",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "basep-19": {
+      "id": "basep-19",
+      "name": "Sabrina's Abra",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-20": {
+      "id": "basep-20",
+      "name": "Psyduck",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-21": {
+      "id": "basep-21",
+      "name": "Moltres",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "subtype": "aoki-error",
+          "size": "standard",
+          "variantId": "2tszcx1bprhy0ddf1mgjqggi65"
+        }
+      ]
+    },
+    "basep-22": {
+      "id": "basep-22",
+      "name": "Articuno",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "subtype": "aoki-error",
+          "size": "standard",
+          "variantId": "2tszcx1bprhy0ddf1mgjqggi65"
+        }
+      ]
+    },
+    "basep-23": {
+      "id": "basep-23",
+      "name": "Zapdos",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "subtype": "aoki-error",
+          "size": "standard",
+          "variantId": "2tszcx1bprhy0ddf1mgjqggi65"
+        }
+      ]
+    },
+    "basep-24": {
+      "id": "basep-24",
+      "name": "___________'s Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "pikachu-tail"
+          ],
+          "variantId": "2tszcx1bpsunvmeibcluzbg06j"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "basep-25": {
+      "id": "basep-25",
+      "name": "Flying Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pikachu-tail"
+          ],
+          "variantId": "23hmnvtwdrr6jf51awzjk0vcmfgo"
+        }
+      ]
+    },
+    "basep-26": {
+      "id": "basep-26",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pikachu-tail"
+          ],
+          "variantId": "23hmnvtwdrr6jf51awzjk0vcmfgo"
+        }
+      ]
+    },
+    "basep-27": {
+      "id": "basep-27",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pikachu-tail"
+          ],
+          "variantId": "23hmnvtwdrr6jf51awzjk0vcmfgo"
+        }
+      ]
+    },
+    "basep-28": {
+      "id": "basep-28",
+      "name": "Surfing Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pikachu-tail"
+          ],
+          "variantId": "23hmnvtwdrr6jf51awzjk0vcmfgo"
+        }
+      ]
+    },
+    "basep-29": {
+      "id": "basep-29",
+      "name": "Marill",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-30": {
+      "id": "basep-30",
+      "name": "Togepi",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-31": {
+      "id": "basep-31",
+      "name": "Cleffa",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-32": {
+      "id": "basep-32",
+      "name": "Smeargle",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-33": {
+      "id": "basep-33",
+      "name": "Scizor",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-34": {
+      "id": "basep-34",
+      "name": "Entei",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "reverse",
+          "size": "standard",
+          "variantId": "cm4kqul3x1bwlz1f"
+        }
+      ]
+    },
+    "basep-35": {
+      "id": "basep-35",
+      "name": "Pichu",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "reverse",
+          "size": "standard",
+          "variantId": "cm4kqul3x1bwlz1f"
+        }
+      ]
+    },
+    "basep-36": {
+      "id": "basep-36",
+      "name": "Igglybuff",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-37": {
+      "id": "basep-37",
+      "name": "Hitmontop",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-38": {
+      "id": "basep-38",
+      "name": "Unown [J]",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-39": {
+      "id": "basep-39",
+      "name": "Misdreavus",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-40": {
+      "id": "basep-40",
+      "name": "Pokémon Center",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-41": {
+      "id": "basep-41",
+      "name": "Lucky Stadium",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-42": {
+      "id": "basep-42",
+      "name": "Pokémon Tower",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-43": {
+      "id": "basep-43",
+      "name": "Machamp",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-44": {
+      "id": "basep-44",
+      "name": "Magmar",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-45": {
+      "id": "basep-45",
+      "name": "Scyther",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-46": {
+      "id": "basep-46",
+      "name": "Electabuzz",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-47": {
+      "id": "basep-47",
+      "name": "Mew",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-48": {
+      "id": "basep-48",
+      "name": "Articuno",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-49": {
+      "id": "basep-49",
+      "name": "Snorlax",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "basep-50": {
+      "id": "basep-50",
+      "name": "Celebi",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pokemon-4-ever"
+          ],
+          "variantId": "1jz5lzkp5fm97q3tz0xbvkydsroicz"
+        }
+      ]
+    },
+    "basep-51": {
+      "id": "basep-51",
+      "name": "Rapidash",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pokemon-center-ny"
+          ],
+          "variantId": "zqq5g2u9p3nifbstpma98wv552q484wp"
+        }
+      ]
+    },
+    "basep-52": {
+      "id": "basep-52",
+      "name": "Ho-oh",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pokemon-center-ny"
+          ],
+          "variantId": "zqq5g2u9p3nifbstpma98wv552q484wp"
+        }
+      ]
+    },
+    "basep-53": {
+      "id": "basep-53",
+      "name": "Suicune",
+      "set": {
+        "cardCount": {
+          "official": 53,
+          "total": 53
+        },
+        "id": "basep",
+        "logo": "https://assets.tcgdex.net/en/base/basep/logo",
+        "name": "Wizards Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "pokemon-4-ever"
+          ],
+          "variantId": "1jz5lzkp5fm97q3tz0xbvkydsroicz"
+        }
+      ]
+    },
+    "np-1": {
+      "id": "np-1",
+      "name": "Kyogre ex",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "normal",
+          "subtype": "no-e-reader",
+          "size": "standard",
+          "variantId": "2fnyg4g537p3q525725k9p4qa97"
+        }
+      ]
+    },
+    "np-2": {
+      "id": "np-2",
+      "name": "Groudon ex",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "normal",
+          "subtype": "no-e-reader",
+          "size": "standard",
+          "variantId": "2fnyg4g537p3q525725k9p4qa97"
+        }
+      ]
+    },
+    "np-3": {
+      "id": "np-3",
+      "name": "Treecko",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "reverse",
+          "size": "standard",
+          "variantId": "cm4kqul3x1bwlz1f"
+        }
+      ]
+    },
+    "np-4": {
+      "id": "np-4",
+      "name": "Grovyle",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "555jb0efoqbn0cltcy2wqt"
+        },
+        {
+          "type": "normal",
+          "size": "jumbo",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "7g4cbxubib7mqhxvx3r"
+        }
+      ]
+    },
+    "np-5": {
+      "id": "np-5",
+      "name": "Mudkip",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "pop-tournament"
+          ],
+          "variantId": "23hmnvtwdrrnufehdag4krxfarb6"
+        }
+      ]
+    },
+    "np-6": {
+      "id": "np-6",
+      "name": "Torchic",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "pop-tournament"
+          ],
+          "variantId": "23hmnvtwdrrnufehdag4krxfarb6"
+        }
+      ]
+    },
+    "np-7": {
+      "id": "np-7",
+      "name": "Treecko",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "pop-tournament"
+          ],
+          "variantId": "23hmnvtwdrrnufehdag4krxfarb6"
+        }
+      ]
+    },
+    "np-8": {
+      "id": "np-8",
+      "name": "Torchic",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "reverse",
+          "size": "standard",
+          "variantId": "cm4kqul3x1bwlz1f"
+        }
+      ]
+    },
+    "np-9": {
+      "id": "np-9",
+      "name": "Combusken",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "555jb0efoqbn0cltcy2wqt"
+        },
+        {
+          "type": "normal",
+          "size": "jumbo",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "7g4cbxubib7mqhxvx3r"
+        }
+      ]
+    },
+    "np-10": {
+      "id": "np-10",
+      "name": "Mudkip",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "reverse",
+          "size": "standard",
+          "variantId": "cm4kqul3x1bwlz1f"
+        }
+      ]
+    },
+    "np-11": {
+      "id": "np-11",
+      "name": "Marshtomp",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "555jb0efoqbn0cltcy2wqt"
+        },
+        {
+          "type": "normal",
+          "size": "jumbo",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "7g4cbxubib7mqhxvx3r"
+        }
+      ]
+    },
+    "np-12": {
+      "id": "np-12",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "10th-anniversary"
+          ],
+          "variantId": "1jz5lzkp5ccm76sb004mb628jqh1f5"
+        }
+      ]
+    },
+    "np-13": {
+      "id": "np-13",
+      "name": "Meowth",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-14": {
+      "id": "np-14",
+      "name": "Latias",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "np-15": {
+      "id": "np-15",
+      "name": "Latios",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "np-16": {
+      "id": "np-16",
+      "name": "Treecko",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "np-17": {
+      "id": "np-17",
+      "name": "Torchic",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "np-18": {
+      "id": "np-18",
+      "name": "Mudkip",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "np-19": {
+      "id": "np-19",
+      "name": "Whismur",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "np-20": {
+      "id": "np-20",
+      "name": "Ludicolo",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-21": {
+      "id": "np-21",
+      "name": "Jirachi",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "np-22": {
+      "id": "np-22",
+      "name": "Beldum",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "6xp3yys30vgc00tf0xbc"
+        }
+      ]
+    },
+    "np-23": {
+      "id": "np-23",
+      "name": "Metang",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "stadium-challenge"
+          ],
+          "variantId": "zqq5g2u9p7ajr73i14oc4uobkr6b3xe7"
+        }
+      ]
+    },
+    "np-24": {
+      "id": "np-24",
+      "name": "Chimecho",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "555jb0efoqbn0cltcy2wqt"
+        }
+      ]
+    },
+    "np-25": {
+      "id": "np-25",
+      "name": "Flygon",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "winner"
+          ],
+          "variantId": "555jb0efoqbn0cltcy2wqt"
+        }
+      ]
+    },
+    "np-26": {
+      "id": "np-26",
+      "name": "Tropical Wind",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2004"
+          ],
+          "variantId": "2fnyg4g538et3q356akqrveph04"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2004",
+            "staff"
+          ],
+          "variantId": "15i9grynje65aa1e83ryxy8ipwwlilp2"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2004",
+            "finalist"
+          ],
+          "variantId": "qi4g3e7u0mc9fnp7kl6nachts7kcavbvl4"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2004",
+            "quarter-finalist"
+          ],
+          "variantId": "80gdqxre91cmg2fih26kzh9dhkxgmyfbgateqlv0bt"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2004",
+            "semi-finalist"
+          ],
+          "variantId": "cjr38ywaj8xwi0ydrwvrslxpbsutcinjbsi0pl5"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2004",
+            "top-sixteen"
+          ],
+          "variantId": "gx8bq2hegwv129n5tu9ke7s7kgk9luvn8typm"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2004",
+            "top-thirty-two"
+          ],
+          "variantId": "at0bsq1t2l5u5t9hxbggz3u52zobmg2fq5zcxd7x"
+        }
+      ]
+    },
+    "np-27": {
+      "id": "np-27",
+      "name": "Tropical Tidal Wave",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2005"
+          ],
+          "variantId": "2fnyg4g538et3q356akr4if09wz"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2005",
+            "staff"
+          ],
+          "variantId": "15i9grynje65aa1e83ryxy8iq9jltelx"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2005",
+            "finalist"
+          ],
+          "variantId": "qi4g3e7u0mc9fnp7kl6nachts7koxvmohz"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2005",
+            "quarter-finalist"
+          ],
+          "variantId": "80gdqxre91cmg2fih26kzh9dhkxgmyfbgatrdm5t8o"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2005",
+            "semi-finalist"
+          ],
+          "variantId": "cjr38ywaj8xwi0ydrwvrslxpbsutcinjofibii0"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2005",
+            "top-sixteen"
+          ],
+          "variantId": "gx8bq2hegwv129n5tu9ke7s7kgk9lv8a94rmh"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2005",
+            "top-thirty-two"
+          ],
+          "variantId": "at0bsq1t2l5u5t9hxbggz3u52zobmg2fqimd864s"
+        }
+      ]
+    },
+    "np-28": {
+      "id": "np-28",
+      "name": "Championship Arena",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "np-29": {
+      "id": "np-29",
+      "name": "Celebi",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-30": {
+      "id": "np-30",
+      "name": "Suicune",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-31": {
+      "id": "np-31",
+      "name": "Moltres ex",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-32": {
+      "id": "np-32",
+      "name": "Articuno ex",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-33": {
+      "id": "np-33",
+      "name": "Zapdos ex",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-34": {
+      "id": "np-34",
+      "name": "Typhlosion",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-35": {
+      "id": "np-35",
+      "name": "Pikachu δ",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-36": {
+      "id": "np-36",
+      "name": "Tropical Tidal Wave",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010"
+          ],
+          "variantId": "2fnyg4g538et3q356al094mt5nd"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "staff"
+          ],
+          "variantId": "15i9grynje65aa1e83ryxy8ize5tmacb"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "finalist"
+          ],
+          "variantId": "qi4g3e7u0mc9fnp7kl6nachts7ttk3fk8d"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "quarter-finalist"
+          ],
+          "variantId": "80gdqxre91cmg2fih26kzh9dhkxgmyfbgb2vztyoz2"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "semi-finalist"
+          ],
+          "variantId": "cjr38ywaj8xwi0ydrwvrslxpbsutcinst1q4e8e"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "top-sixteen"
+          ],
+          "variantId": "gx8bq2hegwv129n5tu9ke7s7kgk9m4cwgxncv"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "top-thirty-two"
+          ],
+          "variantId": "at0bsq1t2l5u5t9hxbggz3u52zobmg2fzn8l11v6"
+        }
+      ]
+    },
+    "np-37": {
+      "id": "np-37",
+      "name": "Kyogre ex",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-38": {
+      "id": "np-38",
+      "name": "Groudon ex",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-39": {
+      "id": "np-39",
+      "name": "Rayquaza ex",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "np-40": {
+      "id": "np-40",
+      "name": "Mew",
+      "set": {
+        "cardCount": {
+          "official": 40,
+          "total": 40
+        },
+        "id": "np",
+        "logo": "https://assets.tcgdex.net/en/pop/np/logo",
+        "name": "Nintendo Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS01": {
+      "id": "hgssp-HGSS01",
+      "name": "Ho-Oh",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS02": {
+      "id": "hgssp-HGSS02",
+      "name": "Lugia",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS03": {
+      "id": "hgssp-HGSS03",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS04": {
+      "id": "hgssp-HGSS04",
+      "name": "Wobbuffet",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS05": {
+      "id": "hgssp-HGSS05",
+      "name": "Hoothoot",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS06": {
+      "id": "hgssp-HGSS06",
+      "name": "Noctowl",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS07": {
+      "id": "hgssp-HGSS07",
+      "name": "Feraligatr",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS08": {
+      "id": "hgssp-HGSS08",
+      "name": "Meganium",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS09": {
+      "id": "hgssp-HGSS09",
+      "name": "Typhlosion",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS10": {
+      "id": "hgssp-HGSS10",
+      "name": "Latias",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cracked-ice",
+          "variantId": "2u8sopmue8qbejpv32t9ow7ic"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "hgssp-HGSS11": {
+      "id": "hgssp-HGSS11",
+      "name": "Latios",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cracked-ice",
+          "variantId": "2u8sopmue8qbejpv32t9ow7ic"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        }
+      ]
+    },
+    "hgssp-HGSS12": {
+      "id": "hgssp-HGSS12",
+      "name": "Cleffa",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS13": {
+      "id": "hgssp-HGSS13",
+      "name": "Smoochum",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS14": {
+      "id": "hgssp-HGSS14",
+      "name": "Lapras",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS15": {
+      "id": "hgssp-HGSS15",
+      "name": "Shuckle",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS16": {
+      "id": "hgssp-HGSS16",
+      "name": "Plusle",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS17": {
+      "id": "hgssp-HGSS17",
+      "name": "Minun",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS18": {
+      "id": "hgssp-HGSS18",
+      "name": "Tropical Tidal Wave",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010"
+          ],
+          "variantId": "2fnyg4g538et3q356al094mt5nd"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "staff"
+          ],
+          "variantId": "15i9grynje65aa1e83ryxy8ize5tmacb"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "finalist"
+          ],
+          "variantId": "qi4g3e7u0mc9fnp7kl6nachts7ttk3fk8d"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "quarter-finalist"
+          ],
+          "variantId": "80gdqxre91cmg2fih26kzh9dhkxgmyfbgb2vztyoz2"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "semi-finalist"
+          ],
+          "variantId": "cjr38ywaj8xwi0ydrwvrslxpbsutcinst1q4e8e"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "top-sixteen"
+          ],
+          "variantId": "gx8bq2hegwv129n5tu9ke7s7kgk9m4cwgxncv"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2010",
+            "top-thirty-two"
+          ],
+          "variantId": "at0bsq1t2l5u5t9hxbggz3u52zobmg2fzn8l11v6"
+        }
+      ]
+    },
+    "hgssp-HGSS19": {
+      "id": "hgssp-HGSS19",
+      "name": "Raikou",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS20": {
+      "id": "hgssp-HGSS20",
+      "name": "Entei",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS21": {
+      "id": "hgssp-HGSS21",
+      "name": "Suicune",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS22": {
+      "id": "hgssp-HGSS22",
+      "name": "Porygon",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS23": {
+      "id": "hgssp-HGSS23",
+      "name": "Porygon2",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS24": {
+      "id": "hgssp-HGSS24",
+      "name": "Hitmonchan",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "hgssp-HGSS25": {
+      "id": "hgssp-HGSS25",
+      "name": "Hitmonlee",
+      "set": {
+        "cardCount": {
+          "official": 25,
+          "total": 25
+        },
+        "id": "hgssp",
+        "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo",
+        "name": "HGSS Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP01": {
+      "id": "dpp-DP01",
+      "name": "Turtwig",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP02": {
+      "id": "dpp-DP02",
+      "name": "Chimchar",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP03": {
+      "id": "dpp-DP03",
+      "name": "Piplup",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "dylan-lefavour"
+          ],
+          "variantId": "23hmnvtwdqz5xt9mn9rxikowiums"
+        }
+      ]
+    },
+    "dpp-DP04": {
+      "id": "dpp-DP04",
+      "name": "Pachirisu",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP05": {
+      "id": "dpp-DP05",
+      "name": "Tropical Wind",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2007"
+          ],
+          "variantId": "2fnyg4g538et3q356akrtsflvqp"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2007",
+            "finalist"
+          ],
+          "variantId": "qi4g3e7u0mc9fnp7kl6nachts7le7w8abp"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2007",
+            "quarter-finalist"
+          ],
+          "variantId": "80gdqxre91cmg2fih26kzh9dhkxgmyfbgaugnmrf2e"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2007",
+            "semi-finalist"
+          ],
+          "variantId": "cjr38ywaj8xwi0ydrwvrslxpbsutcinkdpix4bq"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2007",
+            "staff"
+          ],
+          "variantId": "15i9grynje65aa1e83ryxy8iqytmf0fn"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2007",
+            "top-sixteen"
+          ],
+          "variantId": "gx8bq2hegwv129n5tu9ke7s7kgk9lvxk9qdg7"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2007",
+            "top-thirty-two"
+          ],
+          "variantId": "at0bsq1t2l5u5t9hxbggz3u52zobmg2fr7wdtryi"
+        }
+      ]
+    },
+    "dpp-DP06": {
+      "id": "dpp-DP06",
+      "name": "Buneary",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP07": {
+      "id": "dpp-DP07",
+      "name": "Cranidos",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP08": {
+      "id": "dpp-DP08",
+      "name": "Shieldon",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP09": {
+      "id": "dpp-DP09",
+      "name": "Torterra",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP10": {
+      "id": "dpp-DP10",
+      "name": "Infernape",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP11": {
+      "id": "dpp-DP11",
+      "name": "Empoleon",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP12": {
+      "id": "dpp-DP12",
+      "name": "Lucario",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP13": {
+      "id": "dpp-DP13",
+      "name": "Buizel",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP14": {
+      "id": "dpp-DP14",
+      "name": "Chatot",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP15": {
+      "id": "dpp-DP15",
+      "name": "Shinx",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP16": {
+      "id": "dpp-DP16",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "countdown-calendar"
+          ],
+          "variantId": "15i9grynjdkhsa7rfrzp5bxei1ohup65"
+        }
+      ]
+    },
+    "dpp-DP17": {
+      "id": "dpp-DP17",
+      "name": "Dialga",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP18": {
+      "id": "dpp-DP18",
+      "name": "Palkia",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "david-cohen"
+          ],
+          "variantId": "3a83wf50txd78xd5rrrnphsih"
+        }
+      ]
+    },
+    "dpp-DP19": {
+      "id": "dpp-DP19",
+      "name": "Darkrai",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP20": {
+      "id": "dpp-DP20",
+      "name": "Magmortar",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP21": {
+      "id": "dpp-DP21",
+      "name": "Raichu",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP22": {
+      "id": "dpp-DP22",
+      "name": "Mime Jr.",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP23": {
+      "id": "dpp-DP23",
+      "name": "Glameow",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP24": {
+      "id": "dpp-DP24",
+      "name": "Darkrai",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "holo",
+          "size": "jumbo",
+          "variantId": "slwlv6rn87"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "dpp-DP25": {
+      "id": "dpp-DP25",
+      "name": "Tropical Wind",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2008"
+          ],
+          "variantId": "2fnyg4g538et3q356aks6ffwonk"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2008",
+            "finalist"
+          ],
+          "variantId": "qi4g3e7u0mc9fnp7kl6nachts7lquwj38k"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2008",
+            "quarter-finalist"
+          ],
+          "variantId": "80gdqxre91cmg2fih26kzh9dhkxgmyfbgautan27z9"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2008",
+            "semi-finalist"
+          ],
+          "variantId": "cjr38ywaj8xwi0ydrwvrslxpbsutcinkqcj7x8l"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2008",
+            "staff"
+          ],
+          "variantId": "15i9grynje65aa1e83ryxy8irbgmptci"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2008",
+            "top-sixteen"
+          ],
+          "variantId": "gx8bq2hegwv129n5tu9ke7s7kgk9lwa7a16d2"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2008",
+            "top-thirty-two"
+          ],
+          "variantId": "at0bsq1t2l5u5t9hxbggz3u52zobmg2frkje4kvd"
+        }
+      ]
+    },
+    "dpp-DP26": {
+      "id": "dpp-DP26",
+      "name": "Dialga",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "holo",
+          "size": "jumbo",
+          "foil": "cracked-ice",
+          "variantId": "4g4j95u08gyxginym1xrks"
+        },
+        {
+          "type": "holo",
+          "size": "jumbo",
+          "foil": "mirror",
+          "variantId": "aa7ak75xvobuh2e2c"
+        }
+      ]
+    },
+    "dpp-DP27": {
+      "id": "dpp-DP27",
+      "name": "Palkia",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "holo",
+          "size": "jumbo",
+          "foil": "cracked-ice",
+          "variantId": "4g4j95u08gyxginym1xrks"
+        },
+        {
+          "type": "holo",
+          "size": "jumbo",
+          "foil": "mirror",
+          "variantId": "aa7ak75xvobuh2e2c"
+        }
+      ]
+    },
+    "dpp-DP28": {
+      "id": "dpp-DP28",
+      "name": "Mewtwo",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP29": {
+      "id": "dpp-DP29",
+      "name": "Rhyperior",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP30": {
+      "id": "dpp-DP30",
+      "name": "Regigigas",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP31": {
+      "id": "dpp-DP31",
+      "name": "Heatran",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP32": {
+      "id": "dpp-DP32",
+      "name": "Magnezone",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP33": {
+      "id": "dpp-DP33",
+      "name": "Dusknoir",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP34": {
+      "id": "dpp-DP34",
+      "name": "Drifblim",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP35": {
+      "id": "dpp-DP35",
+      "name": "Porygon-Z",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP36": {
+      "id": "dpp-DP36",
+      "name": "Gliscor",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP37": {
+      "id": "dpp-DP37",
+      "name": "Dialga",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP38": {
+      "id": "dpp-DP38",
+      "name": "Giratina",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP39": {
+      "id": "dpp-DP39",
+      "name": "Shaymin",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP40": {
+      "id": "dpp-DP40",
+      "name": "Regigigas",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "holo",
+          "size": "jumbo",
+          "variantId": "slwlv6rn87"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "endfynwn4n10gzq"
+        }
+      ]
+    },
+    "dpp-DP41": {
+      "id": "dpp-DP41",
+      "name": "Toxicroak G",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "foil": "cosmos",
+          "variantId": "5zs5af49g93yryvw1ftj"
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "tsubasa-nakamura"
+          ],
+          "variantId": "1jz5lzkp5ftqtagk2pr773e98aua65"
+        }
+      ]
+    },
+    "dpp-DP42": {
+      "id": "dpp-DP42",
+      "name": "Carnivine G",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP43": {
+      "id": "dpp-DP43",
+      "name": "Probopass G",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP44": {
+      "id": "dpp-DP44",
+      "name": "Magnezone",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP45": {
+      "id": "dpp-DP45",
+      "name": "Charizard G",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP46": {
+      "id": "dpp-DP46",
+      "name": "Garchomp C",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP47": {
+      "id": "dpp-DP47",
+      "name": "Rayquaza C",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP48": {
+      "id": "dpp-DP48",
+      "name": "Tropical Wind",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2009"
+          ],
+          "variantId": "2fnyg4g538et3q356aksj2g7hkf"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2009",
+            "finalist"
+          ],
+          "variantId": "qi4g3e7u0mc9fnp7kl6nachts7m3hwtw5f"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2009",
+            "quarter-finalist"
+          ],
+          "variantId": "80gdqxre91cmg2fih26kzh9dhkxgmyfbgav5xnd0w4"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2009",
+            "semi-finalist"
+          ],
+          "variantId": "cjr38ywaj8xwi0ydrwvrslxpbsutcinl2zjiq5g"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2009",
+            "staff"
+          ],
+          "variantId": "15i9grynje65aa1e83ryxy8iro3n0m9d"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2009",
+            "top-sixteen"
+          ],
+          "variantId": "gx8bq2hegwv129n5tu9ke7s7kgk9lwmuabz9x"
+        },
+        {
+          "type": "normal",
+          "size": "standard",
+          "stamp": [
+            "worlds-2009",
+            "top-thirty-two"
+          ],
+          "variantId": "at0bsq1t2l5u5t9hxbggz3u52zobmg2frx6efds8"
+        }
+      ]
+    },
+    "dpp-DP49": {
+      "id": "dpp-DP49",
+      "name": "Dialga",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP50": {
+      "id": "dpp-DP50",
+      "name": "Arceus",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        },
+        {
+          "type": "holo",
+          "size": "jumbo",
+          "variantId": "slwlv6rn87"
+        }
+      ]
+    },
+    "dpp-DP51": {
+      "id": "dpp-DP51",
+      "name": "Cresselia",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP52": {
+      "id": "dpp-DP52",
+      "name": "Darkrai",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP53": {
+      "id": "dpp-DP53",
+      "name": "Arceus",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP54": {
+      "id": "dpp-DP54",
+      "name": "Beginning Door",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP55": {
+      "id": "dpp-DP55",
+      "name": "Ultimate Zone",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "dpp-DP56": {
+      "id": "dpp-DP56",
+      "name": "Arceus",
+      "set": {
+        "cardCount": {
+          "official": 56,
+          "total": 56
+        },
+        "id": "dpp",
+        "logo": "https://assets.tcgdex.net/en/dp/dpp/logo",
+        "name": "DP Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "variantId": "jr7oetx1mqug9"
+        }
+      ]
+    },
+    "bwp-BW01": {
+      "id": "bwp-BW01",
+      "name": "Snivy",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW02": {
+      "id": "bwp-BW02",
+      "name": "Tepig",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW03": {
+      "id": "bwp-BW03",
+      "name": "Oshawott",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW04": {
+      "id": "bwp-BW04",
+      "name": "Reshiram",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW05": {
+      "id": "bwp-BW05",
+      "name": "Zekrom",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW06": {
+      "id": "bwp-BW06",
+      "name": "Snivy",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW07": {
+      "id": "bwp-BW07",
+      "name": "Tepig",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW08": {
+      "id": "bwp-BW08",
+      "name": "Oshawott",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW09": {
+      "id": "bwp-BW09",
+      "name": "Zoroark",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW10": {
+      "id": "bwp-BW10",
+      "name": "Axew",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW100": {
+      "id": "bwp-BW100",
+      "name": "N",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW101": {
+      "id": "bwp-BW101",
+      "name": "Genesect",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW11": {
+      "id": "bwp-BW11",
+      "name": "Pansage",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW12": {
+      "id": "bwp-BW12",
+      "name": "Zorua",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW13": {
+      "id": "bwp-BW13",
+      "name": "Minccino",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW14": {
+      "id": "bwp-BW14",
+      "name": "Pansage",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW15": {
+      "id": "bwp-BW15",
+      "name": "Pidove",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW16": {
+      "id": "bwp-BW16",
+      "name": "Axew",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW17": {
+      "id": "bwp-BW17",
+      "name": "Ducklett",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW18": {
+      "id": "bwp-BW18",
+      "name": "Darumaka",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW19": {
+      "id": "bwp-BW19",
+      "name": "Zoroark",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW20": {
+      "id": "bwp-BW20",
+      "name": "Serperior",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW21": {
+      "id": "bwp-BW21",
+      "name": "Emboar",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW22": {
+      "id": "bwp-BW22",
+      "name": "Samurott",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW23": {
+      "id": "bwp-BW23",
+      "name": "Reshiram",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW24": {
+      "id": "bwp-BW24",
+      "name": "Zekrom",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW25": {
+      "id": "bwp-BW25",
+      "name": "Scraggy",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW26": {
+      "id": "bwp-BW26",
+      "name": "Axew",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW27": {
+      "id": "bwp-BW27",
+      "name": "Litwick",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW28": {
+      "id": "bwp-BW28",
+      "name": "Tropical Beach",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW29": {
+      "id": "bwp-BW29",
+      "name": "Victory Cup",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW30": {
+      "id": "bwp-BW30",
+      "name": "Victory Cup",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW31": {
+      "id": "bwp-BW31",
+      "name": "Victory Cup",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW32": {
+      "id": "bwp-BW32",
+      "name": "Victini",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW33": {
+      "id": "bwp-BW33",
+      "name": "Riolu",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW34": {
+      "id": "bwp-BW34",
+      "name": "Luxio",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW35": {
+      "id": "bwp-BW35",
+      "name": "Meowth",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW36": {
+      "id": "bwp-BW36",
+      "name": "Reshiram-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW37": {
+      "id": "bwp-BW37",
+      "name": "Kyurem-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW38": {
+      "id": "bwp-BW38",
+      "name": "Zekrom-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW39": {
+      "id": "bwp-BW39",
+      "name": "Battle City",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW40": {
+      "id": "bwp-BW40",
+      "name": "Volcarona",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW41": {
+      "id": "bwp-BW41",
+      "name": "Thundurus",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW42": {
+      "id": "bwp-BW42",
+      "name": "Tornadus",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW43": {
+      "id": "bwp-BW43",
+      "name": "Landorus",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW44": {
+      "id": "bwp-BW44",
+      "name": "Kyurem",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW45": {
+      "id": "bwp-BW45",
+      "name": "Mewtwo-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW46": {
+      "id": "bwp-BW46",
+      "name": "Darkrai-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW47": {
+      "id": "bwp-BW47",
+      "name": "Rayquaza-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW48": {
+      "id": "bwp-BW48",
+      "name": "Altaria",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW49": {
+      "id": "bwp-BW49",
+      "name": "Lilligant",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW50": {
+      "id": "bwp-BW50",
+      "name": "Tropical Beach",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW51": {
+      "id": "bwp-BW51",
+      "name": "Crobat",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW52": {
+      "id": "bwp-BW52",
+      "name": "Lillipup",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW53": {
+      "id": "bwp-BW53",
+      "name": "Flygon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW54": {
+      "id": "bwp-BW54",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW55": {
+      "id": "bwp-BW55",
+      "name": "Elgyem",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW56": {
+      "id": "bwp-BW56",
+      "name": "Empoleon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW57": {
+      "id": "bwp-BW57",
+      "name": "Haxorus",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW58": {
+      "id": "bwp-BW58",
+      "name": "Black Kyurem",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW59": {
+      "id": "bwp-BW59",
+      "name": "White Kyurem",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW60": {
+      "id": "bwp-BW60",
+      "name": "Keldeo",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW61": {
+      "id": "bwp-BW61",
+      "name": "Keldeo-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW62": {
+      "id": "bwp-BW62",
+      "name": "Black Kyurem-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW63": {
+      "id": "bwp-BW63",
+      "name": "White Kyurem-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW64": {
+      "id": "bwp-BW64",
+      "name": "Drifblim",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW65": {
+      "id": "bwp-BW65",
+      "name": "Jigglypuff",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW66": {
+      "id": "bwp-BW66",
+      "name": "Ninetales",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW67": {
+      "id": "bwp-BW67",
+      "name": "Ampharos",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW68": {
+      "id": "bwp-BW68",
+      "name": "Meloetta",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW69": {
+      "id": "bwp-BW69",
+      "name": "Meloetta",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW70": {
+      "id": "bwp-BW70",
+      "name": "Virizion",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW71": {
+      "id": "bwp-BW71",
+      "name": "Terrakion",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW72": {
+      "id": "bwp-BW72",
+      "name": "Cobalion",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW73": {
+      "id": "bwp-BW73",
+      "name": "Darkrai",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW74": {
+      "id": "bwp-BW74",
+      "name": "Giratina",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW75": {
+      "id": "bwp-BW75",
+      "name": "Metagross",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW76": {
+      "id": "bwp-BW76",
+      "name": "Electrode",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW77": {
+      "id": "bwp-BW77",
+      "name": "Pikachu",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW78": {
+      "id": "bwp-BW78",
+      "name": "Raichu",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW79": {
+      "id": "bwp-BW79",
+      "name": "Landorus",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW80": {
+      "id": "bwp-BW80",
+      "name": "Druddigon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW81": {
+      "id": "bwp-BW81",
+      "name": "Thundurus-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW82": {
+      "id": "bwp-BW82",
+      "name": "Deoxys-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW83": {
+      "id": "bwp-BW83",
+      "name": "Lugia-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW84": {
+      "id": "bwp-BW84",
+      "name": "Porygon-Z",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW85": {
+      "id": "bwp-BW85",
+      "name": "Lucario",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW86": {
+      "id": "bwp-BW86",
+      "name": "Genesect",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW87": {
+      "id": "bwp-BW87",
+      "name": "Leafeon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW88": {
+      "id": "bwp-BW88",
+      "name": "Flareon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW89": {
+      "id": "bwp-BW89",
+      "name": "Vaporeon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW90": {
+      "id": "bwp-BW90",
+      "name": "Glaceon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW91": {
+      "id": "bwp-BW91",
+      "name": "Jolteon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW92": {
+      "id": "bwp-BW92",
+      "name": "Espeon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW93": {
+      "id": "bwp-BW93",
+      "name": "Umbreon",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW94": {
+      "id": "bwp-BW94",
+      "name": "Eevee",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW95": {
+      "id": "bwp-BW95",
+      "name": "Champions Festival",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW96": {
+      "id": "bwp-BW96",
+      "name": "Tornadus-EX",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW97": {
+      "id": "bwp-BW97",
+      "name": "Eevee",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW98": {
+      "id": "bwp-BW98",
+      "name": "Mew",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    },
+    "bwp-BW99": {
+      "id": "bwp-BW99",
+      "name": "Genesect",
+      "set": {
+        "cardCount": {
+          "official": 101,
+          "total": 101
+        },
+        "id": "bwp",
+        "logo": "https://assets.tcgdex.net/en/bw/bwp/logo",
+        "name": "BW Black Star Promos",
+        "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol"
+      },
+      "variants_detailed": [
+        {
+          "type": "normal",
+          "size": "standard",
+          "variantId": "generated"
+        }
+      ]
+    }
+  }
+}

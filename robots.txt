@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
-Sitemap: https://whodatpoke.com/sitemap.xml
+Sitemap: https://elite4trade.app/sitemap.xml

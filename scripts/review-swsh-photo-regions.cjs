@@ -1,0 +1,55 @@
+// Manually reviewed coordinates in original 578×327 catalog marketing photos.
+// Only alpha changes: no package reconstruction or generated replacement pixels.
+const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..'),file=path.join(root,'assets/promo-products/photo-regions.json'),regions=JSON.parse(fs.readFileSync(file,'utf8'));
+function box(ids,bounds,reason){for(const id of ids)regions[id]={referenceSize:[578,327],bounds,reason};}
+function polygon(id,points,reason){regions[id]={referenceSize:[578,327],bounds:[Math.min(...points.map(p=>p[0]))-2,Math.min(...points.map(p=>p[1]))-2,Math.max(...points.map(p=>p[0]))+2,Math.max(...points.map(p=>p[1]))+2],polygon:points,reason};}
+box([18],[37,69,285,252],'Dragapult Premium Collection is the left box; exclude the separate Crobat box.');
+box([17],[293,84,547,272],'Crobat Premium Collection is the right box; exclude the separate Dragapult box.');
+box([42],[10,79,212,249],'Eevee V Powers Tin is the left variant.');
+box([43],[192,126,389,296],'Pikachu V Powers Tin is the central lower variant.');
+box([44],[366,79,567,249],'Eternatus V Powers Tin is the right variant.');
+box([46],[36,46,294,274],'Zacian True Steel box is on the left; exclude Zamazenta.');
+box([47],[204,106,376,311],'Copperajah Galar Challengers Tin is the central variant.');
+box([48],[375,76,546,286],'Toxtricity Galar Challengers Tin is the right variant.');
+box([49],[32,76,204,286],'Polteageist Galar Challengers Tin is the left variant.');
+box([54],[267,24,576,315],'Snorlax Pin Collection is the foreground right package.');
+box([60],[12,79,212,248],'Rillaboom Galar Partners Tin is the left variant.');
+box([61],[191,126,392,297],'Cinderace Galar Partners Tin is the central lower variant.');
+box([62],[366,79,567,249],'Inteleon Galar Partners Tin is the right variant.');
+box([74],[423,50,573,210],'Bunnelby is the upper right Mad Party Pin Collection.');
+box([75],[7,113,158,270],'Dedenne is the lower left Mad Party Pin Collection.');
+box([76],[142,64,291,221],'Galarian Mr. Rime is the upper central Mad Party Pin Collection.');
+box([77],[282,114,431,271],'Polteageist is the lower central Mad Party Pin Collection.');
+box([78],[10,18,198,212],'Turffield Eldegoss is the left package in the first Gym wave.');
+box([79],[385,119,572,319],'Hulbury Drednaw is the right package in the first Gym wave.');
+box([80],[198,66,384,268],'Motostoke Centiskorch is the central package in the first Gym wave.');
+box([82],[196,64,385,265],'Spikemuth Obstagoon is the central package in the second Gym wave.');
+box([83],[385,117,572,316],'Hammerlocke Duraludon is the right package in the second Gym wave.');
+box([85],[37,20,297,250],'Circhester is the left Special Pin Collection.');
+box([86],[298,77,555,324],'Stow-on-Side is the right Special Pin Collection.');
+box([107],[31,21,285,247],'Lance’s Charizard is the left Celebrations Collection.');
+box([108],[302,80,559,307],'Dark Sylveon is the right Celebrations Collection.');
+box([116],[300,48,558,288],'Shadow Rider Calyrex is the right V Box.');
+polygon(120,[[298,112],[310,100],[483,100],[538,150],[538,285],[526,297],[355,297],[298,246]],'Tyranitar is the right V Strikers Tin. Segmentation had selected only the unrelated Empoleon tin.');
+polygon(121,[[38,40],[50,27],[226,27],[279,77],[279,210],[267,222],[94,222],[38,171]],'Empoleon is the left V Strikers Tin.');
+polygon(131,[[17,22],[41,20],[203,38],[204,193],[39,206],[17,204]],'Grookey is the left Galar Collection; exclude the other first-partner boxes.');
+polygon(132,[[202,87],[224,84],[385,100],[385,245],[225,266],[200,260]],'Scorbunny is the central Galar Collection.');
+polygon(133,[[384,123],[408,121],[563,137],[563,280],[407,300],[383,292]],'Sobble is the right Galar Collection.');
+box([578],[27,36,287,273],'Leafeon is the left VSTAR Special Collection.');
+box([579],[293,67,554,302],'Glaceon is the right VSTAR Special Collection.');
+polygon(581,[[135,48],[155,40],[167,42],[190,22],[418,47],[420,290],[170,315],[130,301]],'Complete Collector Bundle package outline. The automatic mask retained only its narrow side panel.');
+box([582],[362,141,569,310],'Espeon is the lower right V Heroes Tin.');
+box([583],[207,78,389,245],'Umbreon is the central V Heroes Tin.');
+box([584],[12,12,214,180],'Sylveon is the upper left V Heroes Tin.');
+polygon(587,[[128,47],[140,25],[477,55],[479,261],[140,283],[128,278]],'Actual Lucario VSTAR package outline; exclude the decorative blue background.');
+polygon(42,[[14,99],[28,82],[172,82],[210,119],[210,231],[194,246],[51,246],[14,209]],'Eevee tin outline, without the marketing background or adjacent tins.');
+polygon(43,[[194,145],[209,129],[348,129],[388,167],[388,279],[373,294],[234,294],[194,254]],'Pikachu tin outline, without the adjacent Eevee and Eternatus tins.');
+polygon(44,[[369,99],[384,82],[526,82],[565,120],[565,231],[550,247],[409,247],[369,209]],'Eternatus tin outline, without the adjacent Pikachu tin.');
+polygon(60,[[14,99],[29,82],[173,82],[210,116],[210,231],[194,246],[52,246],[14,210]],'Rillaboom tin outline only.');
+polygon(61,[[194,145],[209,129],[348,129],[388,166],[388,278],[372,294],[234,294],[194,254]],'Cinderace tin outline only.');
+polygon(62,[[369,99],[384,82],[526,82],[565,120],[565,231],[550,247],[409,247],[369,209]],'Inteleon tin outline only.');
+polygon(86,[[302,92],[319,85],[549,104],[550,305],[319,325],[302,316]],'Stow-on-Side package outline; automatic segmentation selected only Circhester.');
+polygon(582,[[365,164],[383,146],[529,146],[568,183],[568,291],[550,309],[409,309],[365,267]],'Espeon V Heroes Tin outline; automatic segmentation had retained Umbreon instead.');
+polygon(584,[[15,32],[31,16],[171,16],[210,55],[210,160],[194,176],[56,176],[14,135]],'Sylveon V Heroes Tin outline; automatic segmentation had retained Umbreon instead.');
+polygon(74,[[424,51],[557,65],[557,79],[569,82],[569,191],[440,211],[424,205]],'Bunnelby Mad Party package outline; automatic segmentation missed this upper-right package.');
+fs.writeFileSync(file,JSON.stringify(regions,null,2)+'\n');console.log('Reviewed '+Object.keys(regions).length+' exact product regions.');

@@ -1,0 +1,13 @@
+.git
+.product-tools
+.history-cache
+.promo-research
+.artwork-research
+preview-*.png
+assets/products/source/
+assets/promo-products/source/
+assets/promo-products/masters/
+assets/products/trials/
+assets/products/cutouts/*.png
+assets/products/*-cutout.png
+assets/store-globe/earth-night-file.js

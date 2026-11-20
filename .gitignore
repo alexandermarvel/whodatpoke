@@ -1,2 +1,14 @@
 .vercel
 .env*
+preview-*.png
+.product-tools/
+.history-cache/
+.promo-research/
+.artwork-research/
+__pycache__/
+/assets/products/source/
+/assets/products/trials/
+/assets/products/cutouts/*.png
+/assets/products/*-cutout.png
+/assets/promo-products/source/
+/assets/promo-products/masters/

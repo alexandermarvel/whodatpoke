@@ -1,0 +1,7 @@
+{
+  "method": "Built-in image_gen",
+  "transparent_background": true,
+  "png": "learn.png",
+  "webp": "learn.webp",
+  "prompt": "Use case: logo-brand. Transparent PNG cutout navigation wordmark. Exact text \"Learn Pokémon\". Refined readable dimensional lettering in warm gold and silver, subtle bevel, clean crisp edges. Match a premium collector website over an astral night sky. Wide horizontal text, safe padding, actual alpha transparency. No background, rectangle, plaque, extra text, or scene."
+}

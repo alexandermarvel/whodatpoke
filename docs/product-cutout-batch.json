@@ -1,0 +1,20 @@
+{
+  "completed": "2026-11-16",
+  "sourceProducts": 224,
+  "sourceDownloads": 224,
+  "liveCutouts": 222,
+  "expansions": 81,
+  "sourcePlaceholders": [
+    8873,
+    2953
+  ],
+  "placeholderSha256": "1bd16dafeeb3ac511470e7b51561497939fa27bf64f824477988b4a7b15875f3",
+  "method": "User-authorized non-generative alpha masks over original RGB photos; reviewed package outlines for difficult promotional backgrounds.",
+  "rgbVerification": "222 saved masters independently verified; every source RGB pixel retained.",
+  "browserVerification": "All 81 sets and 222 rendered local product photos passed, along with hover, reduced-motion, eight responsive widths and collection regression checks.",
+  "sourceDirectory": "assets/products/source",
+  "mastersDirectory": "assets/products/cutouts",
+  "processingReport": "assets/products/cutouts/processing-report.json",
+  "builder": "scripts/build-product-artwork.cjs",
+  "deployment": "Local only; no Git push or deployment performed."
+}

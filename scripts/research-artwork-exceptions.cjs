@@ -1,0 +1,39 @@
+// Explicit identity exceptions where catalogs use indices, encoded glyphs or
+// different grouping. Every assignment retains its actual source identity.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),root=path.resolve(__dirname,'..'),cache=path.join(root,'.artwork-research'),audit=require('../.artwork-research/audit-en.json'),refs=require('../.artwork-research/source-catalogs-en.json');
+const norm=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/^basic /,'').replace(/[^a-z0-9!?]/g,''),decode=s=>s.replaceAll('&quot;','"').replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&#x27;',"'");
+const wanted=new Map(audit.details.flatMap(s=>s.missingCards.map(c=>[c.id,{...c,set:s.id}]))),cards={},notes={};
+function put(id,source,method){const card=wanted.get(id);assert(card,'Unknown missing card '+id);assert(norm(card.name)===norm(source.name),'Name mismatch '+id+' '+source.name);cards[id]={...card,edition:'en',candidates:[{provider:source.provider||'Reviewed catalog',id:source.id,name:source.name,number:source.number,url:source.images?.large||source.url,source:source.source,sourceSet:source.sourceSet,method}]};}
+async function text(url,file){const p=path.join(cache,file);if(fs.existsSync(p))return fs.readFileSync(p,'utf8');const r=await fetch(url,{signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error('HTTP '+r.status+' '+url);const s=await r.text();fs.writeFileSync(p,s);return s;}
+(async()=>{
+ // The source's public page identifies the card as English Ancient Mew.
+ const ancientHTML=await text('https://scrydex.com/pokemon/cards/ancient-mew/miscp-1?variant=holofoil','extra-ancient.html'),ancientRaw=ancientHTML.match(/data-terminal-trigger-json-value="([^\x22]+)"/);assert(ancientRaw);const ancient=JSON.parse(decode(ancientRaw[1])).data;assert(ancient.id==='miscp-1'&&ancient.language_code==='EN');put('miscp-001',{...ancient,images:{large:ancient.images[0].large},source:'https://scrydex.com/pokemon/cards/ancient-mew/miscp-1?variant=holofoil',sourceSet:'miscp'},'Exact Ancient Mew English distribution; upstream 001 is an index for an unnumbered card');
+ // Existing alternate-art grouping uses the printed original expansion number.
+ const alternates=[['24a','xy4'],['28a','g1'],['54a','xy10'],['55a','xy3'],['92a','xy6'],['107a','xy9']];
+ for(const [number,set] of alternates){const u='https://raw.githubusercontent.com/PokemonTCG/pokemon-tcg-data/master/cards/en/'+set+'.json',list=JSON.parse(await text(u,'extra-github-'+set+'.json')),card=wanted.get('xya-'+number),matches=list.filter(c=>c.number===number&&norm(c.name)===norm(card.name));assert(matches.length===1,'Unambiguous Yellow A source '+number);put(card.id,{...matches[0],source:u,sourceSet:set,provider:'PokemonTCG'},'Explicit Yellow A alternate: exact original expansion, alternate collector number and name');}
+ // 30th Classic uses sequential catalog slots; its cards retain old numbers.
+ const classic=refs.sets['30th-c'].github;for(const card of audit.details.find(s=>s.id==='30th-c').missingCards){
+  let found=classic.cards.filter(c=>norm(c.name)===norm(card.name));
+  if(card.localId==='019')found=found.filter(c=>c.number==='99');if(card.localId==='020')found=found.filter(c=>c.number==='100');
+  if(card.localId==='022')found=classic.cards.filter(c=>c.id==='me55c-106p');
+  assert(found.length===1,'Exact 30th Classic identity '+card.id);const source={...found[0],source:classic.source,sourceSet:'me55c',provider:'PokemonTCG'};
+  if(card.localId==='022')source.name='Palkia'; // Same LV.X card; catalog omits LV.X in its name.
+  put(card.id,source,'Exact 30th Classic Collection identity; original printed number retained. LEGEND top 99 and bottom 100 are mapped separately.');
+ }
+ // Pocket's original catalog omits ex on these exact numbered entries. Require
+ // the same set/number and a unique species match before accepting the suffix.
+ for(const card of audit.details.find(s=>s.id==='B2a').missingCards){const source=refs.sets.B2a.scrydex.cards.filter(c=>Number(c.number)===Number(card.localId)&&norm(c.name.replace(/ ex$/i,''))===norm(card.name));if(source.length===1&&norm(source[0].name)!==norm(card.name))put(card.id,{...source[0],name:card.name,sourceSet:'tcgp-B2a'},'Exact Paldean Wonders number and species; source retains ex suffix omitted by upstream card name');}
+ const unown=refs.sets.exu.github.cards.find(c=>c.number==='?')||refs.sets.exu.scrydex.cards.find(c=>c.number==='?');assert(unown);put('exu-%3F',{...unown,source:unown.source||refs.sets.exu.github.source,sourceSet:'ex10'},'Exact Unown question-mark card; decode the catalog percent-encoded collector glyph');
+ // These product IDs are from the captured TCGdex card records, not searches
+ // for another Jirachi/Lugia/Unown with a similar illustration.
+ for(const [n,product] of [[299,544371],[300,505968],[301,505996]]){const id='swshp-SWSH'+n,d=JSON.parse(fs.readFileSync(path.join(root,'.promo-research/card-'+id+'.json'))),ids=d.variants_detailed.flatMap(v=>Object.values(v.pricing?.tcgplayer||{}).filter(x=>x&&typeof x==='object').map(x=>x.productId));assert(ids.includes(product));put(id,{id:String(product),name:d.name,number:d.localId,url:'https://tcgplayer-cdn.tcgplayer.com/product/'+product+'_400w.jpg',source:'https://www.tcgplayer.com/product/'+product,sourceSet:'SWSH Black Star Promos',provider:'TCGplayer'},'Exact promo number and TCGplayer product ID in the independent captured catalog');}
+ for(const [id,product,name,source] of [['svp-500',595035,'Terapagos & Friends','https://pokecameos.com/card/terapagos-friends-595035'],['mep-Museum',678659,'Pikachu at the Museum','https://www.tcggo.com/pokemon/mep-black-star-promos/pikachu-at-the-museum']])put(id,{id:String(product),name,number:id==='svp-500'?'500':'Unnumbered',url:'https://tcgplayer-cdn.tcgplayer.com/product/'+product+'_400w.jpg',source,sourceSet:id==='svp-500'?'SVP Jumbo':'MEP',provider:'TCGplayer original scan'},'Individually reviewed named oversized promo and exact marketplace product identity');
+ // MFB is a simplified game: upstream numbers are logical checklist slots.
+ // Select the ordinary image, rather than its explicitly named blue-border
+ // reissue, and keep its source identity instead of borrowing a regular TCG scan.
+ const html=await text('https://tcg.directory/games/pokemon/my-first-battle','extra-mfb.html'),mfb=[];
+ for(const m of html.matchAll(/<a\b[^>]*href="(\/card\/(\d+)\/[^\x22]+)"[^>]*>([\s\S]*?)<\/a>/g)){const image=m[3].match(/<img\s+src="(https:\/\/tcgplayer-cdn\.tcgplayer\.com\/product\/(\d+)_400w.jpg)"\s+alt="([^\x22]+)"/);if(!image)continue;assert(m[2]===image[2],'Image/link identity mismatch');mfb.push({id:image[2],name:decode(image[3]),url:image[1],source:'https://tcg.directory'+m[1],sourceSet:'My First Battle'});}
+ for(const card of audit.details.find(s=>s.id==='mfb').missingCards){let source=mfb.filter(c=>norm(c.name)===norm(card.name)&&!c.source.includes('blue-border'));if(['33','34'].includes(card.localId))source=source.filter(c=>c.source.endsWith('-bulbasaur'));if(source.length===1)put(card.id,source[0],'Exact My First Battle card name in the bounded game checklist; upstream logical index is not a printed TCG collector number. Shared Potion/Switch are illustrated by their Bulbasaur-deck printing.');}
+ notes['det1-25']={status:'edition-exception',reason:'Lt. Yoshida is a Japanese Great Detective Pikachu promo, mistakenly listed in the English set. No English scan is substituted.',source:'https://github.com/tcgdex/cards-database/issues/2589'};
+ fs.writeFileSync(path.join(cache,'extra-matches-en.json'),JSON.stringify({cards,notes},null,2));console.log(JSON.stringify({additionalMatchedCards:Object.keys(cards).length,myFirstBattle:Object.values(cards).filter(c=>c.set==='mfb').length,notes}));
+})().catch(e=>{console.error(e);process.exitCode=1});

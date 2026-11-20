@@ -1,0 +1,4 @@
+const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..'),html=fs.readFileSync(path.join(root,'.promo-research/pocket-events.html'),'utf8');
+const text=s=>s.replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
+const records=[];for(const [,row] of html.matchAll(/<tr>([\s\S]*?)<\/tr>/g)){const a=row.match(/<a href="(events\/[^"#]+)"><u>([^<]+)<\/u>/),cells=[...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)];if(!a||cells.length!==3)continue;records.push({name:text(a[2]),duration:text(cells[2][1]),url:'https://www.serebii.net/tcgpocket/'+a[1]});}
+fs.writeFileSync(path.join(root,'.promo-research/pocket-event-index.json'),JSON.stringify(records,null,2));console.log(records.filter(e=>!e.duration.includes('2026')&&/Drop|Wonder Pick|Special Mission|Starter Deck|New Year|Celebration/.test(e.name)));

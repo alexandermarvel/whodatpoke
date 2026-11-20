@@ -1,0 +1,110 @@
+{
+  "method": "Built-in image_gen",
+  "transparent_background": true,
+  "masterDirectory": "assets/eras",
+  "delivery": "900px-wide WebP; original PNG masters retained; alpha validated",
+  "megaPrompt": "Standalone premium typographic wordmark PNG cutout for a dark Pokémon card archive era heading. Exact text MEGA EVOLUTION. Wide horizontal layout, actual transparent alpha. Angular metallic silver letters, subtle emerald prismatic edges, refined bevel. No extra icons or background.",
+  "otherEraPromptTemplate": "Use case: logo-brand. Asset: standalone transparent PNG wordmark for a premium dark Pokémon trading card archive era header. Exact text {label}. Text only, wide horizontal layout, safe padding around letters, actual transparent alpha background. Readable custom sculpted collectible-game letterforms in brushed metallic {color}, subtle refined bevel. No background rectangle, scene, extra text, glow haze, or mockup. Legible at 320px width.",
+  "variations": [
+    {
+      "id": "base",
+      "label": "BASE",
+      "color": "warm gold"
+    },
+    {
+      "id": "gym",
+      "label": "GYM",
+      "color": "ruby and gold"
+    },
+    {
+      "id": "neo",
+      "label": "NEO",
+      "color": "iridescent violet and cyan"
+    },
+    {
+      "id": "lc",
+      "label": "LEGENDARY COLLECTION",
+      "color": "antique gold"
+    },
+    {
+      "id": "ecard",
+      "label": "E-CARD",
+      "color": "lime and silver"
+    },
+    {
+      "id": "ex",
+      "label": "EX",
+      "color": "cobalt blue and silver"
+    },
+    {
+      "id": "pop",
+      "label": "POP",
+      "color": "warm red"
+    },
+    {
+      "id": "tk",
+      "label": "TRAINER KITS",
+      "color": "ice blue"
+    },
+    {
+      "id": "dp",
+      "label": "DIAMOND & PEARL",
+      "color": "diamond blue and pearl pink"
+    },
+    {
+      "id": "pl",
+      "label": "PLATINUM",
+      "color": "platinum and crimson"
+    },
+    {
+      "id": "hgss",
+      "label": "HEARTGOLD & SOULSILVER",
+      "color": "gold and silver"
+    },
+    {
+      "id": "col",
+      "label": "CALL OF LEGENDS",
+      "color": "pale gold"
+    },
+    {
+      "id": "bw",
+      "label": "BLACK & WHITE",
+      "color": "blackened silver and white chrome"
+    },
+    {
+      "id": "mc",
+      "label": "McDONALD’S COLLECTION",
+      "color": "soft gold and red"
+    },
+    {
+      "id": "xy",
+      "label": "XY",
+      "color": "sapphire blue and ruby red"
+    },
+    {
+      "id": "sm",
+      "label": "SUN & MOON",
+      "color": "sunset gold and indigo"
+    },
+    {
+      "id": "swsh",
+      "label": "SWORD & SHIELD",
+      "color": "steel blue and rose"
+    },
+    {
+      "id": "sv",
+      "label": "SCARLET & VIOLET",
+      "color": "scarlet and violet"
+    },
+    {
+      "id": "tcgp",
+      "label": "TCG POCKET",
+      "color": "teal and silver"
+    },
+    {
+      "id": "misc",
+      "label": "SPECIAL COLLECTIONS",
+      "color": "antique silver"
+    }
+  ]
+}

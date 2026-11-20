@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find Pokémon TCG illustrators and explore their cards across expansions.">
+  <title>Cards by Artist — WhoDatPoke?</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="explorer.css">
+  <link rel="stylesheet" href="cosmic.css">
+  <link rel="stylesheet" href="site-chrome.css">
+  <link rel="stylesheet" href="artists.css">
+  <script src="seo-pages.js" defer></script><script src="seo.js" defer></script><script src="collector-i18n.js" defer></script>
+  <script src="data/card-artists-en.js" defer></script>
+  <script src="card-artwork-data.js" defer></script>
+  <script src="card-artwork.js" defer></script>
+  <script src="artists.js" defer></script>
+  <script src="site-chrome.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="wordmark" href="index.html">WhoDatPoke?</a><nav aria-label="Main navigation"></nav></header>
+  <main class="artists-main">
+    <h1>Cards by Artist</h1>
+    <label class="searchbox artist-search"><span aria-hidden="true">⌕</span><input type="search" id="artistSearch" placeholder="Find an illustrator…" aria-label="Find an illustrator"></label>
+    <div class="artist-workspace">
+      <section id="artistFeatured" aria-labelledby="featuredArtists" hidden>
+        <h2 id="featuredArtists">Featured illustrators</h2>
+        <div id="artistHighlights" class="artist-highlights"></div>
+      </section>
+      <section aria-labelledby="artistDirectory">
+        <div class="artist-directory-head">
+          <h2 id="artistDirectory">Illustrator directory</h2>
+          <p id="artistStatus" role="status">Loading illustrators…</p>
+        </div>
+        <div id="artistList" class="artist-list"></div>
+      </section>
+    </div>
+    <footer><a href="https://tcgdex.dev/rest/other-fields">Illustrator credits from TCGdex</a></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Pokémon trading cards by species. Search for names, evolution families, and TAG TEAM partners or filter by type, generation, and region.">
+  <title>Cards by Pokémon — WhoDatPoke?</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="explorer.css">
+  <link rel="stylesheet" href="cosmic.css">
+  <link rel="stylesheet" href="card-detail.css">
+  <link rel="stylesheet" href="site-chrome.css">
+  <link rel="stylesheet" href="promo-origins.css">
+  <link rel="stylesheet" href="pokemon-cards.css">
+  <script src="seo-pages.js" defer></script><script src="seo.js" defer></script><script src="collector-i18n.js" defer></script>
+  <script src="data/by-pokemon/pokedex.js" defer></script>
+  <script src="species-card-catalog.js" defer></script>
+  <script src="data/by-pokemon/rankings.js" defer></script>
+  <script src="pokemon-popularity.js" defer></script>
+  <script src="card-artwork-data.js" defer></script>
+  <script src="card-artwork.js" defer></script>
+  <script src="promo-origin-data.js" defer></script>
+  <script src="promo-product-artwork.js" defer></script>
+  <script src="promo-origins.js" defer></script>
+  <script src="data/card-acquisition.js" defer></script><script src="data/card-pull-studies.js" defer></script><script src="data/card-rarity-en.js" defer></script><script src="card-rarity.js" defer></script><script src="card-context.js" defer></script>
+  <script src="data/psa-quiz-guide.js" defer></script><script src="card-grades.js" defer></script>
+  <script src="data/market-fallback-data.js" defer></script><script src="card-market.js" defer></script><script src="data/psa-population.js" defer></script><script src="card-population.js" defer></script><script src="card-view.js" defer></script>
+  <script src="pokemon-catalog-filters.js" defer></script>
+  <script src="pokemon-cards.js" defer></script>
+  <script src="site-chrome.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="wordmark" href="index.html">WhoDatPoke?</a><nav aria-label="Main navigation"></nav></header>
+  <main class="pokemon-cards-main">
+    <section id="dexDirectory" aria-labelledby="dexTitle">
+      <header class="dex-heading">
+        <h1 id="dexTitle">Cards by Pokémon</h1>
+        <label class="searchbox dex-search"><span aria-hidden="true">⌕</span><input id="dexSearch" type="search" autocomplete="off" placeholder="Search name or Pokédex number…" aria-label="Search Pokémon by name or Pokédex number"></label>
+      </header>
+      <div id="dexRankings" class="segmented dex-rankings" role="group" aria-label="Browse Pokémon rankings">
+        <button type="button" class="selected" data-dex-rank="all" aria-pressed="true">All Pokémon</button>
+        <button type="button" data-dex-rank="popular" aria-pressed="false">Most popular</button>
+        <button type="button" data-dex-rank="chase" aria-pressed="false">Top chase cards</button>
+        <button type="button" data-dex-rank="value" aria-pressed="false">Most value</button>
+      </div>
+      <div id="dexTypes" class="dex-types" role="group" aria-label="Filter Pokémon by type"></div>
+      <div class="dex-filters">
+        <label><span>Generation</span><select id="dexGeneration"><option value="">All generations</option></select></label>
+        <label><span>Debut region</span><select id="dexRegion"><option value="">All regions</option></select></label>
+        <label><span>Collection</span><select id="dexCollection">
+          <option value="">All collections</option>
+          <option value="cute">Cute Pokémon</option>
+          <option value="legendary">Legendary Pokémon</option>
+          <option value="pseudo">Pseudo-legendaries</option>
+          <option value="mythical">Mythical Pokémon</option>
+          <option value="starter">Starter families</option>
+        </select></label>
+        <label><span>Sort by</span><select id="dexSort">
+          <option value="number">Pokédex number</option><option value="name">Name: A–Z</option>
+          <option value="count">Most cards (EN)</option>
+          <option value="market" hidden>Price ranking</option>
+        </select></label>
+        <button type="button" class="dex-clear" id="dexClear" disabled>Clear filters</button>
+      </div>
+      <p id="dexRankingNote" class="dex-ranking-note" hidden></p>
+      <p class="dex-count" id="dexCount" role="status"></p>
+      <div id="dexGrid" class="dex-grid"></div>
+    </section>
+    <section id="pokemonCardResults" aria-labelledby="pokemonCardTitle" hidden>
+      <a id="returnDex" class="dex-back" href="pokemon-cards.html">← All Pokémon</a>
+      <header id="pokemonProfile" class="pokemon-profile">
+        <img id="profileArt" loading="eager" width="180" height="180" alt="">
+        <div><p id="profileNumber" class="eyebrow"></p><h1 id="pokemonCardTitle" data-no-translate></h1><div id="profileTypes" class="dex-tile-types"></div><a class="profile-dex-link" id="viewPokemonDex" href="pokedex.html">View Pokédex entry ↗</a></div>
+      </header>
+      <div class="pokemon-card-tools">
+        <label class="searchbox"><span aria-hidden="true">⌕</span><input id="pokemonCardFilter" type="search" placeholder="Find a card, set, or number…" aria-label="Filter matching cards"></label>
+        <select id="pokemonSetFilter" aria-label="Filter by expansion"><option value="all">All sets</option></select>
+        <select id="pokemonCardSort" aria-label="Sort cards">
+          <option value="price-desc">Price: high to low</option><option value="price-asc">Price: low to high</option>
+          <option value="newest">Newest sets</option><option value="name">Name: A–Z</option><option value="number">Card number</option>
+        </select>
+      </div>
+      <p class="dex-count" id="pokemonCardStatus" role="status"></p>
+      <div id="pokemonCardGrid" class="card-grid"></div>
+    </section>
+    <footer><p>Pokédex data and Pokémon artwork from <a href="https://pokeapi.co/">PokéAPI</a>. Card identities and raw market snapshots from <a href="https://tcgdex.dev/">TCGdex</a>.</p><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="sky-credit">Night sky: <a href="https://www.eso.org/public/images/eso0932a/">ESO/S. Brunier</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></footer>
+  </main>
+  <dialog id="cardDialog" aria-labelledby="detailName"><button class="dialog-close" id="closeDialog" aria-label="Close card details">×</button><div id="detailContent"></div></dialog>
+</body>
+</html>

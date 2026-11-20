@@ -1,0 +1,1 @@
+window.CARD_HISTORY_BUCKETS=window.CARD_HISTORY_BUCKETS||{};window.CARD_HISTORY_BUCKETS[7175]={"717547":{"reverseholofoil":[[20723,25],[20730,30],[20743,30]]}};

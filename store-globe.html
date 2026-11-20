@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a13">
+  <meta name="description" content="Explore where to buy Pokémon cards. Find card shops, bookstores, pharmacies, discount stores and sealed-product retailers in major metro areas.">
+  <title>Pokémon Card Store Globe — WhoDatPoke?</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="explorer.css">
+  <link rel="stylesheet" href="cosmic.css">
+  <link rel="stylesheet" href="site-chrome.css">
+  <link rel="stylesheet" href="store-globe.css">
+  <script src="seo-pages.js" defer></script><script src="seo.js" defer></script><script src="collector-i18n.js" defer></script>
+  <script src="data/store-atlas-data.js" defer></script>
+  <script src="data/store-atlas-osm.js" defer></script>
+  <script src="data/store-atlas-verified.js" defer></script>
+  <script src="store-sphere.js" defer></script>
+  <script src="store-basemap.js" defer></script>
+  <script src="store-globe.js" defer></script>
+  <script src="site-chrome.js" defer></script>
+</head>
+<body class="store-globe-page">
+  <header class="topbar"><a class="wordmark" href="index.html">WhoDatPoke?</a><nav aria-label="Main navigation"></nav></header>
+  <main class="atlas" aria-labelledby="atlasTitle">
+    <h1 class="sr-only" id="atlasTitle">Pokémon Card Store Globe</h1>
+    <section class="atlas-stage" id="atlasStage" tabindex="0" aria-label="Interactive globe. Use arrow keys to turn and plus or minus to zoom.">
+      <canvas id="atlasCanvas" aria-hidden="true"></canvas>
+      <div class="atlas-map" id="atlasMap" aria-hidden="true"></div>
+      <div class="atlas-markers" id="atlasMarkers"></div>
+      <aside class="atlas-tooltip" id="atlasTooltip" aria-hidden="true" hidden></aside>
+    </section>
+    <div class="atlas-search">
+      <label for="atlasSearch" class="sr-only">Search cities, stores or products</label>
+      <div class="atlas-search-field">
+        <span aria-hidden="true" class="atlas-search-icon"></span>
+        <input type="search" id="atlasSearch" placeholder="Search a city, store or product" autocomplete="off" spellcheck="false" aria-controls="atlasSuggestions" aria-expanded="false" aria-autocomplete="list" role="combobox">
+        <button type="button" id="atlasBrowse" aria-label="Browse cities" title="Browse cities">⌄</button>
+      </div>
+      <div class="atlas-suggestions" id="atlasSuggestions" role="listbox" aria-label="City and store results" hidden></div>
+      <p id="atlasSearchStatus" class="sr-only" aria-live="polite"></p>
+    </div>
+    <aside class="atlas-panel" id="atlasPanel" aria-labelledby="atlasMetroName" hidden>
+      <div class="atlas-panel-head">
+        <div><h2 id="atlasMetroName"></h2><p id="atlasCount"></p></div>
+        <button type="button" id="atlasPanelToggle" class="atlas-icon" aria-label="Collapse store list" aria-expanded="true">−</button>
+      </div>
+      <div id="atlasPanelBody">
+        <label class="atlas-category">Store type <select id="atlasCategory"><option value="">All stores</option></select></label>
+        <div id="atlasSelection" class="atlas-selected" hidden></div>
+        <div id="atlasStores" class="atlas-stores"></div>
+        <details class="atlas-other" id="atlasOther" hidden>
+          <summary>More places to check</summary>
+          <div id="atlasLeads"></div>
+        </details>
+      </div>
+    </aside>
+    <div class="atlas-controls" aria-label="Globe controls">
+      <button type="button" class="atlas-icon" id="atlasIn" aria-label="Zoom in" title="Zoom in">+</button>
+      <button type="button" class="atlas-icon" id="atlasOut" aria-label="Zoom out" title="Zoom out">−</button>
+      <button type="button" class="atlas-icon atlas-home" id="atlasHome" aria-label="Return to world view" title="World view">◎</button>
+    </div>
+    <div class="atlas-foot">
+      <p class="atlas-help" id="atlasHelp">Drag to rotate · Scroll or pinch to zoom</p>
+      <p><span id="atlasNightCredit">Night lights <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">NASA Black Marble</a> · </span><span id="atlasMapCredit" hidden><a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">© OpenMapTiles</a> · </span><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></p>
+    </div>
+  </main>
+</body>
+</html>

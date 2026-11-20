@@ -1,0 +1,103 @@
+{
+  "tool": "Built-in image_gen",
+  "assets": [
+    {
+      "id": "collection",
+      "label": "My Collection",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"My Collection\". Elegant highly readable custom dimensional lettering, brushed soft rose and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-7278451e-fe5d-40da-842a-38c36fa78fa7.png",
+      "path": "assets/navigation/collection.png"
+    },
+    {
+      "id": "etb",
+      "label": "ETB",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"ETB\". Elegant highly readable custom dimensional lettering, brushed icy mint and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-bf6e6ea8-72b0-49fd-bd9c-6dd31b49b779.png",
+      "path": "assets/product-labels/etb.png"
+    },
+    {
+      "id": "upc",
+      "label": "UPC",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"UPC\". Elegant highly readable custom dimensional lettering, brushed lavender and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-0fad8b08-4339-4bf1-abb6-27f6f4fe1e7a.png",
+      "path": "assets/product-labels/upc.png"
+    },
+    {
+      "id": "spc",
+      "label": "SPC",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"SPC\". Elegant highly readable custom dimensional lettering, brushed rose gold and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-4a46b3f2-1eaf-47a0-9be1-2f8a63fc0c2c.png",
+      "path": "assets/product-labels/spc.png"
+    },
+    {
+      "id": "tin",
+      "label": "TIN",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"TIN\". Elegant highly readable custom dimensional lettering, brushed sky blue and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-08e75f59-e1fb-4521-acaa-84ae0feb984c.png",
+      "path": "assets/product-labels/tin.png"
+    },
+    {
+      "id": "booster-box",
+      "label": "Booster Box",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Booster Box\". Elegant highly readable custom dimensional lettering, brushed pale gold and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-d4f1bd96-736d-4f00-9423-e99fca4e9a59.png",
+      "path": "assets/product-labels/booster-box.png"
+    },
+    {
+      "id": "booster-bundle",
+      "label": "Booster Bundle",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Booster Bundle\". Elegant highly readable custom dimensional lettering, brushed pale mint and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-4c508f01-3d95-4a6d-9cc0-9ea1dbff3866.png",
+      "path": "assets/product-labels/booster-bundle.png"
+    },
+    {
+      "id": "battle-box",
+      "label": "Build & Battle",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Build & Battle\". Elegant highly readable custom dimensional lettering, brushed lavender and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-0046dfed-6a46-40f5-88e3-3f671f475896.png",
+      "path": "assets/product-labels/battle-box.png"
+    },
+    {
+      "id": "delta-etb",
+      "label": "Delta Reign ETB",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Delta Reign ETB\". Elegant highly readable custom dimensional lettering, brushed emerald gold and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-2b168ca0-14df-455f-881c-ecbf688d19f6.png",
+      "path": "assets/product-labels/delta-etb.png"
+    },
+    {
+      "id": "delta-box",
+      "label": "Delta Reign Booster Box",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Delta Reign Booster Box\". Elegant highly readable custom dimensional lettering, brushed emerald gold and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-523d2b69-f4bc-4c3a-b4bb-7f51e39e1dcf.png",
+      "path": "assets/product-labels/delta-box.png"
+    },
+    {
+      "id": "delta-bundle",
+      "label": "Delta Reign Booster Bundle",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Delta Reign Booster Bundle\". Elegant highly readable custom dimensional lettering, brushed emerald gold and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-257a5329-a838-47b3-b9fe-11e2df9e3128.png",
+      "path": "assets/product-labels/delta-bundle.png"
+    },
+    {
+      "id": "pin-collection",
+      "label": "Pin Collection",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Pin Collection\". Elegant highly readable custom dimensional lettering, brushed pale rose and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no expansion name, no Pokemon logo, no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-447604e9-9c6e-4f51-9900-3c66e636f743.png",
+      "path": "assets/product-labels/pin-collection.png"
+    },
+    {
+      "id": "premium-collection",
+      "label": "Premium Collection",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Premium Collection\". Elegant highly readable custom dimensional lettering, brushed pale gold and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no expansion name, no Pokemon logo, no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-6ff49898-ae31-4dd8-ac22-572e747dd79e.png",
+      "path": "assets/product-labels/premium-collection.png"
+    },
+    {
+      "id": "collection-box",
+      "label": "Collection Box",
+      "prompt": "Use case: logo-brand. Transparent PNG text cutout for a premium Pokémon collector website on a dark astral background. Exact text \"Collection Box\". Elegant highly readable custom dimensional lettering, brushed lavender and silver, refined bevel, crisp edges. Wide horizontal composition, safe padding, actual transparent alpha. Text only; no expansion name, no Pokemon logo, no rectangle, plaque, background, product picture, or extra words. Legible when displayed small.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-0fcf71d7-d3c6-49e1-9004-3df60b3db326.png",
+      "path": "assets/product-labels/collection-box.png"
+    }
+  ]
+}

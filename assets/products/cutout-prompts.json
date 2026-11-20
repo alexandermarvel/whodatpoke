@@ -1,0 +1,17 @@
+{
+  "tool": "Built-in image_gen",
+  "assets": [
+    {
+      "id": "etb",
+      "prompt": "Use case: background-removal. Edit target: the attached product photograph. Remove the plain white studio backdrop outside the package, leaving a genuinely transparent alpha background. Preserve the photographed box itself, including its original printed graphics, lettering, edges, proportions, perspective and colors. Keep the complete item, centered, with small transparent padding. Do not add any glow, shadows, new artwork, text or background. This is a clean product cutout, not a new package design.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-4a68fde0-cb37-4ab8-a5ef-8ec8a6fa78f5.png",
+      "path": "assets/products/delta-etb-cutout.png"
+    },
+    {
+      "id": "booster-bundle",
+      "prompt": "Use case: background-removal. Edit target: the attached product photograph. Remove the plain white studio backdrop outside the package, leaving a genuinely transparent alpha background. Preserve the photographed box itself, including its original printed graphics, lettering, edges, proportions, perspective and colors. Keep the complete item, centered, with small transparent padding. Do not add any glow, shadows, new artwork, text or background. This is a clean product cutout, not a new package design.",
+      "source": "C:\\Users\\14058\\.codex\\generated_images\\01a05a45-c7e3-7e20-9820-420c2bf1c731\\exec-f2fded7b-cb0b-427e-abe9-cbfdba09d8f7.png",
+      "path": "assets/products/delta-booster-bundle-cutout.png"
+    }
+  ]
+}

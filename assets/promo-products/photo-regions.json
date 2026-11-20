@@ -1,0 +1,1155 @@
+{
+  "17": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      293,
+      84,
+      547,
+      272
+    ],
+    "reason": "Crobat Premium Collection is the right box; exclude the separate Dragapult box."
+  },
+  "18": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      37,
+      69,
+      285,
+      252
+    ],
+    "reason": "Dragapult Premium Collection is the left box; exclude the separate Crobat box."
+  },
+  "27": {
+    "referenceSize": [
+      578,
+      326
+    ],
+    "bounds": [
+      16,
+      25,
+      201,
+      258
+    ],
+    "reason": "Charizard tin only from the source photograph showing all three tins."
+  },
+  "28": {
+    "referenceSize": [
+      578,
+      326
+    ],
+    "bounds": [
+      386,
+      25,
+      572,
+      258
+    ],
+    "reason": "Raichu tin only from the source photograph showing all three tins."
+  },
+  "29": {
+    "referenceSize": [
+      578,
+      326
+    ],
+    "bounds": [
+      201,
+      90,
+      386,
+      326
+    ],
+    "reason": "Gyarados tin only from the source photograph showing all three tins."
+  },
+  "42": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      12,
+      80,
+      212,
+      248
+    ],
+    "polygon": [
+      [
+        14,
+        99
+      ],
+      [
+        28,
+        82
+      ],
+      [
+        172,
+        82
+      ],
+      [
+        210,
+        119
+      ],
+      [
+        210,
+        231
+      ],
+      [
+        194,
+        246
+      ],
+      [
+        51,
+        246
+      ],
+      [
+        14,
+        209
+      ]
+    ],
+    "reason": "Eevee tin outline, without the marketing background or adjacent tins."
+  },
+  "43": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      192,
+      127,
+      390,
+      296
+    ],
+    "polygon": [
+      [
+        194,
+        145
+      ],
+      [
+        209,
+        129
+      ],
+      [
+        348,
+        129
+      ],
+      [
+        388,
+        167
+      ],
+      [
+        388,
+        279
+      ],
+      [
+        373,
+        294
+      ],
+      [
+        234,
+        294
+      ],
+      [
+        194,
+        254
+      ]
+    ],
+    "reason": "Pikachu tin outline, without the adjacent Eevee and Eternatus tins."
+  },
+  "44": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      367,
+      80,
+      567,
+      249
+    ],
+    "polygon": [
+      [
+        369,
+        99
+      ],
+      [
+        384,
+        82
+      ],
+      [
+        526,
+        82
+      ],
+      [
+        565,
+        120
+      ],
+      [
+        565,
+        231
+      ],
+      [
+        550,
+        247
+      ],
+      [
+        409,
+        247
+      ],
+      [
+        369,
+        209
+      ]
+    ],
+    "reason": "Eternatus tin outline, without the adjacent Pikachu tin."
+  },
+  "46": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      36,
+      46,
+      294,
+      274
+    ],
+    "reason": "Zacian True Steel box is on the left; exclude Zamazenta."
+  },
+  "47": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      204,
+      106,
+      376,
+      311
+    ],
+    "reason": "Copperajah Galar Challengers Tin is the central variant."
+  },
+  "48": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      375,
+      76,
+      546,
+      286
+    ],
+    "reason": "Toxtricity Galar Challengers Tin is the right variant."
+  },
+  "49": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      32,
+      76,
+      204,
+      286
+    ],
+    "reason": "Polteageist Galar Challengers Tin is the left variant."
+  },
+  "54": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      267,
+      24,
+      576,
+      315
+    ],
+    "reason": "Snorlax Pin Collection is the foreground right package."
+  },
+  "60": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      12,
+      80,
+      212,
+      248
+    ],
+    "polygon": [
+      [
+        14,
+        99
+      ],
+      [
+        29,
+        82
+      ],
+      [
+        173,
+        82
+      ],
+      [
+        210,
+        116
+      ],
+      [
+        210,
+        231
+      ],
+      [
+        194,
+        246
+      ],
+      [
+        52,
+        246
+      ],
+      [
+        14,
+        210
+      ]
+    ],
+    "reason": "Rillaboom tin outline only."
+  },
+  "61": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      192,
+      127,
+      390,
+      296
+    ],
+    "polygon": [
+      [
+        194,
+        145
+      ],
+      [
+        209,
+        129
+      ],
+      [
+        348,
+        129
+      ],
+      [
+        388,
+        166
+      ],
+      [
+        388,
+        278
+      ],
+      [
+        372,
+        294
+      ],
+      [
+        234,
+        294
+      ],
+      [
+        194,
+        254
+      ]
+    ],
+    "reason": "Cinderace tin outline only."
+  },
+  "62": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      367,
+      80,
+      567,
+      249
+    ],
+    "polygon": [
+      [
+        369,
+        99
+      ],
+      [
+        384,
+        82
+      ],
+      [
+        526,
+        82
+      ],
+      [
+        565,
+        120
+      ],
+      [
+        565,
+        231
+      ],
+      [
+        550,
+        247
+      ],
+      [
+        409,
+        247
+      ],
+      [
+        369,
+        209
+      ]
+    ],
+    "reason": "Inteleon tin outline only."
+  },
+  "74": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      422,
+      49,
+      571,
+      213
+    ],
+    "polygon": [
+      [
+        424,
+        51
+      ],
+      [
+        557,
+        65
+      ],
+      [
+        557,
+        79
+      ],
+      [
+        569,
+        82
+      ],
+      [
+        569,
+        191
+      ],
+      [
+        440,
+        211
+      ],
+      [
+        424,
+        205
+      ]
+    ],
+    "reason": "Bunnelby Mad Party package outline; automatic segmentation missed this upper-right package."
+  },
+  "75": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      7,
+      113,
+      158,
+      270
+    ],
+    "reason": "Dedenne is the lower left Mad Party Pin Collection."
+  },
+  "76": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      142,
+      64,
+      291,
+      221
+    ],
+    "reason": "Galarian Mr. Rime is the upper central Mad Party Pin Collection."
+  },
+  "77": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      282,
+      114,
+      431,
+      271
+    ],
+    "reason": "Polteageist is the lower central Mad Party Pin Collection."
+  },
+  "78": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      10,
+      18,
+      198,
+      212
+    ],
+    "reason": "Turffield Eldegoss is the left package in the first Gym wave."
+  },
+  "79": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      385,
+      119,
+      572,
+      319
+    ],
+    "reason": "Hulbury Drednaw is the right package in the first Gym wave."
+  },
+  "80": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      198,
+      66,
+      384,
+      268
+    ],
+    "reason": "Motostoke Centiskorch is the central package in the first Gym wave."
+  },
+  "82": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      196,
+      64,
+      385,
+      265
+    ],
+    "reason": "Spikemuth Obstagoon is the central package in the second Gym wave."
+  },
+  "83": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      385,
+      117,
+      572,
+      316
+    ],
+    "reason": "Hammerlocke Duraludon is the right package in the second Gym wave."
+  },
+  "85": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      37,
+      20,
+      297,
+      250
+    ],
+    "reason": "Circhester is the left Special Pin Collection."
+  },
+  "86": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      300,
+      83,
+      552,
+      327
+    ],
+    "polygon": [
+      [
+        302,
+        92
+      ],
+      [
+        319,
+        85
+      ],
+      [
+        549,
+        104
+      ],
+      [
+        550,
+        305
+      ],
+      [
+        319,
+        325
+      ],
+      [
+        302,
+        316
+      ]
+    ],
+    "reason": "Stow-on-Side package outline; automatic segmentation selected only Circhester."
+  },
+  "107": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      31,
+      21,
+      285,
+      247
+    ],
+    "reason": "Lance’s Charizard is the left Celebrations Collection."
+  },
+  "108": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      302,
+      80,
+      559,
+      307
+    ],
+    "reason": "Dark Sylveon is the right Celebrations Collection."
+  },
+  "116": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      300,
+      48,
+      558,
+      288
+    ],
+    "reason": "Shadow Rider Calyrex is the right V Box."
+  },
+  "120": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      296,
+      98,
+      540,
+      299
+    ],
+    "polygon": [
+      [
+        298,
+        112
+      ],
+      [
+        310,
+        100
+      ],
+      [
+        483,
+        100
+      ],
+      [
+        538,
+        150
+      ],
+      [
+        538,
+        285
+      ],
+      [
+        526,
+        297
+      ],
+      [
+        355,
+        297
+      ],
+      [
+        298,
+        246
+      ]
+    ],
+    "reason": "Tyranitar is the right V Strikers Tin. Segmentation had selected only the unrelated Empoleon tin."
+  },
+  "121": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      36,
+      25,
+      281,
+      224
+    ],
+    "polygon": [
+      [
+        38,
+        40
+      ],
+      [
+        50,
+        27
+      ],
+      [
+        226,
+        27
+      ],
+      [
+        279,
+        77
+      ],
+      [
+        279,
+        210
+      ],
+      [
+        267,
+        222
+      ],
+      [
+        94,
+        222
+      ],
+      [
+        38,
+        171
+      ]
+    ],
+    "reason": "Empoleon is the left V Strikers Tin."
+  },
+  "131": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      15,
+      18,
+      206,
+      208
+    ],
+    "polygon": [
+      [
+        17,
+        22
+      ],
+      [
+        41,
+        20
+      ],
+      [
+        203,
+        38
+      ],
+      [
+        204,
+        193
+      ],
+      [
+        39,
+        206
+      ],
+      [
+        17,
+        204
+      ]
+    ],
+    "reason": "Grookey is the left Galar Collection; exclude the other first-partner boxes."
+  },
+  "132": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      198,
+      82,
+      387,
+      268
+    ],
+    "polygon": [
+      [
+        202,
+        87
+      ],
+      [
+        224,
+        84
+      ],
+      [
+        385,
+        100
+      ],
+      [
+        385,
+        245
+      ],
+      [
+        225,
+        266
+      ],
+      [
+        200,
+        260
+      ]
+    ],
+    "reason": "Scorbunny is the central Galar Collection."
+  },
+  "133": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      381,
+      119,
+      565,
+      302
+    ],
+    "polygon": [
+      [
+        384,
+        123
+      ],
+      [
+        408,
+        121
+      ],
+      [
+        563,
+        137
+      ],
+      [
+        563,
+        280
+      ],
+      [
+        407,
+        300
+      ],
+      [
+        383,
+        292
+      ]
+    ],
+    "reason": "Sobble is the right Galar Collection."
+  },
+  "351": {
+    "referenceSize": [
+      578,
+      326
+    ],
+    "bounds": [
+      323,
+      170,
+      535,
+      326
+    ],
+    "reason": "Vaporeon box only from the source photograph showing three collection variants."
+  },
+  "352": {
+    "referenceSize": [
+      578,
+      326
+    ],
+    "bounds": [
+      39,
+      161,
+      248,
+      321
+    ],
+    "reason": "Jolteon box only from the source photograph showing three collection variants."
+  },
+  "353": {
+    "referenceSize": [
+      578,
+      326
+    ],
+    "bounds": [
+      184,
+      4,
+      393,
+      162
+    ],
+    "polygon": [
+      [
+        199,
+        9
+      ],
+      [
+        304,
+        15
+      ],
+      [
+        371,
+        25
+      ],
+      [
+        385,
+        30
+      ],
+      [
+        390,
+        141
+      ],
+      [
+        197,
+        161
+      ],
+      [
+        187,
+        151
+      ],
+      [
+        187,
+        34
+      ]
+    ],
+    "reason": "Reviewed Flareon package outline; segmentation missed the upper collection in the three-product source photo."
+  },
+  "578": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      27,
+      36,
+      287,
+      273
+    ],
+    "reason": "Leafeon is the left VSTAR Special Collection."
+  },
+  "579": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      293,
+      67,
+      554,
+      302
+    ],
+    "reason": "Glaceon is the right VSTAR Special Collection."
+  },
+  "581": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      128,
+      20,
+      422,
+      317
+    ],
+    "polygon": [
+      [
+        135,
+        48
+      ],
+      [
+        155,
+        40
+      ],
+      [
+        167,
+        42
+      ],
+      [
+        190,
+        22
+      ],
+      [
+        418,
+        47
+      ],
+      [
+        420,
+        290
+      ],
+      [
+        170,
+        315
+      ],
+      [
+        130,
+        301
+      ]
+    ],
+    "reason": "Complete Collector Bundle package outline. The automatic mask retained only its narrow side panel."
+  },
+  "582": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      363,
+      144,
+      570,
+      311
+    ],
+    "polygon": [
+      [
+        365,
+        164
+      ],
+      [
+        383,
+        146
+      ],
+      [
+        529,
+        146
+      ],
+      [
+        568,
+        183
+      ],
+      [
+        568,
+        291
+      ],
+      [
+        550,
+        309
+      ],
+      [
+        409,
+        309
+      ],
+      [
+        365,
+        267
+      ]
+    ],
+    "reason": "Espeon V Heroes Tin outline; automatic segmentation had retained Umbreon instead."
+  },
+  "583": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      207,
+      78,
+      389,
+      245
+    ],
+    "reason": "Umbreon is the central V Heroes Tin."
+  },
+  "584": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      12,
+      14,
+      212,
+      178
+    ],
+    "polygon": [
+      [
+        15,
+        32
+      ],
+      [
+        31,
+        16
+      ],
+      [
+        171,
+        16
+      ],
+      [
+        210,
+        55
+      ],
+      [
+        210,
+        160
+      ],
+      [
+        194,
+        176
+      ],
+      [
+        56,
+        176
+      ],
+      [
+        14,
+        135
+      ]
+    ],
+    "reason": "Sylveon V Heroes Tin outline; automatic segmentation had retained Umbreon instead."
+  },
+  "587": {
+    "referenceSize": [
+      578,
+      327
+    ],
+    "bounds": [
+      126,
+      23,
+      481,
+      285
+    ],
+    "polygon": [
+      [
+        128,
+        47
+      ],
+      [
+        140,
+        25
+      ],
+      [
+        477,
+        55
+      ],
+      [
+        479,
+        261
+      ],
+      [
+        140,
+        283
+      ],
+      [
+        128,
+        278
+      ]
+    ],
+    "reason": "Actual Lucario VSTAR package outline; exclude the decorative blue background."
+  }
+}

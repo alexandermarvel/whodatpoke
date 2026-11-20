@@ -1,0 +1,21 @@
+{
+  "method": "Built-in image_gen; transparent_background true; original PNG masters and mechanically optimized WebP delivery copies",
+  "assets": [
+    {
+      "id": "logo",
+      "prompt": "Use case: logo-brand. Asset: transparent PNG text cutout for navigation on a dark starry Pokémon collector website. Exact text \"WhoDatPoke?\". Premium distinctive playful-but-refined wordmark, silver white lettering with restrained lilac and mint prismatic accents. Integrate the question mark beautifully. A small orbital star accent is okay, but keep text the hero. Exact mixed case spelling. Wide horizontal wordmark, safe margin, crisp readable typography at small sizes, elegant subtle bevel with beautiful edges. No solid background, no plaque, no rectangle, no extra text. Actual alpha transparency. Text takes most of image width."
+    },
+    {
+      "id": "explorer",
+      "prompt": "Use case: logo-brand. Asset: transparent PNG text cutout for navigation on a dark starry Pokémon collector website. Exact text \"Card Explorer\". Custom refined dimensional lettering in icy mint and silver. Wide horizontal wordmark, safe margin, crisp readable typography at small sizes, elegant subtle bevel with beautiful edges. No solid background, no plaque, no rectangle, no extra text. Actual alpha transparency. Text takes most of image width."
+    },
+    {
+      "id": "sets",
+      "prompt": "Use case: logo-brand. Asset: transparent PNG text cutout for navigation on a dark starry Pokémon collector website. Exact text \"All Sets\". Custom refined dimensional lettering in lavender and pale silver. Wide horizontal wordmark, safe margin, crisp readable typography at small sizes, elegant subtle bevel with beautiful edges. No solid background, no plaque, no rectangle, no extra text. Actual alpha transparency. Text takes most of image width."
+    },
+    {
+      "id": "game",
+      "prompt": "Use case: logo-brand. Asset: transparent PNG text cutout for navigation on a dark starry Pokémon collector website. Exact text \"Guessing Game\". Custom refined dimensional lettering in warm gold and silver. Wide horizontal wordmark, safe margin, crisp readable typography at small sizes, elegant subtle bevel with beautiful edges. No solid background, no plaque, no rectangle, no extra text. Actual alpha transparency. Text takes most of image width."
+    }
+  ]
+}
