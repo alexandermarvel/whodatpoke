@@ -9,7 +9,7 @@ assert.equal(await page.locator('.product-label-full,img[src*="product-labels/de
 assert.equal(await page.locator('.product-set-wordmark').count(),4,'Every product retains the real set logo');
 assert.equal(await page.locator('.product-photo[src^="assets/products/"][src$="-cutout.webp"]').count(),4,'Delta products use local cutouts');
 const photo=page.locator('.product-photo').first(),normalFilter=await photo.evaluate(el=>getComputedStyle(el).filter),normalSize=await photo.boundingBox();
-await photo.hover();assert.notEqual(await photo.evaluate(el=>getComputedStyle(el).filter),normalFilter,'Glow changes immediately on hover');assert.equal(await photo.evaluate(el=>getComputedStyle(el).transitionProperty),'transform','Glow has no filter transition delay');
+await photo.hover({force:true});assert.notEqual(await photo.evaluate(el=>getComputedStyle(el).filter),normalFilter,'Glow changes immediately on hover');assert.equal(await photo.evaluate(el=>getComputedStyle(el).transitionProperty),'transform','Glow has no filter transition delay');
 await page.waitForFunction(()=>Number(getComputedStyle(document.querySelector('.product-photo')).transform.match(/^matrix\(([^,]+)/)?.[1])>1.06);assert((await photo.boundingBox()).width>normalSize.width);await page.screenshot({path:'preview-product-hover.png'});
 await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await photo.evaluate(el=>getComputedStyle(el).transform),'none');await page.emulateMedia({reducedMotion:'no-preference'});await page.mouse.move(1,1);
 assert.equal(await page.evaluate(()=>Object.values(EXPANSION_PRODUCT_DATA.sets).flatMap(s=>s.products||[]).filter(p=>/build\s*(?:&|and)\s*battle|prerelease kit/i.test(p.name)).length),0,'Build & Battle is excluded');

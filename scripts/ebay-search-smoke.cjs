@@ -1,0 +1,148 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const vm=require('node:vm');
+const {records}=require('./fixtures/product-collection-records.json');
+const code=fs.readFileSync(path.join(__dirname,'..','ebay-search.js'),'utf8');
+const window={};
+vm.runInNewContext(code,{window,URL});
+const E=window.EBAY_SEARCH;
+const base=records['en/cards/base1-4'];
+const delta=records['en/sets/me06'];
+const parse=(url)=>new URL(url).searchParams;
+const raw=parse(E.card(base,'en'));
+const first=parse(E.card(base,'en',1,'psa10'));
+const ray=parse(E.card({name:'Mega Rayquaza ex',localId:'138',set:{id:'me06',name:'Delta Reign',cardCount:{official:103}}},'en'));
+assert.equal(ray.get('_nkw'),'Mega Rayquaza ex 138/103 Delta Reign -proxy -custom -"credit card" -keychain -"key chain" -"binder art" -"binder page" -"extended art binder" -novelty -replica -decal -sticker');
+assert.doesNotMatch(ray.get('_nkw'),/-sleeve|-binder(?:\s|$)/);
+assert.match(raw.get('_nkw'),/Charizard \(4\/102,004\/102\) Base Set/);
+assert.match(raw.get('_nkw'),/-Shadowless/);
+assert.match(first.get('_nkw'),/\(1st,/);
+assert.equal(first.get('Grade'),'10');
+assert.equal(decodeURIComponent(first.get('Professional%20Grader')),'Professional Sports Authenticator (PSA)');
+assert.match(first.get('Professional%20Grader'),/%28PSA%29$/);
+assert.equal(first.get('LH_ItemCondition'),'2750');
+assert.equal(raw.get('LH_ItemCondition'),'4000');
+assert.equal(raw.get('Language'),'English');
+assert.equal(raw.get('_sacat'),'183454');
+assert.equal(raw.get('LH_BIN'),'1');
+assert.equal(raw.get('_sop'),'15');
+assert.match(raw.get('campid'),/^\d{10}$/);
+const french=records['fr/cards/base1-4'];
+assert.equal(parse(E.card(french,'fr')).get('Language'),'French');
+assert.match(parse(E.card(french,'fr')).get('_nkw'),/^Dracaufeu\b/);
+const jp={name:'ゲンガー',localId:'094',set:{name:'ポケモンカード151',cardCount:{official:165}},variants_detailed:[{type:'reverse',stamp:['master-ball']}]};
+assert.equal(parse(E.card(jp,'ja')).get('Language'),'Japanese');
+assert.match(parse(E.card(jp,'ja')).get('_nkw'),/094\/165.*Reverse.*master ball/);
+const promo={name:'Charmander',localId:'044',set:{id:'svp',name:'Scarlet & Violet Promos'},variants_detailed:[{type:'holo'},{type:'holo',stamp:['pokemon-center']}]};
+assert.match(parse(E.card(promo,'en',1)).get('_nkw'),/SVP044.*Pokémon Center/);
+assert.match(parse(E.card(promo,'en')).get('_nkw'),/-Stamped/);
+assert.match(parse(E.card(base,'en',0,'tag10')).get('_nkw'),/TAG10/);
+assert.match(parse(E.card(base,'en',0,'cgcPristine10')).get('_nkw'),/Pristine/);
+assert.match(parse(E.card(base,'en',0,'bgsBlack10')).get('_nkw'),/Black Label/);
+const box=parse(E.product({name:'Delta Reign Elite Trainer Box'},'en'));
+assert.match(box.get('_nkw'),/^Pokémon Delta Reign Elite Trainer Box -empty/);
+assert.notEqual(box.get('_sacat'),raw.get('_sacat'));
+assert.equal(box.get('campid'),raw.get('campid'));
+assert.equal(E.card({name:'Pikachu',localId:'001',set:{id:'A1',serie:{id:'tcgp'}}},'en'),'');
+console.log('PASS: exact-number alternatives, editions, printing distinctions, grade filters, product queries and affiliate parameters.');
+
+if(process.argv.includes('--unit-only'))process.exit();
+const {chromium}=require('playwright');
+const http=require('node:http');
+const site=path.resolve(__dirname,'..');
+const mime={'.js':'text/javascript','.html':'text/html','.css':'text/css','.webp':'image/webp','.svg':'image/svg+xml'};
+const server=http.createServer((req,res)=>{
+  const local=path.resolve(site,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));
+  if(!local.startsWith(site+path.sep)){res.writeHead(403).end();return;}
+  fs.readFile(local,(error,data)=>{
+    if(error){res.writeHead(404).end();return;}
+    res.setHeader('Content-Type',mime[path.extname(local)]||'application/octet-stream');res.end(data);
+  });
+});
+(async()=>{
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  let browser;
+  try {
+    browser=await chromium.launch({channel:'msedge',headless:true});
+    const context=await browser.newContext({viewport:{width:1440,height:900}});
+    const page=await context.newPage(), errors=[];
+    page.on('pageerror',err=>errors.push(err.message));
+    const root='http://127.0.0.1:'+server.address().port;
+    const set={...base.set,serie:{id:'base',name:'Base'},cards:[base]};
+    await context.route('https://api.tcgdex.net/v2/**',route=>{
+      const key=new URL(route.request().url()).pathname.replace('/v2/','');
+      const json=key==='en/sets'?[{id:set.id,name:set.name},{id:delta.id,name:delta.name}]:key==='en/sets/base1'?set:records[key];
+      return json?route.fulfill({json}):route.fulfill({status:404,body:'Not in fixture'});
+    });
+    await context.route('https://assets.tcgdex.net/**',route=>route.fulfill({contentType:'image/svg+xml',
+      body:'<svg xmlns="http://www.w3.org/2000/svg" width="245" height="342"><rect width="100%" height="100%" fill="#473156"/></svg>'}));
+    // Check native link navigation without sending test clicks to the real campaign.
+    await context.route('https://www.ebay.com/sch/**',route=>route.fulfill({contentType:'text/html',body:'<title>eBay search fixture</title>'}));
+    const open=async locator=>{
+      const [tab]=await Promise.all([context.waitForEvent('page'),locator.click()]);
+      await tab.waitForLoadState('domcontentloaded');
+      assert.equal(new URL(tab.url()).hostname,'www.ebay.com');
+      const result=parse(tab.url());await tab.close();return result;
+    };
+    await page.goto(root+'/index.html?lang=en&edition=en&set=base1');
+    await page.locator('.card-open').first().click();
+    const dialog=page.locator('#cardDialog');
+    const art=dialog.locator('a.card-art-shop');
+    await art.locator('img').evaluate(img=>img.decode());
+    await art.hover();await page.mouse.wheel(0,-100);
+    await page.waitForFunction(()=>Number(document.querySelector('.card-art-shop')?.dataset.scale)>1);
+    const scale=await art.getAttribute('data-scale');
+    const link=await art.getAttribute('href');
+    await dialog.locator('[data-printing="1"]').click();
+    assert.equal(await art.getAttribute('data-scale'),scale,'Printing changes must retain artwork zoom');
+    assert.notEqual(await art.getAttribute('href'),link,'Retained artwork must shop for the newly selected printing');
+    const ebayTile=dialog.locator('[data-metric="psa10"]');
+    assert.equal(await ebayTile.locator('strong').textContent(),'View on eBay');
+    assert.match(await ebayTile.getAttribute('rel'),/sponsored/);
+    assert.match((await open(ebayTile)).get('_nkw'),/\(1st,/);
+    assert.equal((await open(art)).get('customid'),'card-art-raw');
+    assert.equal(await dialog.locator('[data-metric="low"]').getAttribute('target'),null);
+    assert.match(await dialog.locator('.preview-history-link').getAttribute('href'),/#priceHistory$/);
+    assert(await dialog.isVisible());
+    await page.setViewportSize({width:390,height:844});
+    assert(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth));
+    await page.setViewportSize({width:1440,height:900});
+    await page.goto(root+'/index.html?lang=en&edition=en&set=me06');
+    const product=page.locator('.expansion-product').first();
+    await page.locator('.product-shop').first().waitFor();
+    assert.equal(await page.locator('.product-shop').count(),4);
+    const [tab]=await Promise.all([context.waitForEvent('page'),product.locator('.product-photo').click({force:true})]);
+    await tab.waitForLoadState('domcontentloaded');
+    assert.match(parse(tab.url()).get('_nkw'),/Delta Reign Elite Trainer Box/);
+    assert.equal(parse(tab.url()).get('customid'),'expansion-product');
+    await tab.close();
+    assert.doesNotMatch(await product.locator('.product-promo').getAttribute('href'),/ebay\.com/);
+    const separateClick=await product.locator('.product-promo').evaluate(el=>{
+      const r=el.getBoundingClientRect();return el.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
+    });
+    assert(separateClick,'The promo link must stay above the product click area');
+    await page.goto(root+'/card.html?id=base1-4&lang=fr&edition=en&variant=1');
+    const recordShop=page.locator('.record-ebay-button');
+    await recordShop.waitFor();
+    assert.match(await recordShop.textContent(),/Voir sur eBay/);
+    const englishCardInFrenchUI=await open(recordShop);
+    assert.equal(englishCardInFrenchUI.get('Language'),'English');
+    assert.match(englishCardInFrenchUI.get('_nkw'),/^Charizard.+\(1st,/);
+    assert.equal(englishCardInFrenchUI.get('customid'),'card-record-raw');
+    assert.equal(await page.locator('.record-ebay-grades a').count(),5);
+    assert.equal(await page.locator('#cardRecord [data-metric="psa10"]').getAttribute('target'),null,'Full card price tiles still control price history');
+    await page.goto(root+'/card.html?id=base1-4&lang=en&edition=fr');
+    await recordShop.waitFor();
+    const frenchCardInEnglishUI=await open(recordShop);
+    assert.equal(frenchCardInEnglishUI.get('Language'),'French');
+    assert.match(frenchCardInEnglishUI.get('_nkw'),/^Dracaufeu\b/);
+    const psa=parse(await page.locator('.record-ebay-grades a').filter({hasText:'PSA 10'}).getAttribute('href'));
+    assert.equal(psa.get('Grade'),'10');
+    await page.setViewportSize({width:390,height:844});
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Card record fits mobile width');
+    assert.deepEqual(errors,[]);
+    console.log('PASS: popup tiles and zoomable artwork open eBay; product promos remain independent; full card links distinguish UI language from card edition.');
+  }finally{await browser?.close();server.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -32,6 +32,7 @@
   function render(set) {
     const area = document.getElementById('expansionProducts');
     if (!area) return;
+    const E = window.EBAY_SEARCH;
     const sets = L.edition === 'en' ? window.EXPANSION_PRODUCT_DATA?.sets :
       window.CARD_EDITION_RELEASES?.[L.edition]?.sets;
     const selected = sets?.[set.id];
@@ -51,22 +52,24 @@
     area.innerHTML = `<div class="product-strip-heading"><h2>Expansion products</h2>
       <span>${selected.parent ? `<a data-no-translate href="${esc(L.url('index.html?set='+selected.parent))}">${esc(title)}</a> · Parent release` : L.edition==='en'?'Selected releases · English edition':
         `${esc(L.t('Selected releases'))} · <span lang="${esc(L.editions[L.edition].language)}" data-no-translate>${esc(L.editions[L.edition].name)}</span>`}</span></div>
-      <div class="expansion-product-grid">${products.map(p => {
+      ${E?`<p class="product-disclosure">${esc(L.t(E.disclosure))}</p>`:''}<div class="expansion-product-grid">${products.map(p => {
         const cutout = window.PRODUCT_CUTOUTS?.[p.id];
         const photo = cutout?.image || p.localImage || p.image;
         const [base,wordmark] = labels[p.type];
         const type = p.type === 'enhanced-box' && /enhanced booster/i.test(p.name) ? 'Enhanced Booster Box' : base;
         const promo = promoPreview(p.promos);
+        const shop = E?.product(p,L.edition,'expansion-product',title);
         const label = wordmark && L.edition==='en' ? `<img class="product-type-wordmark" src="assets/product-labels/${wordmark}.webp" alt="${esc(type)}" loading="lazy">` :
           `<span class="product-type-text">${esc(L.t(type))}</span>`;
-        return `<figure class="expansion-product" data-product-id="${esc(p.id)}" data-product-type="${esc(p.type)}" tabindex="0"
+        return `<figure class="expansion-product" data-product-id="${esc(p.id)}" data-product-type="${esc(p.type)}"
           style="--product-glow:${cutout?.glow || '#bba2ff'}">
           <div class="product-display${promo ? ' with-promo' : ''}">
             <img class="product-photo" src="${esc(photo)}" data-source-photo="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">
             ${promo}
           </div>
           <figcaption><span class="composite-product-label">${logo ? `<img class="product-set-wordmark" src="${esc(logo)}" alt="${esc(title)}" loading="lazy">` : `<span>${esc(title)}</span>`}${label}</span>
-          <small class="product-specific" data-no-translate>${esc(p.name)}</small>${L.edition!=='en'&&p.source?
+          ${shop ? `<a class="product-specific product-shop" data-no-translate href="${esc(shop)}" target="_blank" rel="${E.rel}"
+            aria-label="${esc(p.name+' · '+L.t('View on eBay'))}">${esc(p.name)} <span aria-hidden="true">↗</span></a>` : `<small class="product-specific" data-no-translate>${esc(p.name)}</small>`}${L.edition!=='en'&&p.source?
             `<a class="product-evidence" href="${esc(p.source)}" target="_blank" rel="noopener">${esc(L.t('Product source'))} ↗</a>`:''}</figcaption>
         </figure>`;
       }).join('')}</div>`;
