@@ -26,6 +26,8 @@
   <script src="data/psa-quiz-guide.js" defer></script><script src="card-grades.js" defer></script>
   <script src="data/market-fallback-data.js" defer></script><script src="card-market.js" defer></script><script src="data/psa-population.js" defer></script><script src="card-population.js" defer></script><script src="card-view.js" defer></script>
   <script src="pokemon-catalog-filters.js" defer></script>
+  <script src="data/by-pokemon/products.js" defer></script>
+  <script src="pokemon-product-spotlight.js" defer></script>
   <script src="pokemon-cards.js" defer></script>
   <script src="site-chrome.js" defer></script>
 </head>
@@ -70,7 +72,11 @@
       <a id="returnDex" class="dex-back" href="pokemon-cards.html">← All Pokémon</a>
       <header id="pokemonProfile" class="pokemon-profile">
         <img id="profileArt" loading="eager" width="180" height="180" alt="">
-        <div><p id="profileNumber" class="eyebrow"></p><h1 id="pokemonCardTitle" data-no-translate></h1><div id="profileTypes" class="dex-tile-types"></div><a class="profile-dex-link" id="viewPokemonDex" href="pokedex.html">View Pokédex entry ↗</a></div>
+        <div class="pokemon-profile-copy"><p id="profileNumber" class="eyebrow"></p><h1 id="pokemonCardTitle" data-no-translate></h1><div id="profileTypes" class="dex-tile-types"></div><a class="profile-dex-link" id="viewPokemonDex" href="pokedex.html">View Pokédex entry ↗</a></div>
+        <section class="pokemon-spotlight" id="pokemonSpotlight" aria-labelledby="pokemonSpotlightHeading" hidden>
+          <h2 id="pokemonSpotlightHeading">Featured products</h2>
+          <div class="pokemon-spotlight-track" id="pokemonSpotlightTrack"></div>
+        </section>
       </header>
       <div class="pokemon-card-tools">
         <label class="searchbox"><span aria-hidden="true">⌕</span><input id="pokemonCardFilter" type="search" placeholder="Find a card, set, or number…" aria-label="Filter matching cards"></label>

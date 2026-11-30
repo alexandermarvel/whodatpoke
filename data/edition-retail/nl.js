@@ -1,0 +1,3 @@
+// In-stock seller asks only; see docs/edition-market.md.
+window.CARD_EDITION_RETAIL ??= Object.create(null);
+window.CARD_EDITION_RETAIL["nl"]={"base3-50":[["Rotterdam Comics","EUR",250,"2026-11-29","https://rotterdamcomics.com/products/pokemon-dutch-fossil-kabuto-1st-edition-50-62-trading-card","Lightly played","1st edition · Non-holo"]],"base3-21":[["Rotterdam Comics","EUR",995,"2026-11-29","https://rotterdamcomics.com/products/pokemon-dutch-fossil-haunter-1st-edition-21-62-non-holo-trading-card","Heavily played","1st edition · Non-holo"]],"base2-60":[["Rotterdam Comics","EUR",1995,"2026-11-29","https://rotterdamcomics.com/products/pokemon-dutch-jungle-pikachu-1st-edition-60-64-trading-card","Near Mint","1st edition · Non-holo"]]};

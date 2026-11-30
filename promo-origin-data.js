@@ -1,7 +1,7 @@
 // Generated from reviewed source records by scripts/build-promo-origins.cjs.
 window.PROMO_ORIGIN_DATA={
   "version": 1,
-  "researched": "2026-11-17",
+  "researched": "2026-11-22",
   "products": {
     "151": {
       "name": "Scarlet & Violet—151 Elite Trainer Box",
@@ -8563,6 +8563,3491 @@ window.PROMO_ORIGIN_DATA={
         }
       ],
       "period": "2021 · 25th Anniversary campaign"
+    },
+    "best-of-game-1": {
+      "historical": true,
+      "name": "Wizards BattleZone · December 2002",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)",
+      "period": "December 2002",
+      "channel": "Wizards of the Coast Organized Play"
+    },
+    "best-of-game-2": {
+      "historical": true,
+      "name": "Wizards BattleZone · February 2003",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)",
+      "period": "February 2003",
+      "channel": "Wizards of the Coast Organized Play"
+    },
+    "best-of-game-4": {
+      "historical": true,
+      "name": "Wizards BattleZone · March 2003",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)",
+      "period": "March 2003",
+      "channel": "Wizards of the Coast Organized Play"
+    },
+    "best-of-game-5": {
+      "historical": true,
+      "name": "Wizards BattleZone · January 2003",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)",
+      "period": "January 2003",
+      "channel": "Wizards of the Coast Organized Play"
+    },
+    "best-of-game-6": {
+      "historical": true,
+      "name": "Wizards BattleZone · April 2003",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)",
+      "period": "April 2003",
+      "channel": "Wizards of the Coast Organized Play"
+    },
+    "best-of-game-7": {
+      "historical": true,
+      "name": "Wizards BattleZone · May 2003",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)",
+      "period": "May 2003",
+      "channel": "Wizards of the Coast Organized Play"
+    },
+    "best-of-game-gen-con": {
+      "historical": true,
+      "name": "Gen Con 2003 · Professor Elm",
+      "kind": "event-giveaway",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)",
+      "period": "2003",
+      "channel": "Gen Con"
+    },
+    "futsal-club-kit": {
+      "historical": true,
+      "name": "The FA Pokémon Youth Futsal Programme kit",
+      "kind": "event-giveaway",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Pikachu_on_the_Ball_(Pok%C3%A9mon_Futsal_1)",
+      "period": "2020–21 season",
+      "channel": "Selected participating schools and clubs in England"
+    },
+    "futsal-pikachu-game": {
+      "historical": true,
+      "name": "Pikachu on the Ball · GAME purchase promotion",
+      "kind": "purchase-reward",
+      "source": "https://www.pokebeach.com/2022/11/pikachu-on-the-ball-promo-releasing-tomorrow-at-game",
+      "date": "2022-11-11",
+      "channel": "Participating GAME stores in the UK"
+    },
+    "futsal-game-2": {
+      "historical": true,
+      "name": "Eevee on the Ball · GAME purchase promotion",
+      "kind": "purchase-reward",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Futsal_(TCG)",
+      "channel": "Participating GAME retailers in England"
+    },
+    "futsal-game-3": {
+      "historical": true,
+      "name": "Grookey on the Ball · GAME purchase promotion",
+      "kind": "purchase-reward",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Futsal_(TCG)",
+      "channel": "Participating GAME retailers in England"
+    },
+    "futsal-game-4": {
+      "historical": true,
+      "name": "Scorbunny on the Ball · GAME purchase promotion",
+      "kind": "purchase-reward",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Futsal_(TCG)",
+      "channel": "Participating GAME retailers in England"
+    },
+    "futsal-game-5": {
+      "historical": true,
+      "name": "Sobble on the Ball · GAME purchase promotion",
+      "kind": "purchase-reward",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Futsal_(TCG)",
+      "channel": "Participating GAME retailers in England"
+    },
+    "ancient-mew-international": {
+      "historical": true,
+      "name": "Pokémon the Movie 2000 · Cinema ticket giveaway",
+      "kind": "movie-giveaway",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Ancient_Mew_(The_Power_of_One_promo)",
+      "period": "2000 · First week of the theatrical run",
+      "channel": "Participating cinemas"
+    },
+    "yellow-a-mega-powers": {
+      "historical": true,
+      "name": "Mega Powers Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Yellow_A_Alternate_cards_(TCG)",
+      "channel": "Retail collection box"
+    },
+    "yellow-a-battle-arena": {
+      "historical": true,
+      "name": "Battle Arena Decks: Black Kyurem vs. White Kyurem",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Yellow_A_Alternate_cards_(TCG)",
+      "channel": "Retail prebuilt deck product"
+    },
+    "sve-launch-1": {
+      "historical": true,
+      "name": "Scarlet & Violet · SVE Basic Energy",
+      "kind": "energy-release",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVE",
+      "date": "2023-03-31",
+      "channel": "Basic Energy series"
+    },
+    "sve-launch-9": {
+      "historical": true,
+      "name": "Stellar Crown · SVE Basic Energy",
+      "kind": "energy-release",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVE",
+      "date": "2024-09-13",
+      "channel": "Basic Energy series"
+    },
+    "sve-launch-17": {
+      "historical": true,
+      "name": "Black Bolt and White Flare · SVE Basic Energy",
+      "kind": "energy-release",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVE",
+      "date": "2025-07-18",
+      "channel": "Basic Energy series"
+    },
+    "mee-launch-1": {
+      "historical": true,
+      "name": "Mega Evolution · MEE Basic Energy",
+      "kind": "energy-release",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEE",
+      "date": "2025-09-26",
+      "channel": "Basic Energy series"
+    },
+    "mee-launch-9": {
+      "historical": true,
+      "name": "30th Celebration booster packs",
+      "kind": "energy-release",
+      "source": "https://www.pokemon.com/uk/pokemon-news/get-ready-for-pokemon-tcg-30th-celebration",
+      "date": "2026-09-16",
+      "channel": "Foil Basic Energy slot"
+    },
+    "worlds-2014": {
+      "historical": true,
+      "name": "2014 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2014",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2015": {
+      "historical": true,
+      "name": "2015 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2015",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2016": {
+      "historical": true,
+      "name": "2016 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2016",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2017": {
+      "historical": true,
+      "name": "2017 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2017",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2018": {
+      "historical": true,
+      "name": "2018 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2018",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2019": {
+      "historical": true,
+      "name": "2019 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2019",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2023": {
+      "historical": true,
+      "name": "2023 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2023",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2024": {
+      "historical": true,
+      "name": "2024 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2024",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2025": {
+      "historical": true,
+      "name": "2025 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2025",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-2026": {
+      "historical": true,
+      "name": "2026 Pokémon World Championships",
+      "kind": "tournament",
+      "source": "https://www.pokemon.com/uk/pokemon-news/pikachu-promo-cards-revealed-ahead-of-the-2026-world-championships",
+      "period": "2026",
+      "channel": "World Championships competitor and event allocations"
+    },
+    "worlds-celebration-attend-2025": {
+      "historical": true,
+      "name": "2025 Worlds Celebration · Attendance card",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2025",
+      "channel": "Participating Play! Pokémon locations"
+    },
+    "worlds-celebration-winner-2025": {
+      "historical": true,
+      "name": "2025 Worlds Celebration · Winner card",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2025",
+      "channel": "Participating Play! Pokémon locations"
+    },
+    "worlds-celebration-attend-2026": {
+      "historical": true,
+      "name": "2026 Worlds Celebration · Attendance card",
+      "kind": "tournament",
+      "source": "https://www.pokemon.com/uk/pokemon-news/pikachu-promo-cards-revealed-ahead-of-the-2026-world-championships",
+      "period": "2026",
+      "channel": "Participating Play! Pokémon locations"
+    },
+    "worlds-celebration-winner-2026": {
+      "historical": true,
+      "name": "2026 Worlds Celebration · Winner card",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2026",
+      "channel": "Participating Play! Pokémon locations"
+    },
+    "ace-trainer-reward-2025": {
+      "historical": true,
+      "name": "2025 Championship Reward Scheme · Ace Trainer",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2025",
+      "channel": "Championship Reward Scheme"
+    },
+    "ace-trainer-reward-2026": {
+      "historical": true,
+      "name": "2026 Championship Reward Scheme · Ace Trainer",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2026",
+      "channel": "Championship Reward Scheme"
+    },
+    "museum-popup": {
+      "historical": true,
+      "name": "Pokémon × Natural History Museum pop-up",
+      "kind": "purchase-reward",
+      "source": "https://pokemon.gamespress.com/Pokemon-x-Natural-History-Museum-Reveal-Pokecology-theme-and-products-",
+      "period": "January 26–April 19, 2026",
+      "channel": "Natural History Museum, London"
+    },
+    "museum-retail": {
+      "historical": true,
+      "name": "Pikachu at the Museum · UK retail promotion",
+      "kind": "purchase-reward",
+      "source": "https://pokemon.gamespress.com/Pokemon-x-Natural-History-Museum-Reveal-Pokecology-theme-and-products-",
+      "date": "2026-01-30",
+      "channel": "Participating UK retailers"
+    },
+    "grand-adventure": {
+      "historical": true,
+      "name": "Grand Adventure Collection",
+      "kind": "retail-product",
+      "source": "https://press.pokemon.com/en/releases/Supercharged-New-Pokemon-Trading-Card-Game-Expansion-Scarlet-VioletSur",
+      "date": "2024-11-15",
+      "channel": "Pokémon Center and participating retailers"
+    },
+    "terapagos-grand-adventure": {
+      "historical": true,
+      "name": "Grand Adventure Collection",
+      "kind": "retail-product",
+      "source": "https://press.pokemon.com/en/releases/Supercharged-New-Pokemon-Trading-Card-Game-Expansion-Scarlet-VioletSur",
+      "date": "2024-11-15",
+      "channel": "Pokémon Center and participating retailers"
+    },
+    "horizons-uk-svp-191": {
+      "historical": true,
+      "name": "Pokémon Horizons gift with purchase",
+      "kind": "purchase-reward",
+      "source": "https://www.pokemon.com/uk/pokemon-news/get-pokemon-horizons-the-series-pokemon-tcg-promo-cards-as-a-gift-with-purchase",
+      "date": "2024-11-15",
+      "period": "November 15–December 14, 2024",
+      "periodLabel": "Announced promotion window",
+      "channel": "Pokémon Center and participating UK retailers"
+    },
+    "horizons-uk-svp-192": {
+      "historical": true,
+      "name": "Pokémon Horizons gift with purchase",
+      "kind": "purchase-reward",
+      "source": "https://www.pokemon.com/uk/pokemon-news/get-pokemon-horizons-the-series-pokemon-tcg-promo-cards-as-a-gift-with-purchase",
+      "date": "2024-12-15",
+      "period": "December 15, 2024–January 14, 2025",
+      "periodLabel": "Announced promotion window",
+      "channel": "Pokémon Center and participating UK retailers"
+    },
+    "battle-academy-armarouge": {
+      "historical": true,
+      "name": "Battle Academy (2024) · Armarouge deck",
+      "kind": "retail-product",
+      "source": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/pokemon-trading-card-game-battle-academy-2024",
+      "channel": "Fixed Armarouge teaching deck"
+    },
+    "battle-academy-pikachu": {
+      "historical": true,
+      "name": "Battle Academy (2024) · Pikachu deck",
+      "kind": "retail-product",
+      "source": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/pokemon-trading-card-game-battle-academy-2024",
+      "channel": "Fixed Pikachu teaching deck"
+    },
+    "battle-academy-darkrai": {
+      "historical": true,
+      "name": "Battle Academy (2024) · Darkrai deck",
+      "kind": "retail-product",
+      "source": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/pokemon-trading-card-game-battle-academy-2024",
+      "channel": "Fixed Darkrai teaching deck"
+    },
+    "sm-sandslash-ninetales-kit": {
+      "historical": true,
+      "name": "Sun & Moon Trainer Kit: Alolan Sandslash & Alolan Ninetales",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail Trainer Kit"
+    },
+    "sun-moon-special-SM65": {
+      "historical": true,
+      "name": "Alolan Raichu Figure Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product"
+    },
+    "sun-moon-special-SM186": {
+      "historical": true,
+      "name": "Let’s Play, Eevee! Theme Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product"
+    },
+    "sun-moon-special-SM170": {
+      "historical": true,
+      "name": "Detective Pikachu Café Figure Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product"
+    },
+    "detective-pikachu-theatre": {
+      "historical": true,
+      "name": "POKÉMON Detective Pikachu · Theatrical promotion",
+      "kind": "movie-giveaway",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2019",
+      "channel": "Participating cinemas"
+    },
+    "detective-pikachu-store-events": {
+      "historical": true,
+      "name": "POKÉMON Detective Pikachu · In-store events",
+      "kind": "store-event",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "period": "2019",
+      "channel": "Participating retailers"
+    },
+    "pikachu-svp-101": {
+      "historical": true,
+      "name": "November 2023 Play! Pokémon attendance reward",
+      "kind": "event-giveaway",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Participating organized-play events"
+    },
+    "pikachu-svp-190": {
+      "historical": true,
+      "name": "September 2024 Pokémon Gym attendance reward",
+      "kind": "event-giveaway",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Participating organized-play events"
+    },
+    "svp-hawlucha-build-battle": {
+      "historical": true,
+      "name": "Scarlet & Violet Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Prerelease and retail Build & Battle products"
+    },
+    "svp-hawlucha-staff": {
+      "historical": true,
+      "name": "Scarlet & Violet prerelease · Staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Prerelease event staff"
+    },
+    "regular-etb-svp-209": {
+      "historical": true,
+      "name": "Black Bolt Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://www.pokemon.com/uk/pokemon-news/pokemon-tcg-scarlet-violet-black-bolt-and-white-flare-product-showcase",
+      "date": "2025-07-18",
+      "channel": "Retail Elite Trainer Box"
+    },
+    "center-etb-svp-209": {
+      "historical": true,
+      "name": "Black Bolt Pokémon Center Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "date": "2025-07-18",
+      "channel": "Pokémon Center"
+    },
+    "regular-etb-svp-210": {
+      "historical": true,
+      "name": "White Flare Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://www.pokemon.com/uk/pokemon-news/pokemon-tcg-scarlet-violet-black-bolt-and-white-flare-product-showcase",
+      "date": "2025-07-18",
+      "channel": "Retail Elite Trainer Box"
+    },
+    "center-etb-svp-210": {
+      "historical": true,
+      "name": "White Flare Pokémon Center Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "date": "2025-07-18",
+      "channel": "Pokémon Center"
+    },
+    "rocket-fall-mewtwo": {
+      "historical": true,
+      "name": "Team Rocket Fall 2025 Tin · Team Rocket’s Mewtwo ex",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "period": "Fall 2025",
+      "channel": "Retail tin"
+    },
+    "numbered-xyp-chespin-box": {
+      "name": "Chespin Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-fennekin-box": {
+      "name": "Fennekin Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-froakie-box": {
+      "name": "Froakie Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-sylveon-collection": {
+      "name": "Sylveon Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-xerneas-figure-collection": {
+      "name": "Xerneas Figure Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-yveltal-figure-collection": {
+      "name": "Yveltal Figure Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-legends-of-kalos-tins": {
+      "name": "Legends of Kalos Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-garchomp-ex-box": {
+      "name": "Garchomp-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-flashfire-prerelease-participation-promo": {
+      "name": "Flashfire Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-flashfire-prerelease-staff-promo": {
+      "name": "Flashfire Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-flashfire-blisters": {
+      "name": "Flashfire Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-furious-fists-prerelease-participation-promo": {
+      "name": "Furious Fists Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-furious-fists-prerelease-staff-promo": {
+      "name": "Furious Fists Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-furious-fists-blisters": {
+      "name": "Furious Fists Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-charizard-ex-box": {
+      "name": "Charizard-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 7260,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Charizard+Ex+Box.webp",
+      "photoName": "Charizard Ex Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-xyp-kalos-power-tins": {
+      "name": "Kalos Power Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-phantom-forces-prerelease-participation-promo": {
+      "name": "Phantom Forces Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-phantom-forces-prerelease-staff-promo": {
+      "name": "Phantom Forces Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-phantom-forces-blisters": {
+      "name": "Phantom Forces Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-krookodile-ex-box": {
+      "name": "Krookodile-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-pyroar-box": {
+      "name": "Pyroar Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-ex-power-trio-tins": {
+      "name": "EX Power Trio Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-battle-arena-decks%3A-xerneas-vs-yveltal": {
+      "name": "Battle Arena Decks: Xerneas vs Yveltal",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-metagross-ex-premium-collection": {
+      "name": "Mega Metagross-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-hoenn-collection": {
+      "name": "Hoenn Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-primal-clash-prerelease-participation-promo": {
+      "name": "Primal Clash Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-primal-clash-prerelease-staff-promo": {
+      "name": "Primal Clash Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-primal-clash-three-pack-blisters": {
+      "name": "Primal Clash Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-legends-of-hoenn-tins": {
+      "name": "Legends of Hoenn Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-diancie-ex-premium-collection": {
+      "name": "Mega Diancie-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-gallade-ex-box": {
+      "name": "Gallade-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-roaring-skies-prerelease-participation-promo": {
+      "name": "Roaring Skies Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-roaring-skies-prerelease-staff-promo": {
+      "name": "Roaring Skies Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-roaring-skies-single-pack-blisters": {
+      "name": "Roaring Skies Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-roaring-skies-three-pack-blisters": {
+      "name": "Roaring Skies Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-primal-kyogre-collection": {
+      "name": "Primal Kyogre Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-primal-groudon-collection": {
+      "name": "Primal Groudon Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-hoenn-power-tins": {
+      "name": "Hoenn Power Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-ancient-origins-single-pack-blisters": {
+      "name": "Ancient Origins Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-ancient-origins-three-pack-blisters": {
+      "name": "Ancient Origins Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-ancient-origins-prerelease-participation-promo": {
+      "name": "Ancient Origins Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-ancient-origins-prerelease-staff-promo": {
+      "name": "Ancient Origins Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-flygon-ex-box": {
+      "name": "Flygon-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-absol-ex-premium-collection": {
+      "name": "Mega Absol-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-rayquaza-collection": {
+      "name": "Mega Rayquaza Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-latios-collection": {
+      "name": "Mega Latios Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-rayquaza-ex-box": {
+      "name": "Rayquaza-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-breakthrough-single-pack-blisters": {
+      "name": "BREAKthrough Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-premium-trainer's-xy-collection": {
+      "name": "Premium Trainer's XY Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-breakthrough-prerelease-participation-promo": {
+      "name": "BREAKthrough Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-breakthrough-prerelease-staff-promo": {
+      "name": "BREAKthrough Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-shiny-rayquaza-ex-box": {
+      "name": "Shiny Rayquaza-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-tyrantrum-ex-box": {
+      "name": "Tyrantrum-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-powers-beyond-tins": {
+      "name": "Powers Beyond Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-hoopa-ex-legendary-collection": {
+      "name": "Hoopa-EX Legendary Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-pikachu-ex-legendary-collection": {
+      "name": "Pikachu-EX Legendary Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-blaziken-ex-premium-collection": {
+      "name": "Mega Blaziken-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 3149,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Mega+Blaziken+EX+Premium+Collection.webp",
+      "photoName": "Mega Blaziken EX Premium Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-xyp-mega-swampert-ex-premium-collection": {
+      "name": "Mega Swampert-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-breakthrough-collector-chest": {
+      "name": "BREAKthrough Collector Chest",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-breakthrough-three-pack-blisters": {
+      "name": "BREAKthrough Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-breakpoint-prerelease-participation-promo": {
+      "name": "BREAKpoint Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-breakpoint-prerelease-staff-promo": {
+      "name": "BREAKpoint Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-breakpoint-single-pack-blisters": {
+      "name": "BREAKpoint Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-breakpoint-three-pack-blisters": {
+      "name": "BREAKpoint Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-aerodactyl-ex-premium-collection": {
+      "name": "Mega Aerodactyl-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-mewtwo-collection": {
+      "name": "Mega Mewtwo Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-aurorus-ex-box": {
+      "name": "Aurorus-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 3145,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Aurorus+EX+Box.webp",
+      "photoName": "Aurorus EX Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-xyp-mega-mawile-ex-premium-collection": {
+      "name": "Mega Mawile-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-triple-power-tins": {
+      "name": "Triple Power Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-shiny-mega-gyarados-collection": {
+      "name": "Shiny Mega Gyarados Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94mew": {
+      "name": "Mythical Pokémon Collection—Mew",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94celebi": {
+      "name": "Mythical Pokémon Collection—Celebi",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94jirachi": {
+      "name": "Mythical Pokémon Collection—Jirachi",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94manaphy": {
+      "name": "Mythical Pokémon Collection—Manaphy",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94darkrai": {
+      "name": "Mythical Pokémon Collection—Darkrai",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94shaymin": {
+      "name": "Mythical Pokémon Collection—Shaymin",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94arceus": {
+      "name": "Mythical Pokémon Collection—Arceus",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94victini": {
+      "name": "Mythical Pokémon Collection—Victini",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94keldeo": {
+      "name": "Mythical Pokémon Collection—Keldeo",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94genesect": {
+      "name": "Mythical Pokémon Collection—Genesect",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94meloetta": {
+      "name": "Mythical Pokémon Collection—Meloetta",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-charizard-ex-red-%26-blue-collection": {
+      "name": "Charizard-EX Red & Blue Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-blastoise-ex-red-%26-blue-collection": {
+      "name": "Blastoise-EX Red & Blue Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-venusaur-ex-red-%26-blue-collection": {
+      "name": "Venusaur-EX Red & Blue Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-pikachu-ex-red-%26-blue-collection": {
+      "name": "Pikachu-EX Red & Blue Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-super-premium-collection-%E2%80%93-mew-and-mewtwo": {
+      "name": "Super-Premium Collection – Mew and Mewtwo",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 313,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Super+Premium+Collection+Mew+and+Mewtwo.webp",
+      "photoName": "Super Premium Collection Mew and Mewtwo",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-xyp-fates-collide-prerelease-participation-promo": {
+      "name": "Fates Collide Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-fates-collide-prerelease-staff-promo": {
+      "name": "Fates Collide Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-fates-collide-single-pack-blisters": {
+      "name": "Fates Collide Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-ash-greninja-ex-box": {
+      "name": "Ash-Greninja-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 329,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Ash-Greninja+EX+Box.webp",
+      "photoName": "Ash-Greninja EX Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-xyp-break-evolution-box": {
+      "name": "BREAK Evolution Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-fates-collide-three-pack-blisters": {
+      "name": "Fates Collide Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-steam-siege-single-pack-blisters": {
+      "name": "Steam Siege Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-steam-siege-three-pack-blisters": {
+      "name": "Steam Siege Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-shiny-mega-gyarados-box": {
+      "name": "Shiny Mega Gyarados Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-steam-siege-prerelease-participation-promo": {
+      "name": "Steam Siege Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-steam-siege-prerelease-staff-promo": {
+      "name": "Steam Siege Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-xyp-generations-elite-trainer-box": {
+      "name": "Generations Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 323,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Generations+Elite+Trainer+Box.webp",
+      "photoName": "Generations Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-xyp-shiny-kalos-tins": {
+      "name": "Shiny Kalos Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-zygarde-collection": {
+      "name": "Zygarde Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-break-evolution-box%3A-ho-oh-and-lugia": {
+      "name": "BREAK Evolution Box: Ho-Oh and Lugia",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-beedrill-ex-premium-collection": {
+      "name": "Mega Beedrill-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-evolutions-three-pack-blisters": {
+      "name": "Evolutions Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-evolutions-single-pack-blisters": {
+      "name": "Evolutions Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-collector-chest-2016": {
+      "name": "Collector Chest 2016",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-garchomp-ex-premium-collection": {
+      "name": "Mega Garchomp-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-salamence-ex-premium-collection": {
+      "name": "Mega Salamence-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-battle-heart-tins": {
+      "name": "Battle Heart Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-battle-arena-decks%3A-keldeo-vs-rayquaza": {
+      "name": "Battle Arena Decks: Keldeo vs Rayquaza",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-alola-collector%E2%80%99s-pin-2-pack-blister": {
+      "name": "Alola Collector’s Pin 2-Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-snorlax-gx-box": {
+      "name": "Snorlax-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-arcanine-break-evolution-box": {
+      "name": "Arcanine BREAK Evolution Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mewtwo-ex-box": {
+      "name": "Mewtwo-EX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-giratina-three-pack-blister": {
+      "name": "Giratina Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-volcanion-mythical-collection": {
+      "name": "Volcanion Mythical Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-magearna-mythical-collection": {
+      "name": "Magearna Mythical Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-camerupt-ex-premium-collection": {
+      "name": "Mega Camerupt-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-mega-sharpedo-ex-premium-collection": {
+      "name": "Mega Sharpedo-EX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-1%3B-2016-2017-cycle)": {
+      "name": "Pokémon League (Evolutions Season 1; 2016-2017 Cycle)",
+      "kind": "league",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Pokémon League",
+      "historical": true
+    },
+    "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-2%3B-2016-2017-cycle)": {
+      "name": "Pokémon League (Evolutions Season 2; 2016-2017 Cycle)",
+      "kind": "league",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Pokémon League",
+      "historical": true
+    },
+    "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-3%3B-2016-2017-cycle)": {
+      "name": "Pokémon League (Evolutions Season 3; 2016-2017 Cycle)",
+      "kind": "league",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Pokémon League",
+      "historical": true
+    },
+    "numbered-xyp-mega-powers-collection": {
+      "name": "Mega Powers Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/XY_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-alola-collection-(moon)": {
+      "name": "Alola Collection (Moon)",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-alola-collection-(sun)": {
+      "name": "Alola Collection (Sun)",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-target-pok%C3%A9mon-sun-and-moon-launch-event-(november-19%2C-2016)": {
+      "name": "Target Pokémon Sun and Moon Launch Event (November 19, 2016)",
+      "kind": "store-event",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Participating promotion locations",
+      "historical": true
+    },
+    "numbered-smp-snorlax-gx-box": {
+      "name": "Snorlax-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-sun-%26-moon-single-pack-blisters": {
+      "name": "Sun & Moon Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-sun-%26-moon-three-pack-blisters": {
+      "name": "Sun & Moon Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-sun-%26-moon-prerelease-participation-promo": {
+      "name": "Sun & Moon Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-sun-%26-moon-prerelease-staff-promo": {
+      "name": "Sun & Moon Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-lycanroc-gx-box": {
+      "name": "Lycanroc-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-zygarde-complete-forme-pin-collection": {
+      "name": "Zygarde Complete Forme Pin Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-legends-of-alola-tins": {
+      "name": "Legends of Alola Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-guardians-rising-prerelease-participation-promo": {
+      "name": "Guardians Rising Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-guardians-rising-prerelease-staff-promo": {
+      "name": "Guardians Rising Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-spring-2017-collector-chest": {
+      "name": "Spring 2017 Collector Chest",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-guardians-rising-single-pack-blisters": {
+      "name": "Guardians Rising Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-guardians-rising-three-pack-blisters": {
+      "name": "Guardians Rising Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-mimikyu-pin-collection": {
+      "name": "Mimikyu Pin Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-tapu-koko-figure-collection": {
+      "name": "Tapu Koko Figure Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-tapu-koko-pin-collection": {
+      "name": "Tapu Koko Pin Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-island-guardians-tins": {
+      "name": "Island Guardians Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-bewear-gx-box": {
+      "name": "Bewear-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-espeon-gx-premium-collection": {
+      "name": "Espeon-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-umbreon-gx-premium-collection": {
+      "name": "Umbreon-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-decidueye-gx-premium-collection": {
+      "name": "Decidueye-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-incineroar-gx-premium-collection": {
+      "name": "Incineroar-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-primarina-gx-premium-collection": {
+      "name": "Primarina-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-burning-shadows-single-pack-blisters": {
+      "name": "Burning Shadows Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-burning-shadows-three-pack-blisters": {
+      "name": "Burning Shadows Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-sun-%26-moon-collector's-album-2-pack-blister": {
+      "name": "Sun & Moon Collector's Album 2-Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-celestial-storm-three-pack-blisters": {
+      "name": "Celestial Storm Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-burning-shadows-prerelease-participation-promo": {
+      "name": "Burning Shadows Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-burning-shadows-prerelease-staff-promo": {
+      "name": "Burning Shadows Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-shiny-tapu-koko-gx-box": {
+      "name": "Shiny Tapu Koko-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-guardians-rising-collector's-album-2-pack-blister": {
+      "name": "Guardians Rising Collector's Album 2-Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-crimson-invasion-single-pack-blisters": {
+      "name": "Crimson Invasion Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-crimson-invasion-three-pack-blisters": {
+      "name": "Crimson Invasion Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-tsareena-gx-box": {
+      "name": "Tsareena-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-mysterious-powers-tins": {
+      "name": "Mysterious Powers Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-charizard-gx-premium-collection": {
+      "name": "Charizard-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-celestial-storm-single-pack-blisters": {
+      "name": "Celestial Storm Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-team-skull-pin-collection": {
+      "name": "Team Skull Pin Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-silvally-figure-collection": {
+      "name": "Silvally Figure Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-ultra-beasts-gx-premium-collection%E2%80%94pheromosa-%26-celesteela": {
+      "name": "Ultra Beasts GX Premium Collection—Pheromosa & Celesteela",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-ultra-beasts-gx-premium-collection%E2%80%94buzzwole-%26-xurkitree": {
+      "name": "Ultra Beasts GX Premium Collection—Buzzwole & Xurkitree",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-elite-trainer-box": {
+      "name": "Shining Legends Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 234,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Shining+Legends+Elite+Trainer+Box.webp",
+      "photoName": "Shining Legends Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-kommo-o-gx-box": {
+      "name": "Kommo-o-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-crimson-invasion-prerelease-participation-promo": {
+      "name": "Crimson Invasion Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-crimson-invasion-prerelease-staff-promo": {
+      "name": "Crimson Invasion Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-pin-collection%E2%80%94pikachu": {
+      "name": "Shining Legends Pin Collection—Pikachu",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-pin-collection%E2%80%94mewtwo": {
+      "name": "Shining Legends Pin Collection—Mewtwo",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-super-premium-collection": {
+      "name": "Shining Legends Super-Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-special-collection%E2%80%94zoroark-gx": {
+      "name": "Shining Legends Special Collection—Zoroark-GX",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-marshadow-figure-collection": {
+      "name": "Marshadow Figure Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-collector-chest": {
+      "name": "Shining Legends Collector Chest",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-pin-collection%E2%80%94zoroark": {
+      "name": "Shining Legends Pin Collection—Zoroark",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-special-collection%E2%80%94raichu-gx": {
+      "name": "Shining Legends Special Collection—Raichu-GX",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shiny-silvally-gx-box": {
+      "name": "Shiny Silvally-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shining-legends-pin-collection%E2%80%94marshadow": {
+      "name": "Shining Legends Pin Collection—Marshadow",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-ultra-prism-prerelease-participation-promo": {
+      "name": "Ultra Prism Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-ultra-prism-prerelease-staff-promo": {
+      "name": "Ultra Prism Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-pikachu-sidekick-collection": {
+      "name": "Pikachu Sidekick Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 3349,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Pikachu+Sidekick+Collection.webp",
+      "photoName": "Pikachu Sidekick Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-mimikyu-sidekick-collection": {
+      "name": "Mimikyu Sidekick Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 3348,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Mimikyu+Sidekick+Collection.webp",
+      "photoName": "Mimikyu Sidekick Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-lucario-gx-box": {
+      "name": "Lucario-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-necrozma-prism-tins": {
+      "name": "Necrozma Prism Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-lunala-gx-box": {
+      "name": "Lunala-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 3385,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Lunala+GX+Box.webp",
+      "photoName": "Lunala GX Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-solgaleo-gx-box": {
+      "name": "Solgaleo-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 3390,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Solgaleo+GX+Box.webp",
+      "photoName": "Solgaleo GX Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-spring-2018-collector-chest": {
+      "name": "Spring 2018 Collector Chest",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-i-choose-you!-theatrical-release": {
+      "name": "I Choose You! theatrical release",
+      "kind": "movie-giveaway",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Participating cinemas",
+      "historical": true
+    },
+    "numbered-smp-i-choose-you!-tcg-product-purchase-campaign": {
+      "name": "I Choose You! TCG product purchase campaign",
+      "kind": "store-event",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Participating promotion locations",
+      "historical": true
+    },
+    "numbered-smp-forbidden-light-prerelease-participation-promo": {
+      "name": "Forbidden Light Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-forbidden-light-prerelease-staff-promo": {
+      "name": "Forbidden Light Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-forbidden-light-single-pack-blisters": {
+      "name": "Forbidden Light Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-legends-of-johto-gx-premium-collection": {
+      "name": "Legends of Johto GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-shiny-zygarde-gx-box": {
+      "name": "Shiny Zygarde-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-dawn-wings-necrozma-premium-collection": {
+      "name": "Dawn Wings Necrozma Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-dragon-majesty-elite-trainer-box": {
+      "name": "Dragon Majesty Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 191,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Dragon+Majesty+Elite+Trainer+Box.webp",
+      "photoName": "Dragon Majesty Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-dragon-majesty-figure-collection%E2%80%94ultra-necrozma-gx": {
+      "name": "Dragon Majesty Figure Collection—Ultra Necrozma-GX",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-celestial-storm-prerelease-participation-promo": {
+      "name": "Celestial Storm Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-celestial-storm-prerelease-staff-promo": {
+      "name": "Celestial Storm Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-forces-of-nature-gx-premium-collection": {
+      "name": "Forces of Nature GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-dragon-majesty-pin-collection%E2%80%94latias": {
+      "name": "Dragon Majesty Pin Collection—Latias",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-dragon-majesty-pin-collection%E2%80%94latios": {
+      "name": "Dragon Majesty Pin Collection—Latios",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-dragon-majesty-legends-of-unova-gx-premium-collection": {
+      "name": "Dragon Majesty Legends Of Unova-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 183,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Dragon+Majesty+Legends+of+Unova+GX+Premium+Collection.webp",
+      "photoName": "Dragon Majesty Legends of Unova GX Premium Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-dragon-majesty-special-collection%E2%80%94salamence-gx": {
+      "name": "Dragon Majesty Special Collection—Salamence-GX",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-dragon-majesty-special-collection%E2%80%94white-kyurem-gx": {
+      "name": "Dragon Majesty Special Collection—White Kyurem-GX",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-fall-2018-collector-chest": {
+      "name": "Fall 2018 Collector Chest",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-evolution-celebration-tins": {
+      "name": "Evolution Celebration Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-lost-thunder-prerelease-participation-promo": {
+      "name": "Lost Thunder Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-lost-thunder-prerelease-staff-promo": {
+      "name": "Lost Thunder Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-lost-thunder-single-pack-blisters": {
+      "name": "Lost Thunder Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-dragon-majesty-super-premium-collection": {
+      "name": "Dragon Majesty Super-Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 189,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Dragon+Majesty+Super+Premium+Collection.webp",
+      "photoName": "Dragon Majesty Super Premium Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-pikachu-%26-eevee-pok%C3%A9-ball-collection": {
+      "name": "Pikachu & Eevee Poké Ball Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-team-up-prerelease-participation-promo": {
+      "name": "Team Up Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-team-up-prerelease-staff-promo": {
+      "name": "Team Up Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-team-up-single-pack-blisters": {
+      "name": "Team Up Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-team-up-three-pack-blisters": {
+      "name": "Team Up Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-towering-splash-gx-box": {
+      "name": "Towering Splash-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-tag-team-tins": {
+      "name": "Tag Team Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-flareon-gx-special-collection": {
+      "name": "Flareon-GX Special Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-vaporeon-gx-special-collection": {
+      "name": "Vaporeon-GX Special Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-jolteon-gx-special-collection": {
+      "name": "Jolteon-GX Special Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-melmetal-gx-box": {
+      "name": "Melmetal-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-unbroken-bonds-prerelease-participation-promo": {
+      "name": "Unbroken Bonds Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-unbroken-bonds-prerelease-staff-promo": {
+      "name": "Unbroken Bonds Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-unbroken-bonds-single-pack-blisters": {
+      "name": "Unbroken Bonds Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-unbroken-bonds-three-pack-blisters": {
+      "name": "Unbroken Bonds Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-alolan-marowak-gx-box": {
+      "name": "Alolan Marowak-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-kangaskhan-gx-box": {
+      "name": "Kangaskhan-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-blastoise-gx-premium-collection": {
+      "name": "Blastoise-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-power-partnership-tins": {
+      "name": "Power Partnership Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-detective-pikachu-case-file": {
+      "name": "Detective Pikachu Case File",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-detective-pikachu-charizard-gx-case-file": {
+      "name": "Detective Pikachu Charizard-GX Case File",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 155,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Detective+Pikachu+Charizard+GX+Case+File.webp",
+      "photoName": "Detective Pikachu Charizard GX Case File",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-detective-pikachu-mewtwo-gx-case-file": {
+      "name": "Detective Pikachu Mewtwo-GX Case File",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-detective-pikachu-greninja-gx-case-file": {
+      "name": "Detective Pikachu Greninja-GX Case File",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 156,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Detective+Pikachu+Greninja+GX+Case+File.webp",
+      "photoName": "Detective Pikachu Greninja GX Case File",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-reshiram-%26-charizard-gx-figure-collection": {
+      "name": "Reshiram & Charizard-GX Figure Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-unified-minds-prerelease-participation-promo": {
+      "name": "Unified Minds Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-unified-minds-prerelease-staff-promo": {
+      "name": "Unified Minds Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-unified-minds-single-pack-blisters": {
+      "name": "Unified Minds Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-unified-minds-three-pack-blisters": {
+      "name": "Unified Minds Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-porygon-z-gx-box": {
+      "name": "Porygon-Z-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-pale-moon-gx-box": {
+      "name": "Pale Moon-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-cosmic-eclipse-prerelease-participation-promo": {
+      "name": "Cosmic Eclipse Prerelease participation promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-cosmic-eclipse-prerelease-staff-promo": {
+      "name": "Cosmic Eclipse Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-smp-cosmic-eclipse-single-pack-blisters": {
+      "name": "Cosmic Eclipse Single Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-cosmic-eclipse-three-pack-blisters": {
+      "name": "Cosmic Eclipse Three Pack Blisters",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-fall-2019-collector-chest": {
+      "name": "Fall 2019 Collector Chest",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-tag-team-generations-premium-collection": {
+      "name": "Tag Team Generations Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-pikachu-gx-%26-eevee-gx-special-collection": {
+      "name": "Pikachu-GX & Eevee-GX Special Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-alolan-sandslash-gx-box": {
+      "name": "Alolan Sandslash-GX Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-tag-team-powers-collection": {
+      "name": "Tag Team Powers Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-pikachu-%26-zekrom-gx-league-battle-deck": {
+      "name": "Pikachu & Zekrom-GX League Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-trainer's-toolkit-2021": {
+      "name": "Trainer's Toolkit 2021",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1994,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Trainer%27s+Toolkit+2021.webp",
+      "photoName": "Trainer's Toolkit 2021",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-smp-reshiram-%26-charizard-gx-premium-collection": {
+      "name": "Reshiram & Charizard-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-smp-pikachu-%26-zekrom-gx-premium-collection": {
+      "name": "Pikachu & Zekrom-GX Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SM_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-mimikyu-ex-box": {
+      "name": "Mimikyu ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-mimikyu-ex-showcase": {
+      "name": "Mimikyu ex Showcase",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-scarlet-%26-violet-build-%26-battle-box": {
+      "name": "Scarlet & Violet Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-scarlet-%26-violet-prerelease-staff-promo": {
+      "name": "Scarlet & Violet Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-scarlet-%26-violet-single-pack-blister": {
+      "name": "Scarlet & Violet Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-scarlet-%26-violet-three-pack-blister": {
+      "name": "Scarlet & Violet Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-scarlet-%26-violet-elite-trainer-box-(miraidon)": {
+      "name": "Scarlet & Violet Elite Trainer Box (Miraidon)",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-scarlet-%26-violet-pok%C3%A9mon-center-elite-trainer-box-(miraidon)": {
+      "name": "Scarlet & Violet Pokémon Center Elite Trainer Box (Miraidon)",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-scarlet-%26-violet-elite-trainer-box-(koraidon)": {
+      "name": "Scarlet & Violet Elite Trainer Box (Koraidon)",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1421,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Scarlet+%26+Violet+Elite+Trainer+Box+Koraidon.webp",
+      "photoName": "Scarlet & Violet Elite Trainer Box Koraidon",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-scarlet-%26-violet-pok%C3%A9mon-center-elite-trainer-box-(koraidon)": {
+      "name": "Scarlet & Violet Pokémon Center Elite Trainer Box (Koraidon)",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-ampharos-ex-battle-deck": {
+      "name": "Ampharos ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-lucario-ex-battle-deck": {
+      "name": "Lucario ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-cyclizar-ex-box": {
+      "name": "Cyclizar ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1466,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Cyclizar+ex+Box.webp",
+      "photoName": "Cyclizar ex Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-paldea-evolved-build-%26-battle-box": {
+      "name": "Paldea Evolved Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paldea-evolved-prerelease-staff-promo": {
+      "name": "Paldea Evolved Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-paldea-evolved-single-pack-blister": {
+      "name": "Paldea Evolved Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paldea-evolved-three-pack-blister": {
+      "name": "Paldea Evolved Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paldea-legends-tins": {
+      "name": "Paldea Legends Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-chien-pao-ex-battle-deck": {
+      "name": "Chien-Pao ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-tinkaton-ex-battle-deck": {
+      "name": "Tinkaton ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-annihilape-ex-box": {
+      "name": "Annihilape ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1900,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Annihilape+ex+Box.webp",
+      "photoName": "Annihilape ex Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-paldea-partners-tins": {
+      "name": "Paldea Partners Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-obsidian-flames-build-%26-battle-box": {
+      "name": "Obsidian Flames Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-obsidian-flames-prerelease-staff-promo": {
+      "name": "Obsidian Flames Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-obsidian-flames-single-pack-blister": {
+      "name": "Obsidian Flames Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-obsidian-flames-three-pack-blister": {
+      "name": "Obsidian Flames Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-greninja-ex-battle-deck": {
+      "name": "Greninja ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-kangaskhan-ex-battle-deck": {
+      "name": "Kangaskhan ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paradox-rift-build-%26-battle-box": {
+      "name": "Paradox Rift Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paradox-rift-prerelease-staff-promo": {
+      "name": "Paradox Rift Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-paradox-rift-single-pack-blister": {
+      "name": "Paradox Rift Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paradox-rift-three-pack-blister": {
+      "name": "Paradox Rift Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-roaring-moon-ex-box": {
+      "name": "Roaring Moon ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-iron-valiant-ex-box": {
+      "name": "Iron Valiant ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1538,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Iron+Valiant+ex+Box.webp",
+      "photoName": "Iron Valiant ex Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-paldean-fates-tech-sticker-collections": {
+      "name": "Paldean Fates Tech Sticker Collections",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paldean-fates-tins": {
+      "name": "Paldean Fates Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-%22pok%C3%A9mon-x-van-gogh%22-collaboration": {
+      "name": "\"Pokémon x Van Gogh\" collaboration",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-mabosstiff-ex-box": {
+      "name": "Mabosstiff ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1694,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Mabosstiff+ex+Box.webp",
+      "photoName": "Mabosstiff ex Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-paldea-adventure-chest": {
+      "name": "Paldea Adventure Chest",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-temporal-forces-build-%26-battle-box": {
+      "name": "Temporal Forces Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-temporal-forces-prerelease-staff-promo": {
+      "name": "Temporal Forces Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-temporal-forces-single-pack-blister": {
+      "name": "Temporal Forces Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-temporal-forces-three-pack-blister": {
+      "name": "Temporal Forces Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-grafaiai-ex-box": {
+      "name": "Grafaiai ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paradox-rift-marketing-kit": {
+      "name": "Paradox Rift marketing kit",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-houndoom-ex-battle-deck": {
+      "name": "Houndoom ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-melmetal-ex-battle-deck": {
+      "name": "Melmetal ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-twilight-masquerade-build-%26-battle-box": {
+      "name": "Twilight Masquerade Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-twilight-masquerade-prerelease-staff-promo": {
+      "name": "Twilight Masquerade Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-twilight-masquerade-single-pack-blister": {
+      "name": "Twilight Masquerade Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-twilight-masquerade-three-pack-blister": {
+      "name": "Twilight Masquerade Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-iono-premium-tournament-collection": {
+      "name": "Iono Premium Tournament Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1724,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Iono+Premium+Tournament+Collection.webp",
+      "photoName": "Iono Premium Tournament Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-armarouge-ex-premium-collection": {
+      "name": "Armarouge ex Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-palafin-ex-box": {
+      "name": "Palafin ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1830,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Palafin+ex+Box.webp",
+      "photoName": "Palafin ex Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-paradox-clash-tins": {
+      "name": "Paradox Clash Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-shrouded-fable-elite-trainer-box": {
+      "name": "Shrouded Fable Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 1846,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Shrouded+Fable+Elite+Trainer+Box.webp",
+      "photoName": "Shrouded Fable Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-shrouded-fable-pok%C3%A9mon-center-elite-trainer-box": {
+      "name": "Shrouded Fable Pokémon Center Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-shrouded-fable-kingambit-illustration-collection": {
+      "name": "Shrouded Fable Kingambit Illustration Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-stellar-crown-build-%26-battle-box": {
+      "name": "Stellar Crown Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-stellar-crown-prerelease-staff-promo": {
+      "name": "Stellar Crown Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-stellar-crown-single-pack-blister": {
+      "name": "Stellar Crown Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-stellar-crown-three-pack-blister": {
+      "name": "Stellar Crown Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-victini-ex-battle-deck": {
+      "name": "Victini ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-miraidon-ex-battle-deck": {
+      "name": "Miraidon ex Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-paradox-destinies-tins": {
+      "name": "Paradox Destinies Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-battle-academy-2024": {
+      "name": "Battle Academy 2024",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-shrouded-fable-three-pack-blister": {
+      "name": "Shrouded Fable Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-surging-sparks-build-%26-battle-box": {
+      "name": "Surging Sparks Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-surging-sparks-prerelease-staff-promo": {
+      "name": "Surging Sparks Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-surging-sparks-single-pack-blister": {
+      "name": "Surging Sparks Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-surging-sparks-three-pack-blister": {
+      "name": "Surging Sparks Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-trainer's-toolkit-2024": {
+      "name": "Trainer's Toolkit 2024",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-houndstone-ex-box": {
+      "name": "Houndstone ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-terapagos-ex-ultra-premium-collection": {
+      "name": "Terapagos ex Ultra-Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-ogerpon-ex-premium-collection": {
+      "name": "Ogerpon ex Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-prismatic-evolutions-poster-collection": {
+      "name": "Prismatic Evolutions Poster Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-prismatic-evolutions-tech-sticker-collection": {
+      "name": "Prismatic Evolutions Tech Sticker Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-bloodmoon-ursaluna-ex-box": {
+      "name": "Bloodmoon Ursaluna ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-azure-legends-tins": {
+      "name": "Azure Legends Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-journey-together-build-%26-battle-box": {
+      "name": "Journey Together Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-journey-together-prerelease-staff-promo": {
+      "name": "Journey Together Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-journey-together-single-pack-blister": {
+      "name": "Journey Together Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-journey-together-three-pack-blister": {
+      "name": "Journey Together Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-hop's-zacian-ex-box": {
+      "name": "Hop's Zacian ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 2052,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Hop%E2%80%99s+Zacian+ex+Box.webp",
+      "photoName": "Hop’s Zacian ex Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-charizard-ex-special-collection": {
+      "name": "Charizard ex Special Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-slashing-legends-tins": {
+      "name": "Slashing Legends Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-destined-rivals-single-pack-blister": {
+      "name": "Destined Rivals Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-destined-rivals-three-pack-blister": {
+      "name": "Destined Rivals Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-marnie-rival-battle-deck": {
+      "name": "Marnie Rival Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-steven-rival-battle-deck": {
+      "name": "Steven Rival Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-unova-victini-illustration-collection": {
+      "name": "Unova Victini Illustration Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-white-flare-tech-sticker-collection": {
+      "name": "White Flare Tech Sticker Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 2101,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/White+Flare+Tech+Sticker+Collection.webp",
+      "photoName": "White Flare Tech Sticker Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-svp-black-bolt-tech-sticker-collection": {
+      "name": "Black Bolt Tech Sticker Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-pok%C3%A9mon-trading-card-game-illustration-contest-2024": {
+      "name": "Pokémon Trading Card Game Illustration Contest 2024",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-svp-team-rocket-fall-2025-tins": {
+      "name": "Team Rocket Fall 2025 Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-svp-trainer's-toolkit-2025": {
+      "name": "Trainer's Toolkit 2025",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/SVP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-evolution-build-%26-battle-box": {
+      "name": "Mega Evolution Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-evolution-prerelease-staff-promo": {
+      "name": "Mega Evolution Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-mep-mega-evolution-single-pack-blister": {
+      "name": "Mega Evolution Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-evolution-three-pack-blister": {
+      "name": "Mega Evolution Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-venusaur-ex-premium-collection": {
+      "name": "Mega Venusaur ex Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-phantasmal-flames-build-%26-battle-box": {
+      "name": "Phantasmal Flames Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-phantasmal-flames-prerelease-staff-promo": {
+      "name": "Phantasmal Flames Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-mep-phantasmal-flames-single-pack-blister": {
+      "name": "Phantasmal Flames Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-phantasmal-flames-three-pack-blister": {
+      "name": "Phantasmal Flames Three Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-kangaskhan-ex-box": {
+      "name": "Mega Kangaskhan ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-diancie-ex-mega-battle-deck": {
+      "name": "Mega Diancie ex Mega Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-gengar-ex-mega-battle-deck": {
+      "name": "Mega Gengar ex Mega Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-charizard-tins": {
+      "name": "Mega Charizard Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-ascended-heroes-elite-trainer-box": {
+      "name": "Ascended Heroes Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 3529,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Ascended+Heroes+Elite+Trainer+Box.webp",
+      "photoName": "Ascended Heroes Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-mep-ascended-heroes-pok%C3%A9mon-center-elite-trainer-box": {
+      "name": "Ascended Heroes Pokémon Center Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-ascended-heroes-premium-poster-collection-%E2%80%93-mega-gardevoir": {
+      "name": "Ascended Heroes Premium Poster Collection – Mega Gardevoir",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-ascended-heroes-premium-poster-collection-%E2%80%93-mega-lucario": {
+      "name": "Ascended Heroes Premium Poster Collection – Mega Lucario",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-meganium-ex-box": {
+      "name": "Mega Meganium ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-emboar-ex-box": {
+      "name": "Mega Emboar ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-feraligatr-ex-box": {
+      "name": "Mega Feraligatr ex Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-first-partner-illustration-collection-series-1": {
+      "name": "First Partner Illustration Collection Series 1",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-first-partner-illustration-collection-series-2": {
+      "name": "First Partner Illustration Collection Series 2",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-first-partner-illustration-collection-series-3": {
+      "name": "First Partner Illustration Collection Series 3",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-perfect-order-build-%26-battle-box": {
+      "name": "Perfect Order Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-perfect-order-prerelease-staff-promo": {
+      "name": "Perfect Order Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-mep-perfect-order-single-pack-blister": {
+      "name": "Perfect Order Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-perfect-order-triple-pack-blister": {
+      "name": "Perfect Order Triple Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-perfect-order-elite-trainer-box": {
+      "name": "Perfect Order Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 7426,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Perfect+Order+Elite+Trainer+Box.webp",
+      "photoName": "Perfect Order Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-mep-perfect-order-pok%C3%A9mon-center-elite-trainer-box": {
+      "name": "Perfect Order Pokémon Center Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-zygarde-ex-premium-collection": {
+      "name": "Mega Zygarde ex Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 7457,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Mega+Zygarde+ex+Premium+Collection.webp",
+      "photoName": "Mega Zygarde ex Premium Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-mep-mega-moonlit-tins": {
+      "name": "Mega Moonlit Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-chaos-rising-build-%26-battle-box": {
+      "name": "Chaos Rising Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-chaos-rising-prerelease-staff-promo": {
+      "name": "Chaos Rising Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-mep-chaos-rising-single-pack-blister": {
+      "name": "Chaos Rising Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-chaos-rising-triple-pack-blister": {
+      "name": "Chaos Rising Triple Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-chaos-rising-elite-trainer-box": {
+      "name": "Chaos Rising Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 8851,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Chaos+Rising+Elite+Trainer+Box.webp",
+      "photoName": "Chaos Rising Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-mep-chaos-rising-pok%C3%A9mon-center-elite-trainer-box": {
+      "name": "Chaos Rising Pokémon Center Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-greninja-ex-premium-collection": {
+      "name": "Mega Greninja ex Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-pitch-black-build-%26-battle-box": {
+      "name": "Pitch Black Build & Battle Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-pitch-black-prerelease-staff-promo": {
+      "name": "Pitch Black Prerelease staff promo",
+      "kind": "tournament",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Organized play",
+      "historical": true
+    },
+    "numbered-mep-pitch-black-single-pack-blister": {
+      "name": "Pitch Black Single Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-pitch-black-triple-pack-blister": {
+      "name": "Pitch Black Triple Pack Blister",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-pitch-black-elite-trainer-box": {
+      "name": "Pitch Black Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 8932,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/Pitch+Black+Elite+Trainer+Box.webp",
+      "photoName": "Pitch Black Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-mep-pitch-black-pok%C3%A9mon-center-elite-trainer-box": {
+      "name": "Pitch Black Pokémon Center Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-mega-forces-tins": {
+      "name": "Mega Forces Tins",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-30th-celebration-tech-sticker-collection": {
+      "name": "30th Celebration Tech Sticker Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-30th-celebration-poster-collection": {
+      "name": "30th Celebration Poster Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-30th-celebration-pok%C3%A9mon-ex-box-%E2%80%94-greninja-ex": {
+      "name": "30th Celebration Pokémon ex Box — Greninja ex",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-30th-celebration-pok%C3%A9mon-ex-box-%E2%80%94-sylveon-ex": {
+      "name": "30th Celebration Pokémon ex Box — Sylveon ex",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-30th-celebration-elite-trainer-box": {
+      "name": "30th Celebration Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 8961,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/30th+Celebration+Elite+Trainer+Box.webp",
+      "photoName": "30th Celebration Elite Trainer Box",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-mep-30th-celebration-pok%C3%A9mon-center-elite-trainer-box": {
+      "name": "30th Celebration Pokémon Center Elite Trainer Box",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-espeon-ex-30th-celebration-battle-deck": {
+      "name": "Espeon ex 30th Celebration Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-umbreon-ex-30th-celebration-battle-deck": {
+      "name": "Umbreon ex 30th Celebration Battle Deck",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-30th-celebration-figure-collection-%E2%80%94-mewtwo": {
+      "name": "30th Celebration Figure Collection — Mewtwo",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-30th-celebration-figure-collection-%E2%80%94-mew": {
+      "name": "30th Celebration Figure Collection — Mew",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
+    },
+    "numbered-mep-30th-celebration-ditto-premium-collection": {
+      "name": "30th Celebration Ditto Premium Collection",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 8989,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/30th+Celebration+Ditto+Premium+Collection.webp",
+      "photoName": "30th Celebration Ditto Premium Collection",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-mep-30th-celebration-ultra-premium-collection-%E2%80%94-day": {
+      "name": "30th Celebration Ultra-Premium Collection — Day",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true,
+      "photoId": 8990,
+      "photoSource": "https://pokemonproductimages.pokedata.io/Products/30th+Celebration+Ultra-Premium+Collection+Day.webp",
+      "photoName": "30th Celebration Ultra-Premium Collection Day",
+      "photoAttribution": "Product identification photo · PokéData catalog"
+    },
+    "numbered-mep-30th-celebration-ultra-premium-collection-%E2%80%94-night": {
+      "name": "30th Celebration Ultra-Premium Collection — Night",
+      "kind": "retail-product",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/MEP_Black_Star_Promos_(TCG)#Card_list",
+      "channel": "Retail product",
+      "historical": true
     },
     "pocket-shop": {
       "name": "In-game shop · Shop Tickets",
@@ -26657,6 +30142,19300 @@ window.PROMO_ORIGIN_DATA={
       "name": "Greninja",
       "edition": "en",
       "identifierSource": "https://api.tcgdex.net/v2/en/cards/swshp-SWSH305"
+    },
+    "bog-1": {
+      "routes": [
+        {
+          "product": "best-of-game-1",
+          "stamps": [
+            [],
+            [
+              "winner"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through BattleZone. The regular card and the gold Winner-stamped printing were handed out through the program in different roles."
+        }
+      ],
+      "name": "Electabuzz",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-1"
+    },
+    "bog-2": {
+      "routes": [
+        {
+          "product": "best-of-game-2",
+          "stamps": [
+            [],
+            [
+              "winner"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through BattleZone. The regular card and the gold Winner-stamped printing were handed out through the program in different roles."
+        }
+      ],
+      "name": "Hitmonchan",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-2"
+    },
+    "bog-4": {
+      "routes": [
+        {
+          "product": "best-of-game-4",
+          "stamps": [
+            [],
+            [
+              "winner"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through BattleZone. The regular card and the gold Winner-stamped printing were handed out through the program in different roles."
+        }
+      ],
+      "name": "Rocket’s Scizor",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-4"
+    },
+    "bog-5": {
+      "routes": [
+        {
+          "product": "best-of-game-5",
+          "stamps": [
+            [],
+            [
+              "winner"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through BattleZone. The regular card and the gold Winner-stamped printing were handed out through the program in different roles."
+        }
+      ],
+      "name": "Rocket’s Sneasel",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-5"
+    },
+    "bog-6": {
+      "routes": [
+        {
+          "product": "best-of-game-6",
+          "stamps": [
+            [],
+            [
+              "winner"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through BattleZone. The regular card and the gold Winner-stamped printing were handed out through the program in different roles."
+        }
+      ],
+      "name": "Dark Ivysaur",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-6"
+    },
+    "bog-7": {
+      "routes": [
+        {
+          "product": "best-of-game-7",
+          "stamps": [
+            [],
+            [
+              "winner"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through BattleZone. The regular card and the gold Winner-stamped printing were handed out through the program in different roles."
+        }
+      ],
+      "name": "Dark Venusaur",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-7"
+    },
+    "bog-3": {
+      "routes": [
+        {
+          "product": "best-of-game-gen-con",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Professor Elm was distributed at Gen Con. There is no documented Winner-stamped Professor Elm printing."
+        }
+      ],
+      "name": "Professor Elm",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-3"
+    },
+    "bog-8": {
+      "routes": [],
+      "status": "distribution-exception",
+      "reason": "The planned June 2003 BattleZone tournament was canceled. That schedule does not establish when this surviving printing was actually distributed.",
+      "evidence": [
+        {
+          "label": "Best of Game distribution history",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)"
+        }
+      ],
+      "name": "Rocket’s Mewtwo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-8"
+    },
+    "bog-9": {
+      "routes": [],
+      "status": "distribution-exception",
+      "reason": "The planned July 2003 BattleZone tournament was canceled. That schedule does not establish when this surviving printing was actually distributed.",
+      "evidence": [
+        {
+          "label": "Best of Game distribution history",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Best_of_Game_(TCG)"
+        }
+      ],
+      "name": "Rocket’s Hitmonchan",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/bog-9"
+    },
+    "fut2020-1": {
+      "routes": [
+        {
+          "product": "futsal-club-kit",
+          "stamps": [
+            [],
+            [
+              "pokemon-futsal"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Pikachu on the Ball was included in kit bundles for selected applicants to the youth futsal programme."
+        },
+        {
+          "product": "futsal-pikachu-game",
+          "stamps": [
+            [],
+            [
+              "pokemon-futsal"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The same card later became a gift with qualifying Pokémon TCG purchases at GAME."
+        }
+      ],
+      "name": "Pikachu on the Ball",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/fut2020-1"
+    },
+    "fut2020-2": {
+      "routes": [
+        {
+          "product": "futsal-game-2",
+          "stamps": [
+            [],
+            [
+              "pokemon-futsal"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This Futsal card was a gift with qualifying Pokémon TCG purchases through GAME."
+        }
+      ],
+      "name": "Eevee on the Ball",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/fut2020-2"
+    },
+    "fut2020-3": {
+      "routes": [
+        {
+          "product": "futsal-game-3",
+          "stamps": [
+            [],
+            [
+              "pokemon-futsal"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This Futsal card was a gift with qualifying Pokémon TCG purchases through GAME."
+        }
+      ],
+      "name": "Grookey on the Ball",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/fut2020-3"
+    },
+    "fut2020-4": {
+      "routes": [
+        {
+          "product": "futsal-game-4",
+          "stamps": [
+            [],
+            [
+              "pokemon-futsal"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This Futsal card was a gift with qualifying Pokémon TCG purchases through GAME."
+        }
+      ],
+      "name": "Scorbunny on the Ball",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/fut2020-4"
+    },
+    "fut2020-5": {
+      "routes": [
+        {
+          "product": "futsal-game-5",
+          "stamps": [
+            [],
+            [
+              "pokemon-futsal"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This Futsal card was a gift with qualifying Pokémon TCG purchases through GAME."
+        }
+      ],
+      "name": "Sobble on the Ball",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/fut2020-5"
+    },
+    "miscp-001": {
+      "routes": [
+        {
+          "product": "ancient-mew-international",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The international Ancient Mew was given to ticket holders during the opening week. The earlier Japanese pamphlet versions are separate printings."
+        }
+      ],
+      "name": "Ancient Mew",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/miscp-001"
+    },
+    "xya-24a": {
+      "routes": [
+        {
+          "product": "yellow-a-mega-powers",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The yellow A reprint was included in the collection as a fixed card. The original artwork belongs to its numbered expansion release."
+        }
+      ],
+      "name": "M Manectric-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xya-24a"
+    },
+    "xya-28a": {
+      "routes": [
+        {
+          "product": "yellow-a-mega-powers",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The yellow A reprint was included in the collection as a fixed card. The original artwork belongs to its numbered expansion release."
+        }
+      ],
+      "name": "Jolteon-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xya-28a"
+    },
+    "xya-54a": {
+      "routes": [
+        {
+          "product": "yellow-a-mega-powers",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The yellow A reprint was included in the collection as a fixed card. The original artwork belongs to its numbered expansion release."
+        }
+      ],
+      "name": "Zygarde-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xya-54a"
+    },
+    "xya-55a": {
+      "routes": [
+        {
+          "product": "yellow-a-mega-powers",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The yellow A reprint was included in the collection as a fixed card. The original artwork belongs to its numbered expansion release."
+        }
+      ],
+      "name": "M Lucario-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xya-55a"
+    },
+    "xya-92a": {
+      "routes": [
+        {
+          "product": "yellow-a-battle-arena",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This alternate-art printing came in the Battle Arena Decks release."
+        }
+      ],
+      "name": "Trainers’ Mail",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xya-92a"
+    },
+    "xya-107a": {
+      "routes": [
+        {
+          "product": "yellow-a-battle-arena",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This alternate-art printing came in the Battle Arena Decks release."
+        }
+      ],
+      "name": "Professor Sycamore",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xya-107a"
+    },
+    "sve-001": {
+      "routes": [
+        {
+          "product": "sve-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Scarlet & Violet. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Grass Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-001"
+    },
+    "sve-002": {
+      "routes": [
+        {
+          "product": "sve-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Scarlet & Violet. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Fire Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-002"
+    },
+    "sve-003": {
+      "routes": [
+        {
+          "product": "sve-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Scarlet & Violet. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Water Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-003"
+    },
+    "sve-004": {
+      "routes": [
+        {
+          "product": "sve-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Scarlet & Violet. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Lightning Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-004"
+    },
+    "sve-005": {
+      "routes": [
+        {
+          "product": "sve-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Scarlet & Violet. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Psychic Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-005"
+    },
+    "sve-006": {
+      "routes": [
+        {
+          "product": "sve-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Scarlet & Violet. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Fighting Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-006"
+    },
+    "sve-007": {
+      "routes": [
+        {
+          "product": "sve-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Scarlet & Violet. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Darkness Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-007"
+    },
+    "sve-008": {
+      "routes": [
+        {
+          "product": "sve-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Scarlet & Violet. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Metal Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-008"
+    },
+    "sve-009": {
+      "routes": [
+        {
+          "product": "sve-launch-9",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Stellar Crown. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Grass Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-009"
+    },
+    "sve-010": {
+      "routes": [
+        {
+          "product": "sve-launch-9",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Stellar Crown. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Fire Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-010"
+    },
+    "sve-011": {
+      "routes": [
+        {
+          "product": "sve-launch-9",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Stellar Crown. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Water Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-011"
+    },
+    "sve-012": {
+      "routes": [
+        {
+          "product": "sve-launch-9",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Stellar Crown. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Lightning Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-012"
+    },
+    "sve-013": {
+      "routes": [
+        {
+          "product": "sve-launch-9",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Stellar Crown. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Psychic Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-013"
+    },
+    "sve-014": {
+      "routes": [
+        {
+          "product": "sve-launch-9",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Stellar Crown. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Fighting Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-014"
+    },
+    "sve-015": {
+      "routes": [
+        {
+          "product": "sve-launch-9",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Stellar Crown. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Darkness Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-015"
+    },
+    "sve-016": {
+      "routes": [
+        {
+          "product": "sve-launch-9",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Stellar Crown. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Metal Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-016"
+    },
+    "sve-017": {
+      "routes": [
+        {
+          "product": "sve-launch-17",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Black Bolt and White Flare. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Grass Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-017"
+    },
+    "sve-018": {
+      "routes": [
+        {
+          "product": "sve-launch-17",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Black Bolt and White Flare. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Fire Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-018"
+    },
+    "sve-019": {
+      "routes": [
+        {
+          "product": "sve-launch-17",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Black Bolt and White Flare. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Water Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-019"
+    },
+    "sve-020": {
+      "routes": [
+        {
+          "product": "sve-launch-17",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Black Bolt and White Flare. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Lightning Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-020"
+    },
+    "sve-021": {
+      "routes": [
+        {
+          "product": "sve-launch-17",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Black Bolt and White Flare. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Psychic Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-021"
+    },
+    "sve-022": {
+      "routes": [
+        {
+          "product": "sve-launch-17",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Black Bolt and White Flare. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Fighting Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-022"
+    },
+    "sve-023": {
+      "routes": [
+        {
+          "product": "sve-launch-17",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Black Bolt and White Flare. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Darkness Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-023"
+    },
+    "sve-024": {
+      "routes": [
+        {
+          "product": "sve-launch-17",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This separately numbered Basic Energy design debuted alongside Black Bolt and White Flare. Specific foil and stamped editions can have their own distribution."
+        }
+      ],
+      "name": "Metal Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/sve-024"
+    },
+    "mee-001": {
+      "routes": [
+        {
+          "product": "mee-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This MEE Basic Energy design debuted alongside the Mega Evolution expansion."
+        }
+      ],
+      "name": "Grass Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-001"
+    },
+    "mee-002": {
+      "routes": [
+        {
+          "product": "mee-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This MEE Basic Energy design debuted alongside the Mega Evolution expansion."
+        }
+      ],
+      "name": "Fire Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-002"
+    },
+    "mee-003": {
+      "routes": [
+        {
+          "product": "mee-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This MEE Basic Energy design debuted alongside the Mega Evolution expansion."
+        }
+      ],
+      "name": "Water Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-003"
+    },
+    "mee-004": {
+      "routes": [
+        {
+          "product": "mee-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This MEE Basic Energy design debuted alongside the Mega Evolution expansion."
+        }
+      ],
+      "name": "Lightning Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-004"
+    },
+    "mee-005": {
+      "routes": [
+        {
+          "product": "mee-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This MEE Basic Energy design debuted alongside the Mega Evolution expansion."
+        }
+      ],
+      "name": "Psychic Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-005"
+    },
+    "mee-006": {
+      "routes": [
+        {
+          "product": "mee-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This MEE Basic Energy design debuted alongside the Mega Evolution expansion."
+        }
+      ],
+      "name": "Fighting Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-006"
+    },
+    "mee-007": {
+      "routes": [
+        {
+          "product": "mee-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This MEE Basic Energy design debuted alongside the Mega Evolution expansion."
+        }
+      ],
+      "name": "Darkness Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-007"
+    },
+    "mee-008": {
+      "routes": [
+        {
+          "product": "mee-launch-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "This MEE Basic Energy design debuted alongside the Mega Evolution expansion."
+        }
+      ],
+      "name": "Metal Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-008"
+    },
+    "mee-009": {
+      "routes": [
+        {
+          "product": "mee-launch-9",
+          "stamps": [
+            [],
+            [
+              "30th-anniversary"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The 30th Celebration booster Energy slot introduced the YOSHIROTTEN MEE Basic Energy designs."
+        }
+      ],
+      "name": "Basic Grass Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-009"
+    },
+    "mee-010": {
+      "routes": [
+        {
+          "product": "mee-launch-9",
+          "stamps": [
+            [],
+            [
+              "30th-anniversary"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The 30th Celebration booster Energy slot introduced the YOSHIROTTEN MEE Basic Energy designs."
+        }
+      ],
+      "name": "Basic Fire Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-010"
+    },
+    "mee-011": {
+      "routes": [
+        {
+          "product": "mee-launch-9",
+          "stamps": [
+            [],
+            [
+              "30th-anniversary"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The 30th Celebration booster Energy slot introduced the YOSHIROTTEN MEE Basic Energy designs."
+        }
+      ],
+      "name": "Basic Water Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-011"
+    },
+    "mee-012": {
+      "routes": [
+        {
+          "product": "mee-launch-9",
+          "stamps": [
+            [],
+            [
+              "30th-anniversary"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The 30th Celebration booster Energy slot introduced the YOSHIROTTEN MEE Basic Energy designs."
+        }
+      ],
+      "name": "Basic Lightning Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-012"
+    },
+    "mee-013": {
+      "routes": [
+        {
+          "product": "mee-launch-9",
+          "stamps": [
+            [],
+            [
+              "30th-anniversary"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The 30th Celebration booster Energy slot introduced the YOSHIROTTEN MEE Basic Energy designs."
+        }
+      ],
+      "name": "Basic Psychic Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-013"
+    },
+    "mee-014": {
+      "routes": [
+        {
+          "product": "mee-launch-9",
+          "stamps": [
+            [],
+            [
+              "30th-anniversary"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The 30th Celebration booster Energy slot introduced the YOSHIROTTEN MEE Basic Energy designs."
+        }
+      ],
+      "name": "Basic Fighting Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-014"
+    },
+    "mee-015": {
+      "routes": [
+        {
+          "product": "mee-launch-9",
+          "stamps": [
+            [],
+            [
+              "30th-anniversary"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The 30th Celebration booster Energy slot introduced the YOSHIROTTEN MEE Basic Energy designs."
+        }
+      ],
+      "name": "Basic Darkness Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-015"
+    },
+    "mee-016": {
+      "routes": [
+        {
+          "product": "mee-launch-9",
+          "stamps": [
+            [],
+            [
+              "30th-anniversary"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The 30th Celebration booster Energy slot introduced the YOSHIROTTEN MEE Basic Energy designs."
+        }
+      ],
+      "name": "Basic Metal Energy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mee-016"
+    },
+    "xyp-XY27": {
+      "routes": [
+        {
+          "product": "worlds-2014",
+          "stamps": [
+            [],
+            [
+              "worlds-2014"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2014",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2014",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2014",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2014",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2014",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2014",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2014",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2014",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Champions Festival was produced for the 2014 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Champions Festival",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY27"
+    },
+    "xyp-XY91": {
+      "routes": [
+        {
+          "product": "worlds-2015",
+          "stamps": [
+            [],
+            [
+              "worlds-2015"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2015",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2015",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2015",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2015",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2015",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2015",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2015",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2015",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Champions Festival was produced for the 2015 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Champions Festival",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY91"
+    },
+    "xyp-XY176": {
+      "routes": [
+        {
+          "product": "worlds-2016",
+          "stamps": [
+            [],
+            [
+              "worlds-2016"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2016",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2016",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2016",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2016",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2016",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2016",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2016",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2016",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Champions Festival was produced for the 2016 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Champions Festival",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY176"
+    },
+    "smp-SM78": {
+      "routes": [
+        {
+          "product": "worlds-2017",
+          "stamps": [
+            [],
+            [
+              "worlds-2017"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2017",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2017",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2017",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2017",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2017",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2017",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2017",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2017",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Champions Festival was produced for the 2017 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Champions Festival",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM78"
+    },
+    "smp-SM148": {
+      "routes": [
+        {
+          "product": "worlds-2018",
+          "stamps": [
+            [],
+            [
+              "worlds-2018"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2018",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2018",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2018",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2018",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2018",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2018",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2018",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2018",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Champions Festival was produced for the 2018 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Champions Festival",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM148"
+    },
+    "smp-SM231": {
+      "routes": [
+        {
+          "product": "worlds-2019",
+          "stamps": [
+            [],
+            [
+              "worlds-2019"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2019",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2019",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2019",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2019",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2019",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2019",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2019",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2019",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Champions Festival was produced for the 2019 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Champions Festival",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM231"
+    },
+    "svp-045": {
+      "routes": [
+        {
+          "product": "worlds-2023",
+          "stamps": [
+            [],
+            [
+              "worlds-2023"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2023",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2023",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2023",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2023",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2023",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2023",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2023",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2023",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Paradise Resort was produced for the 2023 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Paradise Resort",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-045"
+    },
+    "svp-150": {
+      "routes": [
+        {
+          "product": "worlds-2024",
+          "stamps": [
+            [],
+            [
+              "worlds-2024"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2024",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2024",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2024",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2024",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2024",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2024",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2024",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2024",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Paradise Resort was produced for the 2024 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Paradise Resort",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-150"
+    },
+    "svp-224": {
+      "routes": [
+        {
+          "product": "worlds-2025",
+          "stamps": [
+            [],
+            [
+              "worlds-2025"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2025",
+              "staff"
+            ],
+            [
+              "top-thirty-two"
+            ],
+            [
+              "worlds-2025",
+              "top-thirty-two"
+            ],
+            [
+              "top-sixteen"
+            ],
+            [
+              "worlds-2025",
+              "top-sixteen"
+            ],
+            [
+              "top-eight"
+            ],
+            [
+              "worlds-2025",
+              "top-eight"
+            ],
+            [
+              "quarter-finalist"
+            ],
+            [
+              "worlds-2025",
+              "quarter-finalist"
+            ],
+            [
+              "semi-finalist"
+            ],
+            [
+              "worlds-2025",
+              "semi-finalist"
+            ],
+            [
+              "finalist"
+            ],
+            [
+              "worlds-2025",
+              "finalist"
+            ],
+            [
+              "champion"
+            ],
+            [
+              "worlds-2025",
+              "champion"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Paradise Resort was produced for the 2025 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Paradise Resort",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-224"
+    },
+    "mep-092": {
+      "routes": [
+        {
+          "product": "worlds-2026",
+          "stamps": [
+            [],
+            [
+              "worlds-2026"
+            ],
+            [
+              "staff"
+            ],
+            [
+              "worlds-2026",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Paradise Resort was produced for the 2026 World Championships. Event staff and placement marks identify separate copies where present."
+        }
+      ],
+      "name": "Paradise Resort",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-092"
+    },
+    "svp-225": {
+      "routes": [
+        {
+          "product": "worlds-celebration-attend-2025",
+          "stamps": [
+            [],
+            [
+              "worlds-2025"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Awarded for attending a participating Worlds Celebration event."
+        },
+        {
+          "product": "worlds-celebration-winner-2025",
+          "stamps": [
+            [
+              "winner"
+            ],
+            [
+              "worlds-2025",
+              "winner"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The Winner version was a separate reward for winning at a participating Worlds Celebration."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-225"
+    },
+    "mep-093": {
+      "routes": [
+        {
+          "product": "worlds-celebration-attend-2026",
+          "stamps": [
+            [],
+            [
+              "worlds-2026"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Awarded for attending a participating Worlds Celebration event."
+        },
+        {
+          "product": "worlds-celebration-winner-2026",
+          "stamps": [
+            [
+              "winner"
+            ],
+            [
+              "worlds-2026",
+              "winner"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The Winner version was a separate reward for winning at a participating Worlds Celebration."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-093"
+    },
+    "mep-028": {
+      "routes": [
+        {
+          "product": "ace-trainer-reward-2025",
+          "stamps": [
+            [
+              "ace-trainer"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The Ace Trainer-stamped copy was issued through the Championship Reward Scheme."
+        }
+      ],
+      "name": "Celebratory Fanfare",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-028"
+    },
+    "mep-120": {
+      "routes": [
+        {
+          "product": "ace-trainer-reward-2026",
+          "stamps": [
+            [
+              "ace-trainer"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The Ace Trainer-stamped copy was issued through the Championship Reward Scheme."
+        }
+      ],
+      "name": "Celebratory Fanfare",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-120"
+    },
+    "mep-Museum": {
+      "routes": [
+        {
+          "product": "museum-popup",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "jumbo"
+            }
+          ],
+          "detail": "The oversized Pikachu was given with qualifying purchases of collaboration merchandise at the museum pop-up."
+        },
+        {
+          "product": "museum-retail",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "jumbo"
+            }
+          ],
+          "detail": "Participating shops also offered this oversized card as a purchase bonus."
+        }
+      ],
+      "name": "Pikachu at the Museum",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-Museum"
+    },
+    "svp-191": {
+      "routes": [
+        {
+          "product": "grand-adventure",
+          "stamps": [
+            [
+              "horizons"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "One of the two fixed standard-size promos in the box, both bearing the Pokémon Horizons logo."
+        },
+        {
+          "product": "horizons-uk-svp-191",
+          "stamps": [
+            [
+              "horizons"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Also offered as a bonus with qualifying Pokémon TCG purchases, while supplies lasted."
+        }
+      ],
+      "name": "Sprigatito",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-191"
+    },
+    "svp-192": {
+      "routes": [
+        {
+          "product": "grand-adventure",
+          "stamps": [
+            [
+              "horizons"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "One of the two fixed standard-size promos in the box, both bearing the Pokémon Horizons logo."
+        },
+        {
+          "product": "horizons-uk-svp-192",
+          "stamps": [
+            [
+              "horizons"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Also offered as a bonus with qualifying Pokémon TCG purchases, while supplies lasted."
+        }
+      ],
+      "name": "Fuecoco",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-192"
+    },
+    "svp-500": {
+      "routes": [
+        {
+          "product": "terapagos-grand-adventure",
+          "stamps": [
+            [
+              "horizons"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "jumbo"
+            }
+          ],
+          "detail": "Terapagos & Friends was the oversized promo in the box. It carries the Pokémon Horizons logo."
+        }
+      ],
+      "name": "Terapagos & Friends",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-500"
+    },
+    "svp-105": {
+      "routes": [
+        {
+          "product": "battle-academy-armarouge",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Armarouge practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Armarouge ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-105"
+    },
+    "svp-106": {
+      "routes": [
+        {
+          "product": "battle-academy-pikachu",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Pikachu practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Pikachu ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-106"
+    },
+    "svp-107": {
+      "routes": [
+        {
+          "product": "battle-academy-pikachu",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Pikachu practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Mareep",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-107"
+    },
+    "svp-108": {
+      "routes": [
+        {
+          "product": "battle-academy-pikachu",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Pikachu practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Flaaffy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-108"
+    },
+    "svp-109": {
+      "routes": [
+        {
+          "product": "battle-academy-pikachu",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Pikachu practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Ampharos",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-109"
+    },
+    "svp-110": {
+      "routes": [
+        {
+          "product": "battle-academy-darkrai",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Darkrai practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Darkrai ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-110"
+    },
+    "svp-111": {
+      "routes": [
+        {
+          "product": "battle-academy-darkrai",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Darkrai practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Pawniard",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-111"
+    },
+    "svp-112": {
+      "routes": [
+        {
+          "product": "battle-academy-darkrai",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Darkrai practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Bisharp",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-112"
+    },
+    "svp-113": {
+      "routes": [
+        {
+          "product": "battle-academy-darkrai",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Included in the Darkrai practice deck. The deck numbers guide the order for the practice game."
+        }
+      ],
+      "name": "Kingambit",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-113"
+    },
+    "smp-SM127": {
+      "routes": [
+        {
+          "product": "sm-sandslash-ninetales-kit",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed in the corresponding fixed Alolan Sandslash or Alolan Ninetales half-deck. The deck-numbered and foil variants are Trainer Kit cards."
+        }
+      ],
+      "name": "Alolan Sandslash",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM127"
+    },
+    "smp-SM128": {
+      "routes": [
+        {
+          "product": "sm-sandslash-ninetales-kit",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed in the corresponding fixed Alolan Sandslash or Alolan Ninetales half-deck. The deck-numbered and foil variants are Trainer Kit cards."
+        }
+      ],
+      "name": "Alolan Ninetales",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM128"
+    },
+    "smp-SM65": {
+      "routes": [
+        {
+          "product": "sun-moon-special-SM65",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The regular catalog printing was distributed in this product. Separately marked editions can have other origins."
+        }
+      ],
+      "name": "Alolan Raichu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM65"
+    },
+    "smp-SM186": {
+      "routes": [
+        {
+          "product": "sun-moon-special-SM186",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The regular catalog printing was distributed in this product. Separately marked editions can have other origins."
+        }
+      ],
+      "name": "Flareon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM186"
+    },
+    "smp-SM170": {
+      "routes": [
+        {
+          "product": "sun-moon-special-SM170",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The regular catalog printing was distributed in this product. Separately marked editions can have other origins."
+        }
+      ],
+      "name": "Detective Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM170"
+    },
+    "smp-SM190": {
+      "routes": [
+        {
+          "product": "detective-pikachu-theatre",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The theatrical release was the original distribution for the regular SM190. The later home-media copy has a separate stamp and foil."
+        }
+      ],
+      "name": "Detective Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM190"
+    },
+    "smp-SM198": {
+      "routes": [
+        {
+          "product": "detective-pikachu-store-events",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The regular promo was distributed during retailer events tied to the film. The stamped copies are associated with the On the Case Figure Collection."
+        }
+      ],
+      "name": "Bulbasaur",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM198"
+    },
+    "smp-SM199": {
+      "routes": [
+        {
+          "product": "detective-pikachu-store-events",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The regular promo was distributed during retailer events tied to the film. The stamped copies are associated with the On the Case Figure Collection."
+        }
+      ],
+      "name": "Psyduck",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM199"
+    },
+    "smp-SM200": {
+      "routes": [
+        {
+          "product": "detective-pikachu-store-events",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The regular promo was distributed during retailer events tied to the film. The stamped copies are associated with the On the Case Figure Collection."
+        }
+      ],
+      "name": "Snubbull",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM200"
+    },
+    "svp-101": {
+      "routes": [
+        {
+          "product": "pikachu-svp-101",
+          "stamps": [
+            [],
+            [
+              "play-pokemon"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "A play event attendance promo. Separately stamped copies come from other campaigns."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-101"
+    },
+    "svp-190": {
+      "routes": [
+        {
+          "product": "pikachu-svp-190",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "A play event attendance promo. Separately stamped copies come from other campaigns."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-190"
+    },
+    "svp-007": {
+      "routes": [
+        {
+          "product": "svp-hawlucha-build-battle",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The English prerelease Hawlucha was included with Scarlet & Violet Build & Battle. The distinct Mexican purchase promo was Latin American Spanish."
+        },
+        {
+          "product": "svp-hawlucha-staff",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "A separate Staff-stamped copy was allocated to event staff."
+        }
+      ],
+      "name": "Hawlucha",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-007"
+    },
+    "svp-209": {
+      "routes": [
+        {
+          "product": "regular-etb-svp-209",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The box includes the full-art Thundurus promo separately from the booster packs."
+        },
+        {
+          "product": "center-etb-svp-209",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The Pokémon Center box included the separately stamped copy."
+        }
+      ],
+      "name": "Thundurus",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-209"
+    },
+    "svp-210": {
+      "routes": [
+        {
+          "product": "regular-etb-svp-210",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The box includes the full-art Tornadus promo separately from the booster packs."
+        },
+        {
+          "product": "center-etb-svp-210",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The Pokémon Center box included the separately stamped copy."
+        }
+      ],
+      "name": "Tornadus",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-210"
+    },
+    "svp-216": {
+      "routes": [
+        {
+          "product": "rocket-fall-mewtwo",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "The tin’s featured promo has its own collector number. The earlier Team Rocket’s Mewtwo ex Box promo is SVP 205."
+        }
+      ],
+      "name": "Team Rocket's Mewtwo ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-216"
+    },
+    "xyp-XY01": {
+      "routes": [
+        {
+          "product": "numbered-xyp-chespin-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Chespin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY01"
+    },
+    "xyp-XY02": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fennekin-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Fennekin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY02"
+    },
+    "xyp-XY03": {
+      "routes": [
+        {
+          "product": "numbered-xyp-froakie-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Froakie",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY03"
+    },
+    "xyp-XY04": {
+      "routes": [
+        {
+          "product": "numbered-xyp-sylveon-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sylveon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY04"
+    },
+    "xyp-XY05": {
+      "routes": [
+        {
+          "product": "numbered-xyp-xerneas-figure-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Xerneas",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY05"
+    },
+    "xyp-XY06": {
+      "routes": [
+        {
+          "product": "numbered-xyp-yveltal-figure-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Yveltal",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY06"
+    },
+    "xyp-XY07": {
+      "routes": [
+        {
+          "product": "numbered-xyp-legends-of-kalos-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Xerneas EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY07"
+    },
+    "xyp-XY08": {
+      "routes": [
+        {
+          "product": "numbered-xyp-legends-of-kalos-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Yveltal EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY08"
+    },
+    "xyp-XY09": {
+      "routes": [
+        {
+          "product": "numbered-xyp-garchomp-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Garchomp EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY09"
+    },
+    "xyp-XY10": {
+      "routes": [
+        {
+          "product": "numbered-xyp-flashfire-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-flashfire-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Dragalge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY10"
+    },
+    "xyp-XY11": {
+      "routes": [
+        {
+          "product": "numbered-xyp-flashfire-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Skiddo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY11"
+    },
+    "xyp-XY12": {
+      "routes": [
+        {
+          "product": "numbered-xyp-flashfire-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Honedge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY12"
+    },
+    "xyp-XY13": {
+      "routes": [
+        {
+          "product": "numbered-xyp-furious-fists-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-furious-fists-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Machamp",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY13"
+    },
+    "xyp-XY14": {
+      "routes": [
+        {
+          "product": "numbered-xyp-furious-fists-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Trevenant",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY14"
+    },
+    "xyp-XY15": {
+      "routes": [
+        {
+          "product": "numbered-xyp-furious-fists-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Slurpuff",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY15"
+    },
+    "xyp-XY16": {
+      "routes": [
+        {
+          "product": "numbered-xyp-furious-fists-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Gogoat",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY16"
+    },
+    "xyp-XY17": {
+      "routes": [
+        {
+          "product": "numbered-xyp-charizard-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY17"
+    },
+    "xyp-XY18": {
+      "routes": [
+        {
+          "product": "numbered-xyp-kalos-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Chesnaught EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY18"
+    },
+    "xyp-XY19": {
+      "routes": [
+        {
+          "product": "numbered-xyp-kalos-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Delphox EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY19"
+    },
+    "xyp-XY20": {
+      "routes": [
+        {
+          "product": "numbered-xyp-kalos-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Greninja EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY20"
+    },
+    "xyp-XY21": {
+      "routes": [
+        {
+          "product": "numbered-xyp-phantom-forces-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-phantom-forces-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Bronzong",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY21"
+    },
+    "xyp-XY22": {
+      "routes": [
+        {
+          "product": "numbered-xyp-phantom-forces-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Darkrai",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY22"
+    },
+    "xyp-XY23": {
+      "routes": [
+        {
+          "product": "numbered-xyp-phantom-forces-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Shiftry",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY23"
+    },
+    "xyp-XY24": {
+      "routes": [
+        {
+          "product": "numbered-xyp-phantom-forces-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Greninja",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY24"
+    },
+    "xyp-XY25": {
+      "routes": [
+        {
+          "product": "numbered-xyp-krookodile-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Krookodile EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY25"
+    },
+    "xyp-XY26": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pyroar-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pyroar",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY26"
+    },
+    "xyp-XY28": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ex-power-trio-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Venusaur EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY28"
+    },
+    "xyp-XY29": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ex-power-trio-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY29"
+    },
+    "xyp-XY30": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ex-power-trio-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Blastoise EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY30"
+    },
+    "xyp-XY31": {
+      "routes": [
+        {
+          "product": "numbered-xyp-battle-arena-decks%3A-xerneas-vs-yveltal",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Xerneas",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY31"
+    },
+    "xyp-XY32": {
+      "routes": [
+        {
+          "product": "numbered-xyp-battle-arena-decks%3A-xerneas-vs-yveltal",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Yveltal",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY32"
+    },
+    "xyp-XY33": {
+      "routes": [
+        {
+          "product": "numbered-xyp-battle-arena-decks%3A-xerneas-vs-yveltal",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Trevor",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY33"
+    },
+    "xyp-XY34": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-metagross-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Metagross EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY34"
+    },
+    "xyp-XY35": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-metagross-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Metagross EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY35"
+    },
+    "xyp-XY36": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoenn-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Treecko",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY36"
+    },
+    "xyp-XY37": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoenn-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Torchic",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY37"
+    },
+    "xyp-XY38": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoenn-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mudkip",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY38"
+    },
+    "xyp-XY39": {
+      "routes": [
+        {
+          "product": "numbered-xyp-primal-clash-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-primal-clash-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Kingdra",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY39"
+    },
+    "xyp-XY40": {
+      "routes": [
+        {
+          "product": "numbered-xyp-primal-clash-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ditto",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY40"
+    },
+    "xyp-XY41": {
+      "routes": [
+        {
+          "product": "numbered-xyp-legends-of-hoenn-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kyogre EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY41"
+    },
+    "xyp-XY42": {
+      "routes": [
+        {
+          "product": "numbered-xyp-legends-of-hoenn-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Groudon EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY42"
+    },
+    "xyp-XY43": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-diancie-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Diancie EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY43"
+    },
+    "xyp-XY44": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-diancie-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Diancie EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY44"
+    },
+    "xyp-XY45": {
+      "routes": [
+        {
+          "product": "numbered-xyp-gallade-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Gallade EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY45"
+    },
+    "xyp-XY46": {
+      "routes": [
+        {
+          "product": "numbered-xyp-roaring-skies-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-roaring-skies-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Altaria",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY46"
+    },
+    "xyp-XY47": {
+      "routes": [
+        {
+          "product": "numbered-xyp-roaring-skies-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Heliolisk",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY47"
+    },
+    "xyp-XY48": {
+      "routes": [
+        {
+          "product": "numbered-xyp-roaring-skies-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Meowstic",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY48"
+    },
+    "xyp-XY49": {
+      "routes": [
+        {
+          "product": "numbered-xyp-roaring-skies-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Regirock",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY49"
+    },
+    "xyp-XY50": {
+      "routes": [
+        {
+          "product": "numbered-xyp-roaring-skies-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pangoro",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY50"
+    },
+    "xyp-XY51": {
+      "routes": [
+        {
+          "product": "numbered-xyp-primal-kyogre-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kyogre",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY51"
+    },
+    "xyp-XY52": {
+      "routes": [
+        {
+          "product": "numbered-xyp-primal-groudon-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Groudon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY52"
+    },
+    "xyp-XY53": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoenn-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sceptile EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY53"
+    },
+    "xyp-XY54": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoenn-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Blaziken EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY54"
+    },
+    "xyp-XY55": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoenn-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Swampert EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY55"
+    },
+    "xyp-XY56": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ancient-origins-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Blissey",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY56"
+    },
+    "xyp-XY57": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ancient-origins-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Fearow",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY57"
+    },
+    "xyp-XY58": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ancient-origins-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Malamar",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY58"
+    },
+    "xyp-XY59": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ancient-origins-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Salamence",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY59"
+    },
+    "xyp-XY60": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ancient-origins-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-ancient-origins-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Gyarados",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY60"
+    },
+    "xyp-XY61": {
+      "routes": [
+        {
+          "product": "numbered-xyp-flygon-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Flygon EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY61"
+    },
+    "xyp-XY62": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-absol-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Absol EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY62"
+    },
+    "xyp-XY63": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-absol-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Absol EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY63"
+    },
+    "xyp-XY64": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-rayquaza-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rayquaza",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY64"
+    },
+    "xyp-XY65": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-latios-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latios",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY65"
+    },
+    "xyp-XY66": {
+      "routes": [
+        {
+          "product": "numbered-xyp-rayquaza-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rayquaza EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY66"
+    },
+    "xyp-XY67": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakthrough-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Jirachi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY67"
+    },
+    "xyp-XY67a": {
+      "routes": [
+        {
+          "product": "numbered-xyp-premium-trainer's-xy-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Jirachi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY67a"
+    },
+    "xyp-XY68": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakthrough-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-breakthrough-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Chesnaught",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY68"
+    },
+    "xyp-XY69": {
+      "routes": [
+        {
+          "product": "numbered-xyp-shiny-rayquaza-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rayquaza EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY69"
+    },
+    "xyp-XY70": {
+      "routes": [
+        {
+          "product": "numbered-xyp-tyrantrum-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tyrantrum EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY70"
+    },
+    "xyp-XY71": {
+      "routes": [
+        {
+          "product": "numbered-xyp-powers-beyond-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Hoopa EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY71"
+    },
+    "xyp-XY72": {
+      "routes": [
+        {
+          "product": "numbered-xyp-powers-beyond-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latios EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY72"
+    },
+    "xyp-XY73": {
+      "routes": [
+        {
+          "product": "numbered-xyp-powers-beyond-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rayquaza EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY73"
+    },
+    "xyp-XY74": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoopa-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Reshiram",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY74"
+    },
+    "xyp-XY75": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pikachu-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Palkia",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY75"
+    },
+    "xyp-XY76": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pikachu-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zekrom",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY76"
+    },
+    "xyp-XY77": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoopa-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dialga",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY77"
+    },
+    "xyp-XY78": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pikachu-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latias",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY78"
+    },
+    "xyp-XY79": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoopa-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latios",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY79"
+    },
+    "xyp-XY80": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pikachu-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Black Kyurem",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY80"
+    },
+    "xyp-XY81": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoopa-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "White Kyurem",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY81"
+    },
+    "xyp-XY82": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pikachu-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Regigigas",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY82"
+    },
+    "xyp-XY83": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoopa-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Arceus",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY83"
+    },
+    "xyp-XY84": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pikachu-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY84"
+    },
+    "xyp-XY85": {
+      "routes": [
+        {
+          "product": "numbered-xyp-hoopa-ex-legendary-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Hoopa EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY85"
+    },
+    "xyp-XY86": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-blaziken-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Blaziken EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY86"
+    },
+    "xyp-XY87": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-swampert-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Swampert EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY87"
+    },
+    "xyp-XY88": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakthrough-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Chespin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY88"
+    },
+    "xyp-XY89": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakthrough-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY89"
+    },
+    "xyp-XY90": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakthrough-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Hoopa",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY90"
+    },
+    "xyp-XY92": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakthrough-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sableye",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY92"
+    },
+    "xyp-XY93": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakthrough-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Celebi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY93"
+    },
+    "xyp-XY94": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakpoint-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-breakpoint-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Trevenant",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY94"
+    },
+    "xyp-XY95": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakpoint-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY95"
+    },
+    "xyp-XY96": {
+      "routes": [
+        {
+          "product": "numbered-xyp-breakpoint-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Umbreon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY96"
+    },
+    "xyp-XY97": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-aerodactyl-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Aerodactyl EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY97"
+    },
+    "xyp-XY98": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-aerodactyl-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Aerodactyl EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY98"
+    },
+    "xyp-XY99": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-aerodactyl-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Aerodactyl Spirit Link",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY99"
+    },
+    "xyp-XY100": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-mewtwo-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY100"
+    },
+    "xyp-XY101": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-mewtwo-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY101"
+    },
+    "xyp-XY102": {
+      "routes": [
+        {
+          "product": "numbered-xyp-aurorus-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Aurorus EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY102"
+    },
+    "xyp-XY103": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-mawile-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mawile EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY103"
+    },
+    "xyp-XY104": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-mawile-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Mawile EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY104"
+    },
+    "xyp-XY105": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-mawile-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mawile Spirit Link",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY105"
+    },
+    "xyp-XY106": {
+      "routes": [
+        {
+          "product": "numbered-xyp-triple-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Gyarados EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY106"
+    },
+    "xyp-XY107": {
+      "routes": [
+        {
+          "product": "numbered-xyp-triple-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY107"
+    },
+    "xyp-XY108": {
+      "routes": [
+        {
+          "product": "numbered-xyp-triple-power-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Machamp EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY108"
+    },
+    "xyp-XY109": {
+      "routes": [
+        {
+          "product": "numbered-xyp-shiny-mega-gyarados-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Gyarados",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY109"
+    },
+    "xyp-XY110": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94mew",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mew",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY110"
+    },
+    "xyp-XY111": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94celebi",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Celebi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY111"
+    },
+    "xyp-XY112": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94jirachi",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Jirachi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY112"
+    },
+    "xyp-XY113": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94manaphy",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Manaphy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY113"
+    },
+    "xyp-XY114": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94darkrai",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Darkrai",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY114"
+    },
+    "xyp-XY115": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94shaymin",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Shaymin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY115"
+    },
+    "xyp-XY116": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94arceus",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Arceus",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY116"
+    },
+    "xyp-XY117": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94victini",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Victini",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY117"
+    },
+    "xyp-XY118": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94keldeo",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Keldeo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY118"
+    },
+    "xyp-XY119": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94genesect",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Genesect",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY119"
+    },
+    "xyp-XY120": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mythical-pok%C3%A9mon-collection%E2%80%94meloetta",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Meloetta",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY120"
+    },
+    "xyp-XY121": {
+      "routes": [
+        {
+          "product": "numbered-xyp-charizard-ex-red-%26-blue-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY121"
+    },
+    "xyp-XY122": {
+      "routes": [
+        {
+          "product": "numbered-xyp-blastoise-ex-red-%26-blue-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Blastoise EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY122"
+    },
+    "xyp-XY123": {
+      "routes": [
+        {
+          "product": "numbered-xyp-venusaur-ex-red-%26-blue-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Venusaur EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY123"
+    },
+    "xyp-XY124": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pikachu-ex-red-%26-blue-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY124"
+    },
+    "xyp-XY125": {
+      "routes": [
+        {
+          "product": "numbered-xyp-super-premium-collection-%E2%80%93-mew-and-mewtwo",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY125"
+    },
+    "xyp-XY126": {
+      "routes": [
+        {
+          "product": "numbered-xyp-super-premium-collection-%E2%80%93-mew-and-mewtwo",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mew EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY126"
+    },
+    "xyp-XY127": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fates-collide-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-fates-collide-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Moltres",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY127"
+    },
+    "xyp-XY128": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fates-collide-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-fates-collide-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "White Kyurem",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY128"
+    },
+    "xyp-XY129": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fates-collide-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-fates-collide-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Zygarde",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY129"
+    },
+    "xyp-XY130": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fates-collide-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-fates-collide-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Tyranitar",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY130"
+    },
+    "xyp-XY131": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fates-collide-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pansear",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY131"
+    },
+    "xyp-XY132": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fates-collide-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Gastly",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY132"
+    },
+    "xyp-XY133": {
+      "routes": [
+        {
+          "product": "numbered-xyp-ash-greninja-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ash Greninja EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY133"
+    },
+    "xyp-XY134": {
+      "routes": [
+        {
+          "product": "numbered-xyp-break-evolution-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Empoleon BREAK",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY134"
+    },
+    "xyp-XY135": {
+      "routes": [
+        {
+          "product": "numbered-xyp-break-evolution-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Beheeyem BREAK",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY135"
+    },
+    "xyp-XY136": {
+      "routes": [
+        {
+          "product": "numbered-xyp-break-evolution-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Noctowl BREAK",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY136"
+    },
+    "xyp-XY137": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fates-collide-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Vivillon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY137"
+    },
+    "xyp-XY138": {
+      "routes": [
+        {
+          "product": "numbered-xyp-fates-collide-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Froakie",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY138"
+    },
+    "xyp-XY139": {
+      "routes": [
+        {
+          "product": "numbered-xyp-steam-siege-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Floette",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY139"
+    },
+    "xyp-XY140": {
+      "routes": [
+        {
+          "product": "numbered-xyp-steam-siege-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lucario",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY140"
+    },
+    "xyp-XY141": {
+      "routes": [
+        {
+          "product": "numbered-xyp-steam-siege-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rayquaza",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY141"
+    },
+    "xyp-XY142": {
+      "routes": [
+        {
+          "product": "numbered-xyp-steam-siege-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Azelf",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY142"
+    },
+    "xyp-XY143": {
+      "routes": [
+        {
+          "product": "numbered-xyp-shiny-mega-gyarados-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Magikarp",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY143"
+    },
+    "xyp-XY144": {
+      "routes": [
+        {
+          "product": "numbered-xyp-steam-siege-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-steam-siege-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Yanmega",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY144"
+    },
+    "xyp-XY145": {
+      "routes": [
+        {
+          "product": "numbered-xyp-steam-siege-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-steam-siege-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Volcanion",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY145"
+    },
+    "xyp-XY146": {
+      "routes": [
+        {
+          "product": "numbered-xyp-steam-siege-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-steam-siege-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Clawitzer",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY146"
+    },
+    "xyp-XY147": {
+      "routes": [
+        {
+          "product": "numbered-xyp-steam-siege-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-xyp-steam-siege-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Hoopa",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY147"
+    },
+    "xyp-XY148": {
+      "routes": [
+        {
+          "product": "numbered-xyp-generations-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Shaymin EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY148"
+    },
+    "xyp-XY149": {
+      "routes": [
+        {
+          "product": "numbered-xyp-shiny-kalos-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Xerneas EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY149"
+    },
+    "xyp-XY150": {
+      "routes": [
+        {
+          "product": "numbered-xyp-shiny-kalos-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Yveltal EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY150"
+    },
+    "xyp-XY150a": {
+      "routes": [
+        {
+          "product": "numbered-xyp-premium-trainer's-xy-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Yveltal-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY150a"
+    },
+    "xyp-XY151": {
+      "routes": [
+        {
+          "product": "numbered-xyp-shiny-kalos-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zygarde EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY151"
+    },
+    "xyp-XY152": {
+      "routes": [
+        {
+          "product": "numbered-xyp-zygarde-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zygarde",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY152"
+    },
+    "xyp-XY153": {
+      "routes": [
+        {
+          "product": "numbered-xyp-break-evolution-box%3A-ho-oh-and-lugia",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ho Oh",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY153"
+    },
+    "xyp-XY154": {
+      "routes": [
+        {
+          "product": "numbered-xyp-break-evolution-box%3A-ho-oh-and-lugia",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ho-Oh BREAK",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY154"
+    },
+    "xyp-XY155": {
+      "routes": [
+        {
+          "product": "numbered-xyp-break-evolution-box%3A-ho-oh-and-lugia",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Wobbuffet BREAK",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY155"
+    },
+    "xyp-XY156": {
+      "routes": [
+        {
+          "product": "numbered-xyp-break-evolution-box%3A-ho-oh-and-lugia",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lugia",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY156"
+    },
+    "xyp-XY157": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-beedrill-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Beedrill EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY157"
+    },
+    "xyp-XY158": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-beedrill-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Beedrill-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY158"
+    },
+    "xyp-XY159": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-beedrill-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Beedrill Spirit Link",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY159"
+    },
+    "xyp-XY160": {
+      "routes": [
+        {
+          "product": "numbered-xyp-evolutions-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Black Kyurem",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY160"
+    },
+    "xyp-XY161": {
+      "routes": [
+        {
+          "product": "numbered-xyp-evolutions-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Braixen",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY161"
+    },
+    "xyp-XY162": {
+      "routes": [
+        {
+          "product": "numbered-xyp-evolutions-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Greninja",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY162"
+    },
+    "xyp-XY163": {
+      "routes": [
+        {
+          "product": "numbered-xyp-evolutions-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Weezing",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY163"
+    },
+    "xyp-XY164": {
+      "routes": [
+        {
+          "product": "numbered-xyp-collector-chest-2016",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Volcanion",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY164"
+    },
+    "xyp-XY165": {
+      "routes": [
+        {
+          "product": "numbered-xyp-collector-chest-2016",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Magearna",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY165"
+    },
+    "xyp-XY166": {
+      "routes": [
+        {
+          "product": "numbered-xyp-collector-chest-2016",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Gengar-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY166"
+    },
+    "xyp-XY167": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-garchomp-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Garchomp-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY167"
+    },
+    "xyp-XY168": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-garchomp-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Garchomp-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY168"
+    },
+    "xyp-XY169": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-garchomp-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Garchomp Spirit Link",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY169"
+    },
+    "xyp-XY170": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-salamence-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Salamence EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY170"
+    },
+    "xyp-XY171": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-salamence-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Salamence-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY171"
+    },
+    "xyp-XY172": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-salamence-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Salamence Spirit Link",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY172"
+    },
+    "xyp-XY173": {
+      "routes": [
+        {
+          "product": "numbered-xyp-battle-heart-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Volcanion EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY173"
+    },
+    "xyp-XY174": {
+      "routes": [
+        {
+          "product": "numbered-xyp-battle-heart-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY174"
+    },
+    "xyp-XY175": {
+      "routes": [
+        {
+          "product": "numbered-xyp-battle-heart-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Magearna-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY175"
+    },
+    "xyp-XY177": {
+      "routes": [
+        {
+          "product": "numbered-xyp-battle-arena-decks%3A-keldeo-vs-rayquaza",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Karen",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY177"
+    },
+    "xyp-XY177a": {
+      "routes": [
+        {
+          "product": "numbered-xyp-premium-trainer's-xy-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Karen",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY177a"
+    },
+    "xyp-XY178": {
+      "routes": [
+        {
+          "product": "numbered-xyp-alola-collector%E2%80%99s-pin-2-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Absol",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY178"
+    },
+    "xyp-XY179": {
+      "routes": [
+        {
+          "product": "numbered-xyp-snorlax-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Snorlax",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY179"
+    },
+    "xyp-XY180": {
+      "routes": [
+        {
+          "product": "numbered-xyp-arcanine-break-evolution-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Arcanine BREAK",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY180"
+    },
+    "xyp-XY181": {
+      "routes": [
+        {
+          "product": "numbered-xyp-arcanine-break-evolution-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Crobat BREAK",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY181"
+    },
+    "xyp-XY182": {
+      "routes": [
+        {
+          "product": "numbered-xyp-arcanine-break-evolution-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mandibuzz BREAK",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY182"
+    },
+    "xyp-XY183": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mewtwo-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY183"
+    },
+    "xyp-XY184": {
+      "routes": [
+        {
+          "product": "numbered-xyp-giratina-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Giratina",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY184"
+    },
+    "xyp-XY185": {
+      "routes": [
+        {
+          "product": "numbered-xyp-volcanion-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Volcanion",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY185"
+    },
+    "xyp-XY186": {
+      "routes": [
+        {
+          "product": "numbered-xyp-magearna-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Magearna",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY186"
+    },
+    "xyp-XY187": {
+      "routes": [
+        {
+          "product": "numbered-xyp-volcanion-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Celebi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY187"
+    },
+    "xyp-XY188": {
+      "routes": [
+        {
+          "product": "numbered-xyp-magearna-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Shaymin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY188"
+    },
+    "xyp-XY189": {
+      "routes": [
+        {
+          "product": "numbered-xyp-volcanion-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Victini",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY189"
+    },
+    "xyp-XY190": {
+      "routes": [
+        {
+          "product": "numbered-xyp-magearna-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Manaphy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY190"
+    },
+    "xyp-XY191": {
+      "routes": [
+        {
+          "product": "numbered-xyp-volcanion-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Keldeo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY191"
+    },
+    "xyp-XY192": {
+      "routes": [
+        {
+          "product": "numbered-xyp-magearna-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mew",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY192"
+    },
+    "xyp-XY193": {
+      "routes": [
+        {
+          "product": "numbered-xyp-magearna-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Meloetta",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY193"
+    },
+    "xyp-XY194": {
+      "routes": [
+        {
+          "product": "numbered-xyp-volcanion-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Darkrai",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY194"
+    },
+    "xyp-XY195": {
+      "routes": [
+        {
+          "product": "numbered-xyp-volcanion-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Jirachi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY195"
+    },
+    "xyp-XY196": {
+      "routes": [
+        {
+          "product": "numbered-xyp-magearna-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Genesect",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY196"
+    },
+    "xyp-XY197": {
+      "routes": [
+        {
+          "product": "numbered-xyp-magearna-mythical-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Arceus",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY197"
+    },
+    "xyp-XY198": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-camerupt-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Camerupt-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY198"
+    },
+    "xyp-XY198a": {
+      "routes": [
+        {
+          "product": "numbered-xyp-premium-trainer's-xy-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Camerupt-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY198a"
+    },
+    "xyp-XY199": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-camerupt-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Camerupt Spirit Link",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY199"
+    },
+    "xyp-XY200": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-sharpedo-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Sharpedo-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY200"
+    },
+    "xyp-XY200a": {
+      "routes": [
+        {
+          "product": "numbered-xyp-premium-trainer's-xy-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "M Sharpedo-EX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY200a"
+    },
+    "xyp-XY201": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-sharpedo-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sharpedo Spirit Link",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY201"
+    },
+    "xyp-XY202": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-1%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY202"
+    },
+    "xyp-XY203": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-1%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Gym Badge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY203"
+    },
+    "xyp-XY204": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-1%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Gym Badge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY204"
+    },
+    "xyp-XY205": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-2%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Gym Badge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY205"
+    },
+    "xyp-XY206": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-2%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Gym Badge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY206"
+    },
+    "xyp-XY207": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-2%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Gym Badge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY207"
+    },
+    "xyp-XY208": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-3%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Gym Badge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY208"
+    },
+    "xyp-XY209": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-3%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Gym Badge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY209"
+    },
+    "xyp-XY210": {
+      "routes": [
+        {
+          "product": "numbered-xyp-pok%C3%A9mon-league-(evolutions-season-3%3B-2016-2017-cycle)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Gym Badge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY210"
+    },
+    "xyp-XY211": {
+      "routes": [
+        {
+          "product": "numbered-xyp-mega-powers-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lucario Spirit Link",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/xyp-XY211"
+    },
+    "smp-SM01": {
+      "routes": [
+        {
+          "product": "numbered-smp-alola-collection-(moon)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rowlet",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM01"
+    },
+    "smp-SM02": {
+      "routes": [
+        {
+          "product": "numbered-smp-alola-collection-(sun)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Litten",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM02"
+    },
+    "smp-SM03": {
+      "routes": [
+        {
+          "product": "numbered-smp-alola-collection-(moon)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Popplio",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM03"
+    },
+    "smp-SM04": {
+      "routes": [
+        {
+          "product": "numbered-smp-target-pok%C3%A9mon-sun-and-moon-launch-event-(november-19%2C-2016)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM04"
+    },
+    "smp-SM05": {
+      "routes": [
+        {
+          "product": "numbered-smp-snorlax-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Snorlax GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM05"
+    },
+    "smp-SM06": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rockruff",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM06"
+    },
+    "smp-SM07": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikipek",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM07"
+    },
+    "smp-SM08": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Litten",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM08"
+    },
+    "smp-SM09": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Togedemaru",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM09"
+    },
+    "smp-SM10": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-sun-%26-moon-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Shiinotic",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM10"
+    },
+    "smp-SM11": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-sun-%26-moon-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Bruxish",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM11"
+    },
+    "smp-SM12": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-sun-%26-moon-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Passimian",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM12"
+    },
+    "smp-SM13": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-sun-%26-moon-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Oranguru",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM13"
+    },
+    "smp-SM14": {
+      "routes": [
+        {
+          "product": "numbered-smp-lycanroc-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lycanroc GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM14"
+    },
+    "smp-SM15": {
+      "routes": [
+        {
+          "product": "numbered-smp-zygarde-complete-forme-pin-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zygarde",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM15"
+    },
+    "smp-SM16": {
+      "routes": [
+        {
+          "product": "numbered-smp-legends-of-alola-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Solgaleo GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM16"
+    },
+    "smp-SM17": {
+      "routes": [
+        {
+          "product": "numbered-smp-legends-of-alola-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lunala GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM17"
+    },
+    "smp-SM18": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-guardians-rising-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Alolan Sandslash",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM18"
+    },
+    "smp-SM19": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-guardians-rising-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Oricorio",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM19"
+    },
+    "smp-SM20": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-guardians-rising-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Mudsdale",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM20"
+    },
+    "smp-SM21": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-guardians-rising-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Drampa",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM21"
+    },
+    "smp-SM22": {
+      "routes": [
+        {
+          "product": "numbered-smp-spring-2017-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rowlet",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM22"
+    },
+    "smp-SM23": {
+      "routes": [
+        {
+          "product": "numbered-smp-spring-2017-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Litten",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM23"
+    },
+    "smp-SM24": {
+      "routes": [
+        {
+          "product": "numbered-smp-spring-2017-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Popplio",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM24"
+    },
+    "smp-SM25": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lurantis",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM25"
+    },
+    "smp-SM26": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tsareena",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM26"
+    },
+    "smp-SM27": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Turtonator",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM27"
+    },
+    "smp-SM28": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Vikavolt",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM28"
+    },
+    "smp-SM29": {
+      "routes": [
+        {
+          "product": "numbered-smp-mimikyu-pin-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mimikyu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM29"
+    },
+    "smp-SM30": {
+      "routes": [
+        {
+          "product": "numbered-smp-tapu-koko-figure-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tapu Koko",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM30"
+    },
+    "smp-SM31": {
+      "routes": [
+        {
+          "product": "numbered-smp-tapu-koko-pin-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tapu Koko",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM31"
+    },
+    "smp-SM32": {
+      "routes": [
+        {
+          "product": "numbered-smp-island-guardians-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tapu Bulu GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM32"
+    },
+    "smp-SM33": {
+      "routes": [
+        {
+          "product": "numbered-smp-island-guardians-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tapu Koko GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM33"
+    },
+    "smp-SM34": {
+      "routes": [
+        {
+          "product": "numbered-smp-bewear-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Bewear GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM34"
+    },
+    "smp-SM35": {
+      "routes": [
+        {
+          "product": "numbered-smp-espeon-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Espeon GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM35"
+    },
+    "smp-SM36": {
+      "routes": [
+        {
+          "product": "numbered-smp-umbreon-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Umbreon GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM36"
+    },
+    "smp-SM37": {
+      "routes": [
+        {
+          "product": "numbered-smp-decidueye-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Decidueye GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM37"
+    },
+    "smp-SM38": {
+      "routes": [
+        {
+          "product": "numbered-smp-incineroar-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Incineroar GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM38"
+    },
+    "smp-SM39": {
+      "routes": [
+        {
+          "product": "numbered-smp-primarina-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Primarina GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM39"
+    },
+    "smp-SM40": {
+      "routes": [
+        {
+          "product": "numbered-smp-burning-shadows-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Jangmo-o",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM40"
+    },
+    "smp-SM41": {
+      "routes": [
+        {
+          "product": "numbered-smp-burning-shadows-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Komala",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM41"
+    },
+    "smp-SM42": {
+      "routes": [
+        {
+          "product": "numbered-smp-burning-shadows-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Cosmog",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM42"
+    },
+    "smp-SM43": {
+      "routes": [
+        {
+          "product": "numbered-smp-burning-shadows-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Alolan Meowth",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM43"
+    },
+    "smp-SM44": {
+      "routes": [
+        {
+          "product": "numbered-smp-sun-%26-moon-collector's-album-2-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Togedemaru",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM44"
+    },
+    "smp-SM45": {
+      "routes": [
+        {
+          "product": "numbered-smp-celestial-storm-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tapu Lele",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM45"
+    },
+    "smp-SM46": {
+      "routes": [
+        {
+          "product": "numbered-smp-burning-shadows-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-burning-shadows-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Seviper",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM46"
+    },
+    "smp-SM47": {
+      "routes": [
+        {
+          "product": "numbered-smp-burning-shadows-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-burning-shadows-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Crabominable",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM47"
+    },
+    "smp-SM48": {
+      "routes": [
+        {
+          "product": "numbered-smp-burning-shadows-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-burning-shadows-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Zygarde",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM48"
+    },
+    "smp-SM49": {
+      "routes": [
+        {
+          "product": "numbered-smp-burning-shadows-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-burning-shadows-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Bewear",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM49"
+    },
+    "smp-SM50": {
+      "routes": [
+        {
+          "product": "numbered-smp-shiny-tapu-koko-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tapu Koko GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM50"
+    },
+    "smp-SM51": {
+      "routes": [
+        {
+          "product": "numbered-smp-guardians-rising-collector's-album-2-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Alolan Meowth",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM51"
+    },
+    "smp-SM52": {
+      "routes": [
+        {
+          "product": "numbered-smp-crimson-invasion-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Golisopod",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM52"
+    },
+    "smp-SM53": {
+      "routes": [
+        {
+          "product": "numbered-smp-crimson-invasion-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dhelmise",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM53"
+    },
+    "smp-SM54": {
+      "routes": [
+        {
+          "product": "numbered-smp-crimson-invasion-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lucario",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM54"
+    },
+    "smp-SM55": {
+      "routes": [
+        {
+          "product": "numbered-smp-crimson-invasion-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Decidueye",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM55"
+    },
+    "smp-SM56": {
+      "routes": [
+        {
+          "product": "numbered-smp-tsareena-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tsareena GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM56"
+    },
+    "smp-SM57": {
+      "routes": [
+        {
+          "product": "numbered-smp-mysterious-powers-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ho-Oh GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM57"
+    },
+    "smp-SM58": {
+      "routes": [
+        {
+          "product": "numbered-smp-mysterious-powers-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Necrozma GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM58"
+    },
+    "smp-SM59": {
+      "routes": [
+        {
+          "product": "numbered-smp-mysterious-powers-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Marshadow GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM59"
+    },
+    "smp-SM60": {
+      "routes": [
+        {
+          "product": "numbered-smp-charizard-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM60"
+    },
+    "smp-SM61": {
+      "routes": [
+        {
+          "product": "numbered-smp-celestial-storm-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tapu Bulu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM61"
+    },
+    "smp-SM62": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-skull-pin-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Golisopod GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM62"
+    },
+    "smp-SM63": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-skull-pin-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Salazzle GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM63"
+    },
+    "smp-SM64": {
+      "routes": [
+        {
+          "product": "numbered-smp-silvally-figure-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Silvally",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM64"
+    },
+    "smp-SM66": {
+      "routes": [
+        {
+          "product": "numbered-smp-ultra-beasts-gx-premium-collection%E2%80%94pheromosa-%26-celesteela",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pheromosa GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM66"
+    },
+    "smp-SM67": {
+      "routes": [
+        {
+          "product": "numbered-smp-ultra-beasts-gx-premium-collection%E2%80%94pheromosa-%26-celesteela",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Celesteela GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM67"
+    },
+    "smp-SM68": {
+      "routes": [
+        {
+          "product": "numbered-smp-ultra-beasts-gx-premium-collection%E2%80%94buzzwole-%26-xurkitree",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Xurkitree GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM68"
+    },
+    "smp-SM69": {
+      "routes": [
+        {
+          "product": "numbered-smp-ultra-beasts-gx-premium-collection%E2%80%94buzzwole-%26-xurkitree",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Buzzwole GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM69"
+    },
+    "smp-SM70": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Shining Ho-Oh",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM70"
+    },
+    "smp-SM71": {
+      "routes": [
+        {
+          "product": "numbered-smp-kommo-o-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kommo-o GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM71"
+    },
+    "smp-SM72": {
+      "routes": [
+        {
+          "product": "numbered-smp-crimson-invasion-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-crimson-invasion-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Alolan Raichu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM72"
+    },
+    "smp-SM73": {
+      "routes": [
+        {
+          "product": "numbered-smp-crimson-invasion-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-crimson-invasion-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Salazzle",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM73"
+    },
+    "smp-SM74": {
+      "routes": [
+        {
+          "product": "numbered-smp-crimson-invasion-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-crimson-invasion-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Regirock",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM74"
+    },
+    "smp-SM75": {
+      "routes": [
+        {
+          "product": "numbered-smp-crimson-invasion-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-crimson-invasion-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Registeel",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM75"
+    },
+    "smp-SM76": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-pin-collection%E2%80%94pikachu",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM76"
+    },
+    "smp-SM77": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-pin-collection%E2%80%94mewtwo",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM77"
+    },
+    "smp-SM79": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-super-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Shining Celebi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM79"
+    },
+    "smp-SM80": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-super-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ho-Oh GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM80"
+    },
+    "smp-SM81": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-super-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM81"
+    },
+    "smp-SM82": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-super-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Shining Lugia",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM82"
+    },
+    "smp-SM83": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-special-collection%E2%80%94zoroark-gx",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zorua",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM83"
+    },
+    "smp-SM84": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-special-collection%E2%80%94zoroark-gx",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zoroark GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM84"
+    },
+    "smp-SM85": {
+      "routes": [
+        {
+          "product": "numbered-smp-marshadow-figure-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Marshadow",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM85"
+    },
+    "smp-SM86": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM86"
+    },
+    "smp-SM87": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latias",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM87"
+    },
+    "smp-SM88": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latios",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM88"
+    },
+    "smp-SM89": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-pin-collection%E2%80%94zoroark",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zoroark",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM89"
+    },
+    "smp-SM90": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-special-collection%E2%80%94raichu-gx",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Raichu GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM90"
+    },
+    "smp-SM91": {
+      "routes": [
+        {
+          "product": "numbered-smp-shiny-silvally-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Silvally GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM91"
+    },
+    "smp-SM92": {
+      "routes": [
+        {
+          "product": "numbered-smp-celestial-storm-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tapu Fini",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM92"
+    },
+    "smp-SM93": {
+      "routes": [
+        {
+          "product": "numbered-smp-shining-legends-pin-collection%E2%80%94marshadow",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Marshadow",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM93"
+    },
+    "smp-SM94": {
+      "routes": [
+        {
+          "product": "numbered-smp-ultra-prism-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-ultra-prism-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Wash Rotom",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM94"
+    },
+    "smp-SM95": {
+      "routes": [
+        {
+          "product": "numbered-smp-ultra-prism-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-ultra-prism-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Lucario",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM95"
+    },
+    "smp-SM96": {
+      "routes": [
+        {
+          "product": "numbered-smp-ultra-prism-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-ultra-prism-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Heatran",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM96"
+    },
+    "smp-SM97": {
+      "routes": [
+        {
+          "product": "numbered-smp-ultra-prism-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-ultra-prism-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Gumshoos",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM97"
+    },
+    "smp-SM98": {
+      "routes": [
+        {
+          "product": "numbered-smp-pikachu-sidekick-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM98"
+    },
+    "smp-SM99": {
+      "routes": [
+        {
+          "product": "numbered-smp-mimikyu-sidekick-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mimikyu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM99"
+    },
+    "smp-SM100": {
+      "routes": [
+        {
+          "product": "numbered-smp-lucario-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lucario GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM100"
+    },
+    "smp-SM101": {
+      "routes": [
+        {
+          "product": "numbered-smp-necrozma-prism-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dawn Wings Necrozma GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM101"
+    },
+    "smp-SM102": {
+      "routes": [
+        {
+          "product": "numbered-smp-necrozma-prism-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dusk Mane Necrozma GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM102"
+    },
+    "smp-SM103": {
+      "routes": [
+        {
+          "product": "numbered-smp-lunala-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lunala GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM103"
+    },
+    "smp-SM104": {
+      "routes": [
+        {
+          "product": "numbered-smp-solgaleo-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Solgaleo GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM104"
+    },
+    "smp-SM105": {
+      "routes": [
+        {
+          "product": "numbered-smp-spring-2018-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lycanroc",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM105"
+    },
+    "smp-SM106": {
+      "routes": [
+        {
+          "product": "numbered-smp-spring-2018-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dawn Wings Necrozma",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM106"
+    },
+    "smp-SM107": {
+      "routes": [
+        {
+          "product": "numbered-smp-spring-2018-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dusk Mane Necrozma",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM107"
+    },
+    "smp-SM108": {
+      "routes": [
+        {
+          "product": "numbered-smp-i-choose-you!-theatrical-release",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Ash's Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM108"
+    },
+    "smp-SM109": {
+      "routes": [
+        {
+          "product": "numbered-smp-i-choose-you!-tcg-product-purchase-campaign",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Ash's Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM109"
+    },
+    "smp-SM110": {
+      "routes": [
+        {
+          "product": "numbered-smp-i-choose-you!-tcg-product-purchase-campaign",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Ash's Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM110"
+    },
+    "smp-SM111": {
+      "routes": [
+        {
+          "product": "numbered-smp-i-choose-you!-tcg-product-purchase-campaign",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Ash's Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM111"
+    },
+    "smp-SM112": {
+      "routes": [
+        {
+          "product": "numbered-smp-i-choose-you!-tcg-product-purchase-campaign",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Ash's Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM112"
+    },
+    "smp-SM113": {
+      "routes": [
+        {
+          "product": "numbered-smp-i-choose-you!-tcg-product-purchase-campaign",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Ash's Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM113"
+    },
+    "smp-SM114": {
+      "routes": [
+        {
+          "product": "numbered-smp-i-choose-you!-tcg-product-purchase-campaign",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Ash's Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM114"
+    },
+    "smp-SM115": {
+      "routes": [
+        {
+          "product": "numbered-smp-forbidden-light-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-forbidden-light-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Pheromosa",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM115"
+    },
+    "smp-SM116": {
+      "routes": [
+        {
+          "product": "numbered-smp-forbidden-light-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-forbidden-light-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Xurkitree",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM116"
+    },
+    "smp-SM117": {
+      "routes": [
+        {
+          "product": "numbered-smp-forbidden-light-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-forbidden-light-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Malamar",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM117"
+    },
+    "smp-SM118": {
+      "routes": [
+        {
+          "product": "numbered-smp-forbidden-light-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-forbidden-light-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Lycanroc",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM118"
+    },
+    "smp-SM119": {
+      "routes": [
+        {
+          "product": "numbered-smp-forbidden-light-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Exeggcute",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM119"
+    },
+    "smp-SM120": {
+      "routes": [
+        {
+          "product": "numbered-smp-forbidden-light-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rockruff",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM120"
+    },
+    "smp-SM121": {
+      "routes": [
+        {
+          "product": "numbered-smp-legends-of-johto-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Raikou GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM121"
+    },
+    "smp-SM122": {
+      "routes": [
+        {
+          "product": "numbered-smp-shiny-zygarde-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zygarde GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM122"
+    },
+    "smp-SM123": {
+      "routes": [
+        {
+          "product": "numbered-smp-dawn-wings-necrozma-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dawn Wings Necrozma",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM123"
+    },
+    "smp-SM124": {
+      "routes": [
+        {
+          "product": "numbered-smp-dawn-wings-necrozma-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dusk Mane Necrozma",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM124"
+    },
+    "smp-SM125": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Naganadel GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM125"
+    },
+    "smp-SM126": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-figure-collection%E2%80%94ultra-necrozma-gx",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ultra Necrozma GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM126"
+    },
+    "smp-SM129": {
+      "routes": [
+        {
+          "product": "numbered-smp-celestial-storm-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-celestial-storm-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Kyogre",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM129"
+    },
+    "smp-SM130": {
+      "routes": [
+        {
+          "product": "numbered-smp-celestial-storm-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-celestial-storm-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Manectric",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM130"
+    },
+    "smp-SM131": {
+      "routes": [
+        {
+          "product": "numbered-smp-celestial-storm-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-celestial-storm-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Celesteela",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM131"
+    },
+    "smp-SM132": {
+      "routes": [
+        {
+          "product": "numbered-smp-celestial-storm-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-celestial-storm-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Delcatty",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM132"
+    },
+    "smp-SM133": {
+      "routes": [
+        {
+          "product": "numbered-smp-forces-of-nature-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Thundurus GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM133"
+    },
+    "smp-SM134": {
+      "routes": [
+        {
+          "product": "numbered-smp-forces-of-nature-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tornadus GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM134"
+    },
+    "smp-SM135": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-pin-collection%E2%80%94latias",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latias",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM135"
+    },
+    "smp-SM136": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-pin-collection%E2%80%94latios",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latios",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM136"
+    },
+    "smp-SM137": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-legends-of-unova-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Reshiram GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM137"
+    },
+    "smp-SM138": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-legends-of-unova-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zekrom GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM138"
+    },
+    "smp-SM139": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-special-collection%E2%80%94salamence-gx",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Salamence GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM139"
+    },
+    "smp-SM140": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-special-collection%E2%80%94salamence-gx",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Salamence",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM140"
+    },
+    "smp-SM141": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-special-collection%E2%80%94white-kyurem-gx",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "White Kyurem GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM141"
+    },
+    "smp-SM142": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-special-collection%E2%80%94white-kyurem-gx",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kyurem",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM142"
+    },
+    "smp-SM143": {
+      "routes": [
+        {
+          "product": "numbered-smp-fall-2018-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Moltres",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM143"
+    },
+    "smp-SM144": {
+      "routes": [
+        {
+          "product": "numbered-smp-fall-2018-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Articuno",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM144"
+    },
+    "smp-SM145": {
+      "routes": [
+        {
+          "product": "numbered-smp-fall-2018-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zapdos",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM145"
+    },
+    "smp-SM146": {
+      "routes": [
+        {
+          "product": "numbered-smp-evolution-celebration-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Leafeon GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM146"
+    },
+    "smp-SM147": {
+      "routes": [
+        {
+          "product": "numbered-smp-evolution-celebration-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Glaceon GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM147"
+    },
+    "smp-SM149": {
+      "routes": [
+        {
+          "product": "numbered-smp-lost-thunder-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-lost-thunder-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Suicune",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM149"
+    },
+    "smp-SM150": {
+      "routes": [
+        {
+          "product": "numbered-smp-lost-thunder-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-lost-thunder-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Raikou",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM150"
+    },
+    "smp-SM151": {
+      "routes": [
+        {
+          "product": "numbered-smp-lost-thunder-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-lost-thunder-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Giratina",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM151"
+    },
+    "smp-SM152": {
+      "routes": [
+        {
+          "product": "numbered-smp-lost-thunder-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-lost-thunder-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Tapu Lele",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM152"
+    },
+    "smp-SM153": {
+      "routes": [
+        {
+          "product": "numbered-smp-lost-thunder-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rowlet",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM153"
+    },
+    "smp-SM154": {
+      "routes": [
+        {
+          "product": "numbered-smp-lost-thunder-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Salandit",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM154"
+    },
+    "smp-SM155": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-super-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kingdra GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM155"
+    },
+    "smp-SM156": {
+      "routes": [
+        {
+          "product": "numbered-smp-dragon-majesty-super-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dragonite GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM156"
+    },
+    "smp-SM157": {
+      "routes": [
+        {
+          "product": "numbered-smp-pikachu-%26-eevee-pok%C3%A9-ball-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM157"
+    },
+    "smp-SM158": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-up-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-team-up-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Charizard",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM158"
+    },
+    "smp-SM159": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-up-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-team-up-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Zapdos",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM159"
+    },
+    "smp-SM160": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-up-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-team-up-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Nidoqueen",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM160"
+    },
+    "smp-SM161": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-up-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-team-up-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Jirachi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM161"
+    },
+    "smp-SM162": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-up-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM162"
+    },
+    "smp-SM163": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-up-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mimikyu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM163"
+    },
+    "smp-SM164": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-up-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Deoxys",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM164"
+    },
+    "smp-SM165": {
+      "routes": [
+        {
+          "product": "numbered-smp-team-up-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ultra Necrozma",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM165"
+    },
+    "smp-SM166": {
+      "routes": [
+        {
+          "product": "numbered-smp-towering-splash-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Magikarp & Wailord GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM166"
+    },
+    "smp-SM167": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Celebi & Venusaur GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM167"
+    },
+    "smp-SM168": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu & Zekrom GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM168"
+    },
+    "smp-SM169": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee & Snorlax GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM169"
+    },
+    "smp-SM171": {
+      "routes": [
+        {
+          "product": "numbered-smp-flareon-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Flareon GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM171"
+    },
+    "smp-SM172": {
+      "routes": [
+        {
+          "product": "numbered-smp-vaporeon-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Vaporeon GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM172"
+    },
+    "smp-SM173": {
+      "routes": [
+        {
+          "product": "numbered-smp-jolteon-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Jolteon GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM173"
+    },
+    "smp-SM174": {
+      "routes": [
+        {
+          "product": "numbered-smp-flareon-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM174"
+    },
+    "smp-SM175": {
+      "routes": [
+        {
+          "product": "numbered-smp-vaporeon-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM175"
+    },
+    "smp-SM176": {
+      "routes": [
+        {
+          "product": "numbered-smp-jolteon-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM176"
+    },
+    "smp-SM177": {
+      "routes": [
+        {
+          "product": "numbered-smp-melmetal-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Meltan",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM177"
+    },
+    "smp-SM178": {
+      "routes": [
+        {
+          "product": "numbered-smp-melmetal-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Melmetal GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM178"
+    },
+    "smp-SM179": {
+      "routes": [
+        {
+          "product": "numbered-smp-unbroken-bonds-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-unbroken-bonds-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Volcanion",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM179"
+    },
+    "smp-SM180": {
+      "routes": [
+        {
+          "product": "numbered-smp-unbroken-bonds-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-unbroken-bonds-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Stakataka",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM180"
+    },
+    "smp-SM181": {
+      "routes": [
+        {
+          "product": "numbered-smp-unbroken-bonds-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-unbroken-bonds-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Melmetal",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM181"
+    },
+    "smp-SM182": {
+      "routes": [
+        {
+          "product": "numbered-smp-unbroken-bonds-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-unbroken-bonds-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Persian",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM182"
+    },
+    "smp-SM183": {
+      "routes": [
+        {
+          "product": "numbered-smp-unbroken-bonds-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM183"
+    },
+    "smp-SM184": {
+      "routes": [
+        {
+          "product": "numbered-smp-unbroken-bonds-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM184"
+    },
+    "smp-SM185": {
+      "routes": [
+        {
+          "product": "numbered-smp-unbroken-bonds-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Typhlosion",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM185"
+    },
+    "smp-SM187": {
+      "routes": [
+        {
+          "product": "numbered-smp-alolan-marowak-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Alolan Marowak GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM187"
+    },
+    "smp-SM188": {
+      "routes": [
+        {
+          "product": "numbered-smp-kangaskhan-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kangaskhan GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM188"
+    },
+    "smp-SM189": {
+      "routes": [
+        {
+          "product": "numbered-smp-blastoise-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Blastoise GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM189"
+    },
+    "smp-SM191": {
+      "routes": [
+        {
+          "product": "numbered-smp-power-partnership-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo & Mew GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM191"
+    },
+    "smp-SM192": {
+      "routes": [
+        {
+          "product": "numbered-smp-power-partnership-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lucario & Melmetal GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM192"
+    },
+    "smp-SM193": {
+      "routes": [
+        {
+          "product": "numbered-smp-power-partnership-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Garchomp & Giratina GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM193"
+    },
+    "smp-SM194": {
+      "routes": [
+        {
+          "product": "numbered-smp-detective-pikachu-case-file",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Detective Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM194"
+    },
+    "smp-SM195": {
+      "routes": [
+        {
+          "product": "numbered-smp-detective-pikachu-charizard-gx-case-file",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM195"
+    },
+    "smp-SM196": {
+      "routes": [
+        {
+          "product": "numbered-smp-detective-pikachu-mewtwo-gx-case-file",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM196"
+    },
+    "smp-SM197": {
+      "routes": [
+        {
+          "product": "numbered-smp-detective-pikachu-greninja-gx-case-file",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Greninja GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM197"
+    },
+    "smp-SM201": {
+      "routes": [
+        {
+          "product": "numbered-smp-reshiram-%26-charizard-gx-figure-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Reshiram & Charizard GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM201"
+    },
+    "smp-SM202": {
+      "routes": [
+        {
+          "product": "numbered-smp-unified-minds-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-unified-minds-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Amoonguss",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM202"
+    },
+    "smp-SM203": {
+      "routes": [
+        {
+          "product": "numbered-smp-unified-minds-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-unified-minds-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Tapu Fini",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM203"
+    },
+    "smp-SM204": {
+      "routes": [
+        {
+          "product": "numbered-smp-unified-minds-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-unified-minds-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Necrozma",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM204"
+    },
+    "smp-SM205": {
+      "routes": [
+        {
+          "product": "numbered-smp-unified-minds-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-unified-minds-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Terrakion",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM205"
+    },
+    "smp-SM206": {
+      "routes": [
+        {
+          "product": "numbered-smp-unified-minds-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM206"
+    },
+    "smp-SM207": {
+      "routes": [
+        {
+          "product": "numbered-smp-unified-minds-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sudowoodo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM207"
+    },
+    "smp-SM208": {
+      "routes": [
+        {
+          "product": "numbered-smp-unified-minds-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Vikavolt",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM208"
+    },
+    "smp-SM209": {
+      "routes": [
+        {
+          "product": "numbered-smp-unified-minds-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Stakataka",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM209"
+    },
+    "smp-SM216": {
+      "routes": [
+        {
+          "product": "numbered-smp-porygon-z-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Porygon-Z GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM216"
+    },
+    "smp-SM217": {
+      "routes": [
+        {
+          "product": "numbered-smp-pale-moon-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Trevenant & Dusknoir GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM217"
+    },
+    "smp-SM218": {
+      "routes": [
+        {
+          "product": "numbered-smp-cosmic-eclipse-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-cosmic-eclipse-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Buzzwole",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM218"
+    },
+    "smp-SM219": {
+      "routes": [
+        {
+          "product": "numbered-smp-cosmic-eclipse-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-cosmic-eclipse-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Entei",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM219"
+    },
+    "smp-SM220": {
+      "routes": [
+        {
+          "product": "numbered-smp-cosmic-eclipse-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-cosmic-eclipse-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Phione",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM220"
+    },
+    "smp-SM221": {
+      "routes": [
+        {
+          "product": "numbered-smp-cosmic-eclipse-prerelease-participation-promo",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        },
+        {
+          "product": "numbered-smp-cosmic-eclipse-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "printingOptions": [
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo"
+          ]
+        },
+        {
+          "type": "holo",
+          "size": "standard",
+          "stamp": [
+            "set-logo",
+            "staff"
+          ]
+        }
+      ],
+      "name": "Blacephalon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM221"
+    },
+    "smp-SM222": {
+      "routes": [
+        {
+          "product": "numbered-smp-cosmic-eclipse-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mismagius",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM222"
+    },
+    "smp-SM223": {
+      "routes": [
+        {
+          "product": "numbered-smp-cosmic-eclipse-single-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Terrakion",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM223"
+    },
+    "smp-SM224": {
+      "routes": [
+        {
+          "product": "numbered-smp-cosmic-eclipse-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Celebi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM224"
+    },
+    "smp-SM225": {
+      "routes": [
+        {
+          "product": "numbered-smp-cosmic-eclipse-three-pack-blisters",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Victini",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM225"
+    },
+    "smp-SM226": {
+      "routes": [
+        {
+          "product": "numbered-smp-fall-2019-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM226"
+    },
+    "smp-SM227": {
+      "routes": [
+        {
+          "product": "numbered-smp-fall-2019-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM227"
+    },
+    "smp-SM228": {
+      "routes": [
+        {
+          "product": "numbered-smp-fall-2019-collector-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Armored Mewtwo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM228"
+    },
+    "smp-SM229": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-generations-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Venusaur & Snivy GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM229"
+    },
+    "smp-SM230": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-generations-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard & Braixen GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM230"
+    },
+    "smp-SM232": {
+      "routes": [
+        {
+          "product": "numbered-smp-pikachu-gx-%26-eevee-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM232"
+    },
+    "smp-SM233": {
+      "routes": [
+        {
+          "product": "numbered-smp-pikachu-gx-%26-eevee-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM233"
+    },
+    "smp-SM234": {
+      "routes": [
+        {
+          "product": "numbered-smp-pikachu-gx-%26-eevee-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM234"
+    },
+    "smp-SM235": {
+      "routes": [
+        {
+          "product": "numbered-smp-pikachu-gx-%26-eevee-gx-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM235"
+    },
+    "smp-SM236": {
+      "routes": [
+        {
+          "product": "numbered-smp-alolan-sandslash-gx-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Alolan Sandslash GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM236"
+    },
+    "smp-SM237": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-powers-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Leafeon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM237"
+    },
+    "smp-SM238": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-powers-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Glaceon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM238"
+    },
+    "smp-SM239": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-powers-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Carracosta GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM239"
+    },
+    "smp-SM240": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-powers-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Espeon & Deoxys GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM240"
+    },
+    "smp-SM241": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-powers-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Umbreon & Darkrai GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM241"
+    },
+    "smp-SM242": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-powers-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM242"
+    },
+    "smp-SM243": {
+      "routes": [
+        {
+          "product": "numbered-smp-tag-team-powers-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Regigigas",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM243"
+    },
+    "smp-SM244": {
+      "routes": [
+        {
+          "product": "numbered-smp-pikachu-%26-zekrom-gx-league-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Aipom",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM244"
+    },
+    "smp-SM245": {
+      "routes": [
+        {
+          "product": "numbered-smp-trainer's-toolkit-2021",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mismagius",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM245"
+    },
+    "smp-SM246": {
+      "routes": [
+        {
+          "product": "numbered-smp-trainer's-toolkit-2021",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sabrina & Brycen",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM246"
+    },
+    "smp-SM247": {
+      "routes": [
+        {
+          "product": "numbered-smp-reshiram-%26-charizard-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Reshiram & Charizard GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM247"
+    },
+    "smp-SM248": {
+      "routes": [
+        {
+          "product": "numbered-smp-pikachu-%26-zekrom-gx-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu & Zekrom GX",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/smp-SM248"
+    },
+    "svp-004": {
+      "routes": [
+        {
+          "product": "numbered-svp-mimikyu-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-mimikyu-ex-showcase",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mimikyu ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-004"
+    },
+    "svp-005": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-scarlet-%26-violet-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Quaquaval",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-005"
+    },
+    "svp-006": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-scarlet-%26-violet-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Pawmot",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-006"
+    },
+    "svp-008": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-scarlet-%26-violet-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Revavroom",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-008"
+    },
+    "svp-009": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Spidops",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-009"
+    },
+    "svp-010": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Espathra",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-010"
+    },
+    "svp-011": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Arcanine",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-011"
+    },
+    "svp-012": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dondozo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-012"
+    },
+    "svp-013": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-elite-trainer-box-(miraidon)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-scarlet-%26-violet-pok%C3%A9mon-center-elite-trainer-box-(miraidon)",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Miraidon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-013"
+    },
+    "svp-014": {
+      "routes": [
+        {
+          "product": "numbered-svp-scarlet-%26-violet-elite-trainer-box-(koraidon)",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-scarlet-%26-violet-pok%C3%A9mon-center-elite-trainer-box-(koraidon)",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Koraidon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-014"
+    },
+    "svp-015": {
+      "routes": [
+        {
+          "product": "numbered-svp-ampharos-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Flaaffy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-015"
+    },
+    "svp-016": {
+      "routes": [
+        {
+          "product": "numbered-svp-ampharos-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ampharos ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-016"
+    },
+    "svp-017": {
+      "routes": [
+        {
+          "product": "numbered-svp-lucario-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lucario ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-017"
+    },
+    "svp-018": {
+      "routes": [
+        {
+          "product": "numbered-svp-cyclizar-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Cyclizar ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-018"
+    },
+    "svp-019": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-evolved-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-paldea-evolved-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Baxcalibur",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-019"
+    },
+    "svp-020": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-evolved-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-paldea-evolved-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Tinkaton",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-020"
+    },
+    "svp-021": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-evolved-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-paldea-evolved-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Murkrow",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-021"
+    },
+    "svp-022": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-evolved-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-paldea-evolved-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Pelipper",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-022"
+    },
+    "svp-023": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-evolved-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Smoliv",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-023"
+    },
+    "svp-024": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-evolved-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Growlithe",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-024"
+    },
+    "svp-025": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-evolved-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tinkatink",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-025"
+    },
+    "svp-026": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-evolved-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Varoom",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-026"
+    },
+    "svp-028": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-legends-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Miraidon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-028"
+    },
+    "svp-029": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-legends-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Koraidon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-029"
+    },
+    "svp-030": {
+      "routes": [
+        {
+          "product": "numbered-svp-chien-pao-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Chien-Pao ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-030"
+    },
+    "svp-031": {
+      "routes": [
+        {
+          "product": "numbered-svp-tinkaton-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tinkaton ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-031"
+    },
+    "svp-032": {
+      "routes": [
+        {
+          "product": "numbered-svp-annihilape-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Annihilape ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-032"
+    },
+    "svp-033": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-partners-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Meowscarada ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-033"
+    },
+    "svp-034": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-partners-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Skeledirge ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-034"
+    },
+    "svp-035": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-partners-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Quaquaval ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-035"
+    },
+    "svp-036": {
+      "routes": [
+        {
+          "product": "numbered-svp-obsidian-flames-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-obsidian-flames-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Palafin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-036"
+    },
+    "svp-037": {
+      "routes": [
+        {
+          "product": "numbered-svp-obsidian-flames-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-obsidian-flames-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Cleffa",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-037"
+    },
+    "svp-038": {
+      "routes": [
+        {
+          "product": "numbered-svp-obsidian-flames-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-obsidian-flames-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Togekiss",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-038"
+    },
+    "svp-039": {
+      "routes": [
+        {
+          "product": "numbered-svp-obsidian-flames-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-obsidian-flames-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Mawile",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-039"
+    },
+    "svp-040": {
+      "routes": [
+        {
+          "product": "numbered-svp-obsidian-flames-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pawmi",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-040"
+    },
+    "svp-041": {
+      "routes": [
+        {
+          "product": "numbered-svp-obsidian-flames-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Paldean Wooper",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-041"
+    },
+    "svp-042": {
+      "routes": [
+        {
+          "product": "numbered-svp-obsidian-flames-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Houndstone",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-042"
+    },
+    "svp-043": {
+      "routes": [
+        {
+          "product": "numbered-svp-obsidian-flames-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-043"
+    },
+    "svp-054": {
+      "routes": [
+        {
+          "product": "numbered-svp-greninja-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Greninja ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-054"
+    },
+    "svp-055": {
+      "routes": [
+        {
+          "product": "numbered-svp-kangaskhan-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kangaskhan ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-055"
+    },
+    "svp-057": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-paradox-rift-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Chi-Yu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-057"
+    },
+    "svp-058": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-paradox-rift-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Iron Bundle",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-058"
+    },
+    "svp-059": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-paradox-rift-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Xatu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-059"
+    },
+    "svp-060": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-paradox-rift-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Aegislash",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-060"
+    },
+    "svp-061": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pineco",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-061"
+    },
+    "svp-062": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sinistea",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-062"
+    },
+    "svp-063": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Cetitan",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-063"
+    },
+    "svp-064": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Arctibax",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-064"
+    },
+    "svp-067": {
+      "routes": [
+        {
+          "product": "numbered-svp-roaring-moon-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Roaring Moon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-067"
+    },
+    "svp-068": {
+      "routes": [
+        {
+          "product": "numbered-svp-iron-valiant-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Iron Valiant ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-068"
+    },
+    "svp-069": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldean-fates-tech-sticker-collections",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Fidough",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-069"
+    },
+    "svp-070": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldean-fates-tech-sticker-collections",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Greavard",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-070"
+    },
+    "svp-071": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldean-fates-tech-sticker-collections",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Maschiff",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-071"
+    },
+    "svp-072": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldean-fates-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Great Tusk ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-072"
+    },
+    "svp-073": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldean-fates-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Iron Treads ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-073"
+    },
+    "svp-074": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldean-fates-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-074"
+    },
+    "svp-085": {
+      "routes": [
+        {
+          "product": "numbered-svp-%22pok%C3%A9mon-x-van-gogh%22-collaboration",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu with Grey Felt Hat",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-085"
+    },
+    "svp-086": {
+      "routes": [
+        {
+          "product": "numbered-svp-mabosstiff-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mabosstiff ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-086"
+    },
+    "svp-087": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-adventure-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sprigatito ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-087"
+    },
+    "svp-088": {
+      "routes": [
+        {
+          "product": "numbered-svp-paldea-adventure-chest",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-088"
+    },
+    "svp-089": {
+      "routes": [
+        {
+          "product": "numbered-svp-temporal-forces-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-temporal-forces-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Feraligatr",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-089"
+    },
+    "svp-090": {
+      "routes": [
+        {
+          "product": "numbered-svp-temporal-forces-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-temporal-forces-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Metang",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-090"
+    },
+    "svp-091": {
+      "routes": [
+        {
+          "product": "numbered-svp-temporal-forces-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-temporal-forces-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Koraidon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-091"
+    },
+    "svp-092": {
+      "routes": [
+        {
+          "product": "numbered-svp-temporal-forces-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-temporal-forces-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Miraidon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-092"
+    },
+    "svp-093": {
+      "routes": [
+        {
+          "product": "numbered-svp-temporal-forces-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Carvanha",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-093"
+    },
+    "svp-094": {
+      "routes": [
+        {
+          "product": "numbered-svp-temporal-forces-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Bellibolt",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-094"
+    },
+    "svp-095": {
+      "routes": [
+        {
+          "product": "numbered-svp-temporal-forces-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Cleffa",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-095"
+    },
+    "svp-096": {
+      "routes": [
+        {
+          "product": "numbered-svp-temporal-forces-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Cyclizar",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-096"
+    },
+    "svp-099": {
+      "routes": [
+        {
+          "product": "numbered-svp-grafaiai-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Shroodle",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-099"
+    },
+    "svp-100": {
+      "routes": [
+        {
+          "product": "numbered-svp-grafaiai-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Grafaiai ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-100"
+    },
+    "svp-102": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-rift-marketing-kit",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Oddish",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-102"
+    },
+    "svp-103": {
+      "routes": [
+        {
+          "product": "numbered-svp-houndoom-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Houndoom ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-103"
+    },
+    "svp-104": {
+      "routes": [
+        {
+          "product": "numbered-svp-melmetal-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Melmetal ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-104"
+    },
+    "svp-114": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Picnicker",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-114"
+    },
+    "svp-115": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-twilight-masquerade-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Thwackey",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-115"
+    },
+    "svp-116": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-twilight-masquerade-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Infernape",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-116"
+    },
+    "svp-117": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-twilight-masquerade-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Froslass",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-117"
+    },
+    "svp-118": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-twilight-masquerade-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Tatsugiri",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-118"
+    },
+    "svp-119": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Toxel",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-119"
+    },
+    "svp-120": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pupitar",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-120"
+    },
+    "svp-121": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Revavroom",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-121"
+    },
+    "svp-122": {
+      "routes": [
+        {
+          "product": "numbered-svp-twilight-masquerade-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Snorlax",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-122"
+    },
+    "svp-124": {
+      "routes": [
+        {
+          "product": "numbered-svp-iono-premium-tournament-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Iono",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-124"
+    },
+    "svp-125": {
+      "routes": [
+        {
+          "product": "numbered-svp-armarouge-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Armarouge ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-125"
+    },
+    "svp-126": {
+      "routes": [
+        {
+          "product": "numbered-svp-palafin-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Palafin ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-126"
+    },
+    "svp-127": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-clash-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Walking Wake ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-127"
+    },
+    "svp-128": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-clash-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Iron Leaves ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-128"
+    },
+    "svp-129": {
+      "routes": [
+        {
+          "product": "numbered-svp-shrouded-fable-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-shrouded-fable-pok%C3%A9mon-center-elite-trainer-box",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pecharunt",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-129"
+    },
+    "svp-130": {
+      "routes": [
+        {
+          "product": "numbered-svp-shrouded-fable-kingambit-illustration-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kingambit",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-130"
+    },
+    "svp-133": {
+      "routes": [
+        {
+          "product": "numbered-svp-stellar-crown-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-stellar-crown-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Ledian",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-133"
+    },
+    "svp-134": {
+      "routes": [
+        {
+          "product": "numbered-svp-stellar-crown-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-stellar-crown-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Crabominable",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-134"
+    },
+    "svp-135": {
+      "routes": [
+        {
+          "product": "numbered-svp-stellar-crown-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-stellar-crown-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Drifblim",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-135"
+    },
+    "svp-136": {
+      "routes": [
+        {
+          "product": "numbered-svp-stellar-crown-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-stellar-crown-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Bouffalant",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-136"
+    },
+    "svp-137": {
+      "routes": [
+        {
+          "product": "numbered-svp-stellar-crown-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Horsea",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-137"
+    },
+    "svp-138": {
+      "routes": [
+        {
+          "product": "numbered-svp-stellar-crown-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Porygon2",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-138"
+    },
+    "svp-139": {
+      "routes": [
+        {
+          "product": "numbered-svp-stellar-crown-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Latias",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-139"
+    },
+    "svp-140": {
+      "routes": [
+        {
+          "product": "numbered-svp-stellar-crown-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tinkaton",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-140"
+    },
+    "svp-142": {
+      "routes": [
+        {
+          "product": "numbered-svp-victini-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Victini ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-142"
+    },
+    "svp-143": {
+      "routes": [
+        {
+          "product": "numbered-svp-miraidon-ex-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Miraidon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-143"
+    },
+    "svp-144": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-destinies-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Gouging Fire ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-144"
+    },
+    "svp-145": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-destinies-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Raging Bolt ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-145"
+    },
+    "svp-146": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-destinies-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Iron Crown ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-146"
+    },
+    "svp-147": {
+      "routes": [
+        {
+          "product": "numbered-svp-paradox-destinies-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Iron Boulder ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-147"
+    },
+    "svp-148": {
+      "routes": [
+        {
+          "product": "numbered-svp-battle-academy-2024",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Miraidon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-148"
+    },
+    "svp-149": {
+      "routes": [
+        {
+          "product": "numbered-svp-shrouded-fable-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pecharunt",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-149"
+    },
+    "svp-151": {
+      "routes": [
+        {
+          "product": "numbered-svp-surging-sparks-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-surging-sparks-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Gouging Fire",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-151"
+    },
+    "svp-152": {
+      "routes": [
+        {
+          "product": "numbered-svp-surging-sparks-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-surging-sparks-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Chien-Pao",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-152"
+    },
+    "svp-153": {
+      "routes": [
+        {
+          "product": "numbered-svp-surging-sparks-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-surging-sparks-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Magneton",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-153"
+    },
+    "svp-154": {
+      "routes": [
+        {
+          "product": "numbered-svp-surging-sparks-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-surging-sparks-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Indeedee",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-154"
+    },
+    "svp-155": {
+      "routes": [
+        {
+          "product": "numbered-svp-surging-sparks-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Wooper",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-155"
+    },
+    "svp-156": {
+      "routes": [
+        {
+          "product": "numbered-svp-surging-sparks-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Quagsire",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-156"
+    },
+    "svp-157": {
+      "routes": [
+        {
+          "product": "numbered-svp-surging-sparks-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zapdos",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-157"
+    },
+    "svp-158": {
+      "routes": [
+        {
+          "product": "numbered-svp-surging-sparks-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pachirisu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-158"
+    },
+    "svp-160": {
+      "routes": [
+        {
+          "product": "numbered-svp-trainer's-toolkit-2024",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Squawkabilly ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-160"
+    },
+    "svp-162": {
+      "routes": [
+        {
+          "product": "numbered-svp-houndstone-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Houndstone ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-162"
+    },
+    "svp-163": {
+      "routes": [
+        {
+          "product": "numbered-svp-terapagos-ex-ultra-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Cinderace ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-163"
+    },
+    "svp-164": {
+      "routes": [
+        {
+          "product": "numbered-svp-terapagos-ex-ultra-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lapras ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-164"
+    },
+    "svp-165": {
+      "routes": [
+        {
+          "product": "numbered-svp-terapagos-ex-ultra-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Terapagos ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-165"
+    },
+    "svp-166": {
+      "routes": [
+        {
+          "product": "numbered-svp-ogerpon-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Teal Mask Ogerpon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-166"
+    },
+    "svp-167": {
+      "routes": [
+        {
+          "product": "numbered-svp-prismatic-evolutions-poster-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Flareon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-167"
+    },
+    "svp-168": {
+      "routes": [
+        {
+          "product": "numbered-svp-prismatic-evolutions-poster-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Vaporeon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-168"
+    },
+    "svp-169": {
+      "routes": [
+        {
+          "product": "numbered-svp-prismatic-evolutions-poster-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Jolteon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-169"
+    },
+    "svp-170": {
+      "routes": [
+        {
+          "product": "numbered-svp-prismatic-evolutions-tech-sticker-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Leafeon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-170"
+    },
+    "svp-171": {
+      "routes": [
+        {
+          "product": "numbered-svp-prismatic-evolutions-tech-sticker-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Glaceon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-171"
+    },
+    "svp-172": {
+      "routes": [
+        {
+          "product": "numbered-svp-prismatic-evolutions-tech-sticker-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sylveon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-172"
+    },
+    "svp-177": {
+      "routes": [
+        {
+          "product": "numbered-svp-bloodmoon-ursaluna-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Bloodmoon Ursaluna ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-177"
+    },
+    "svp-178": {
+      "routes": [
+        {
+          "product": "numbered-svp-azure-legends-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kyogre ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-178"
+    },
+    "svp-179": {
+      "routes": [
+        {
+          "product": "numbered-svp-azure-legends-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Xerneas ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-179"
+    },
+    "svp-180": {
+      "routes": [
+        {
+          "product": "numbered-svp-azure-legends-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Dialga ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-180"
+    },
+    "svp-181": {
+      "routes": [
+        {
+          "product": "numbered-svp-journey-together-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-journey-together-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "N's Darmanitan",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-181"
+    },
+    "svp-182": {
+      "routes": [
+        {
+          "product": "numbered-svp-journey-together-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-journey-together-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Iono's Kilowattrel",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-182"
+    },
+    "svp-183": {
+      "routes": [
+        {
+          "product": "numbered-svp-journey-together-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-journey-together-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Lillie's Ribombee",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-183"
+    },
+    "svp-184": {
+      "routes": [
+        {
+          "product": "numbered-svp-journey-together-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-svp-journey-together-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Hop's Snorlax",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-184"
+    },
+    "svp-185": {
+      "routes": [
+        {
+          "product": "numbered-svp-journey-together-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Yanma",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-185"
+    },
+    "svp-186": {
+      "routes": [
+        {
+          "product": "numbered-svp-journey-together-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Scraggy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-186"
+    },
+    "svp-187": {
+      "routes": [
+        {
+          "product": "numbered-svp-journey-together-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Yanmega",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-187"
+    },
+    "svp-188": {
+      "routes": [
+        {
+          "product": "numbered-svp-journey-together-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Scrafty",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-188"
+    },
+    "svp-193": {
+      "routes": [
+        {
+          "product": "numbered-svp-hop's-zacian-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Hop's Zacian ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-193"
+    },
+    "svp-196": {
+      "routes": [
+        {
+          "product": "numbered-svp-charizard-ex-special-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charizard ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-196"
+    },
+    "svp-197": {
+      "routes": [
+        {
+          "product": "numbered-svp-slashing-legends-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Koraidon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-197"
+    },
+    "svp-198": {
+      "routes": [
+        {
+          "product": "numbered-svp-slashing-legends-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zacian ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-198"
+    },
+    "svp-199": {
+      "routes": [
+        {
+          "product": "numbered-svp-destined-rivals-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zarude",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-199"
+    },
+    "svp-200": {
+      "routes": [
+        {
+          "product": "numbered-svp-destined-rivals-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Eevee",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-200"
+    },
+    "svp-201": {
+      "routes": [
+        {
+          "product": "numbered-svp-destined-rivals-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zebstrika",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-201"
+    },
+    "svp-202": {
+      "routes": [
+        {
+          "product": "numbered-svp-destined-rivals-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Kangaskhan",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-202"
+    },
+    "svp-206": {
+      "routes": [
+        {
+          "product": "numbered-svp-marnie-rival-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Marnie's Morpeko",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-206"
+    },
+    "svp-207": {
+      "routes": [
+        {
+          "product": "numbered-svp-steven-rival-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Steven's Beldum",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-207"
+    },
+    "svp-208": {
+      "routes": [
+        {
+          "product": "numbered-svp-unova-victini-illustration-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Victini",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-208"
+    },
+    "svp-211": {
+      "routes": [
+        {
+          "product": "numbered-svp-white-flare-tech-sticker-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Gothitelle",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-211"
+    },
+    "svp-212": {
+      "routes": [
+        {
+          "product": "numbered-svp-black-bolt-tech-sticker-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Reuniclus",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-212"
+    },
+    "svp-213": {
+      "routes": [
+        {
+          "product": "numbered-svp-pok%C3%A9mon-trading-card-game-illustration-contest-2024",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Feraligatr",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-213"
+    },
+    "svp-214": {
+      "routes": [
+        {
+          "product": "numbered-svp-pok%C3%A9mon-trading-card-game-illustration-contest-2024",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Pikachu",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-214"
+    },
+    "svp-215": {
+      "routes": [
+        {
+          "product": "numbered-svp-pok%C3%A9mon-trading-card-game-illustration-contest-2024",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed through this promotion or event."
+        }
+      ],
+      "name": "Toxtricity ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-215"
+    },
+    "svp-217": {
+      "routes": [
+        {
+          "product": "numbered-svp-team-rocket-fall-2025-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Team Rocket's Nidoking ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-217"
+    },
+    "svp-218": {
+      "routes": [
+        {
+          "product": "numbered-svp-team-rocket-fall-2025-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Team Rocket's Persian ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-218"
+    },
+    "svp-219": {
+      "routes": [
+        {
+          "product": "numbered-svp-trainer's-toolkit-2025",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Black Belt's Training",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-219"
+    },
+    "svp-220": {
+      "routes": [
+        {
+          "product": "numbered-svp-trainer's-toolkit-2025",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Black Belt's Training",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-220"
+    },
+    "svp-221": {
+      "routes": [
+        {
+          "product": "numbered-svp-trainer's-toolkit-2025",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Professor's Research",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-221"
+    },
+    "svp-222": {
+      "routes": [
+        {
+          "product": "numbered-svp-trainer's-toolkit-2025",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Professor's Research",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-222"
+    },
+    "svp-223": {
+      "routes": [
+        {
+          "product": "numbered-svp-trainer's-toolkit-2025",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Professor's Research",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/svp-223"
+    },
+    "mep-001": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-evolution-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-mega-evolution-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Meganium",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-001"
+    },
+    "mep-002": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-evolution-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-mega-evolution-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Inteleon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-002"
+    },
+    "mep-003": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-evolution-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-mega-evolution-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Alakazam",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-003"
+    },
+    "mep-004": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-evolution-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-mega-evolution-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Lunatone",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-004"
+    },
+    "mep-005": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-evolution-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Drifloon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-005"
+    },
+    "mep-006": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-evolution-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Drifblim",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-006"
+    },
+    "mep-007": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-evolution-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Psyduck",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-007"
+    },
+    "mep-008": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-evolution-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Golduck",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-008"
+    },
+    "mep-013": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-venusaur-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Venusaur ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-013"
+    },
+    "mep-014": {
+      "routes": [
+        {
+          "product": "numbered-mep-phantasmal-flames-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-phantasmal-flames-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Ceruledge",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-014"
+    },
+    "mep-015": {
+      "routes": [
+        {
+          "product": "numbered-mep-phantasmal-flames-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-phantasmal-flames-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Zacian",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-015"
+    },
+    "mep-016": {
+      "routes": [
+        {
+          "product": "numbered-mep-phantasmal-flames-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-phantasmal-flames-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Flygon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-016"
+    },
+    "mep-017": {
+      "routes": [
+        {
+          "product": "numbered-mep-phantasmal-flames-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-phantasmal-flames-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Toxtricity",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-017"
+    },
+    "mep-018": {
+      "routes": [
+        {
+          "product": "numbered-mep-phantasmal-flames-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Cottonee",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-018"
+    },
+    "mep-019": {
+      "routes": [
+        {
+          "product": "numbered-mep-phantasmal-flames-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Whimsicott",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-019"
+    },
+    "mep-020": {
+      "routes": [
+        {
+          "product": "numbered-mep-phantasmal-flames-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sneasel",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-020"
+    },
+    "mep-021": {
+      "routes": [
+        {
+          "product": "numbered-mep-phantasmal-flames-three-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Weavile",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-021"
+    },
+    "mep-025": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-kangaskhan-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Kangaskhan ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-025"
+    },
+    "mep-026": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-diancie-ex-mega-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Meloetta",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-026"
+    },
+    "mep-027": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-gengar-ex-mega-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Haunter",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-027"
+    },
+    "mep-029": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-charizard-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Charizard X ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-029"
+    },
+    "mep-030": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-charizard-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Charizard Y ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-030"
+    },
+    "mep-031": {
+      "routes": [
+        {
+          "product": "numbered-mep-ascended-heroes-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-ascended-heroes-pok%C3%A9mon-center-elite-trainer-box",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "N's Zekrom",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-031"
+    },
+    "mep-032": {
+      "routes": [
+        {
+          "product": "numbered-mep-ascended-heroes-premium-poster-collection-%E2%80%93-mega-gardevoir",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Gardevoir ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-032"
+    },
+    "mep-033": {
+      "routes": [
+        {
+          "product": "numbered-mep-ascended-heroes-premium-poster-collection-%E2%80%93-mega-lucario",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Lucario ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-033"
+    },
+    "mep-034": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-meganium-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Meganium ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-034"
+    },
+    "mep-035": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-emboar-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Emboar ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-035"
+    },
+    "mep-036": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-feraligatr-ex-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Feraligatr ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-036"
+    },
+    "mep-037": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Bulbasaur",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-037"
+    },
+    "mep-038": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charmander",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-038"
+    },
+    "mep-039": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Squirtle",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-039"
+    },
+    "mep-040": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Turtwig",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-040"
+    },
+    "mep-041": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Chimchar",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-041"
+    },
+    "mep-042": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Piplup",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-042"
+    },
+    "mep-043": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Rowlet",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-043"
+    },
+    "mep-044": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Litten",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-044"
+    },
+    "mep-045": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-1",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Popplio",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-045"
+    },
+    "mep-046": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Chikorita",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-046"
+    },
+    "mep-047": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Cyndaquil",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-047"
+    },
+    "mep-048": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Totodile",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-048"
+    },
+    "mep-049": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Snivy",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-049"
+    },
+    "mep-050": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tepig",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-050"
+    },
+    "mep-051": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Oshawott",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-051"
+    },
+    "mep-052": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Grookey",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-052"
+    },
+    "mep-053": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Scorbunny",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-053"
+    },
+    "mep-054": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-2",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sobble",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-054"
+    },
+    "mep-055": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Treecko",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-055"
+    },
+    "mep-056": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Torchic",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-056"
+    },
+    "mep-057": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mudkip",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-057"
+    },
+    "mep-058": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Chespin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-058"
+    },
+    "mep-059": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Fennekin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-059"
+    },
+    "mep-060": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Froakie",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-060"
+    },
+    "mep-061": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sprigatito",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-061"
+    },
+    "mep-062": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Fuecoco",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-062"
+    },
+    "mep-063": {
+      "routes": [
+        {
+          "product": "numbered-mep-first-partner-illustration-collection-series-3",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Quaxly",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-063"
+    },
+    "mep-064": {
+      "routes": [
+        {
+          "product": "numbered-mep-perfect-order-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-perfect-order-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Serperior",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-064"
+    },
+    "mep-065": {
+      "routes": [
+        {
+          "product": "numbered-mep-perfect-order-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-perfect-order-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Barbaracle",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-065"
+    },
+    "mep-066": {
+      "routes": [
+        {
+          "product": "numbered-mep-perfect-order-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-perfect-order-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Tyrantrum",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-066"
+    },
+    "mep-067": {
+      "routes": [
+        {
+          "product": "numbered-mep-perfect-order-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-perfect-order-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Doublade",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-067"
+    },
+    "mep-068": {
+      "routes": [
+        {
+          "product": "numbered-mep-perfect-order-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Makuhita",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-068"
+    },
+    "mep-069": {
+      "routes": [
+        {
+          "product": "numbered-mep-perfect-order-triple-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Chikorita",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-069"
+    },
+    "mep-070": {
+      "routes": [
+        {
+          "product": "numbered-mep-perfect-order-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-perfect-order-pok%C3%A9mon-center-elite-trainer-box",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Tyrunt",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-070"
+    },
+    "mep-071": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-zygarde-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Zygarde ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-071"
+    },
+    "mep-072": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-moonlit-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Clefable ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-072"
+    },
+    "mep-073": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-moonlit-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Gengar ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-073"
+    },
+    "mep-074": {
+      "routes": [
+        {
+          "product": "numbered-mep-chaos-rising-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-chaos-rising-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Delphox",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-074"
+    },
+    "mep-075": {
+      "routes": [
+        {
+          "product": "numbered-mep-chaos-rising-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-chaos-rising-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Ampharos",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-075"
+    },
+    "mep-076": {
+      "routes": [
+        {
+          "product": "numbered-mep-chaos-rising-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-chaos-rising-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Crobat",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-076"
+    },
+    "mep-077": {
+      "routes": [
+        {
+          "product": "numbered-mep-chaos-rising-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-chaos-rising-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Goodra",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-077"
+    },
+    "mep-078": {
+      "routes": [
+        {
+          "product": "numbered-mep-chaos-rising-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Toxel",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-078"
+    },
+    "mep-079": {
+      "routes": [
+        {
+          "product": "numbered-mep-chaos-rising-triple-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Charmeleon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-079"
+    },
+    "mep-080": {
+      "routes": [
+        {
+          "product": "numbered-mep-chaos-rising-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-chaos-rising-pok%C3%A9mon-center-elite-trainer-box",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Fennekin",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-080"
+    },
+    "mep-081": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-greninja-ex-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Greninja ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-081"
+    },
+    "mep-082": {
+      "routes": [
+        {
+          "product": "numbered-mep-pitch-black-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-pitch-black-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Miraidon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-082"
+    },
+    "mep-083": {
+      "routes": [
+        {
+          "product": "numbered-mep-pitch-black-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-pitch-black-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Slowbro",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-083"
+    },
+    "mep-084": {
+      "routes": [
+        {
+          "product": "numbered-mep-pitch-black-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-pitch-black-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Dhelmise",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-084"
+    },
+    "mep-085": {
+      "routes": [
+        {
+          "product": "numbered-mep-pitch-black-build-%26-battle-box",
+          "stamps": [
+            [
+              "set-logo"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-pitch-black-prerelease-staff-promo",
+          "stamps": [
+            [
+              "set-logo",
+              "staff"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Staff promotional printing distributed at the prerelease."
+        }
+      ],
+      "name": "Bastiodon",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-085"
+    },
+    "mep-086": {
+      "routes": [
+        {
+          "product": "numbered-mep-pitch-black-single-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Slowpoke",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-086"
+    },
+    "mep-087": {
+      "routes": [
+        {
+          "product": "numbered-mep-pitch-black-triple-pack-blister",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Binacle",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-087"
+    },
+    "mep-088": {
+      "routes": [
+        {
+          "product": "numbered-mep-pitch-black-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-pitch-black-pok%C3%A9mon-center-elite-trainer-box",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zarude",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-088"
+    },
+    "mep-089": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-forces-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Zeraora ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-089"
+    },
+    "mep-090": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-forces-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Darkrai ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-090"
+    },
+    "mep-091": {
+      "routes": [
+        {
+          "product": "numbered-mep-mega-forces-tins",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mega Dragonite ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-091"
+    },
+    "mep-094": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-tech-sticker-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Alolan Exeggutor",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-094"
+    },
+    "mep-095": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-tech-sticker-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Lucario",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-095"
+    },
+    "mep-096": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-poster-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Moltres",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-096"
+    },
+    "mep-097": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-poster-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Articuno",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-097"
+    },
+    "mep-098": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-poster-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zapdos",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-098"
+    },
+    "mep-099": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-pok%C3%A9mon-ex-box-%E2%80%94-greninja-ex",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Greninja ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-099"
+    },
+    "mep-100": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-pok%C3%A9mon-ex-box-%E2%80%94-sylveon-ex",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Sylveon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-100"
+    },
+    "mep-101": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-elite-trainer-box",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        },
+        {
+          "product": "numbered-mep-30th-celebration-pok%C3%A9mon-center-elite-trainer-box",
+          "stamps": [
+            [
+              "pokemon-center"
+            ]
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Nidorina",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-101"
+    },
+    "mep-102": {
+      "routes": [
+        {
+          "product": "numbered-mep-espeon-ex-30th-celebration-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Victini",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-102"
+    },
+    "mep-103": {
+      "routes": [
+        {
+          "product": "numbered-mep-umbreon-ex-30th-celebration-battle-deck",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Zeraora",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-103"
+    },
+    "mep-104": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-figure-collection-%E2%80%94-mewtwo",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mewtwo",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-104"
+    },
+    "mep-105": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-figure-collection-%E2%80%94-mew",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Mew",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-105"
+    },
+    "mep-106": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-ditto-premium-collection",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Ditto",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-106"
+    },
+    "mep-107": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-ultra-premium-collection-%E2%80%94-day",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-107"
+    },
+    "mep-108": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-ultra-premium-collection-%E2%80%94-day",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Espeon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-108"
+    },
+    "mep-109": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-ultra-premium-collection-%E2%80%94-night",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Pikachu ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-109"
+    },
+    "mep-110": {
+      "routes": [
+        {
+          "product": "numbered-mep-30th-celebration-ultra-premium-collection-%E2%80%94-night",
+          "stamps": [
+            []
+          ],
+          "printings": [
+            {
+              "size": "standard"
+            }
+          ],
+          "detail": "Distributed with this retail product."
+        }
+      ],
+      "name": "Umbreon ex",
+      "edition": "en",
+      "identifierSource": "https://api.tcgdex.net/v2/en/cards/mep-110"
     },
     "P-A-001": {
       "routes": [

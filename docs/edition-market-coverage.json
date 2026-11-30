@@ -1,0 +1,113 @@
+{
+  "built": "2026-11-29",
+  "source": "https://www.cardcorpus.com/docs/prices",
+  "day": {
+    "tcgplayer": [
+      "2026-11-28"
+    ],
+    "cardmarket": [
+      "2026-11-29"
+    ]
+  },
+  "editions": {
+    "ja": {
+      "matchedCards": 12576,
+      "priced": 10758,
+      "variants": 12582,
+      "usdCards": 10758,
+      "eurCards": 0,
+      "sets": 121,
+      "duplicateListingsWithheld": 0
+    },
+    "zh-cn": {
+      "matchedCards": 13472,
+      "priced": 8170,
+      "variants": 9803,
+      "usdCards": 0,
+      "eurCards": 8170,
+      "sets": 99,
+      "duplicateListingsWithheld": 0
+    },
+    "zh-tw": {
+      "matchedCards": 7335,
+      "priced": 0,
+      "variants": 0,
+      "usdCards": 0,
+      "eurCards": 0,
+      "sets": 0,
+      "duplicateListingsWithheld": 0
+    },
+    "ko": {
+      "matchedCards": 20471,
+      "priced": 0,
+      "variants": 0,
+      "usdCards": 0,
+      "eurCards": 0,
+      "sets": 0,
+      "duplicateListingsWithheld": 0
+    },
+    "fr": {
+      "matchedCards": 18876,
+      "priced": 5,
+      "variants": 5,
+      "usdCards": 0,
+      "eurCards": 5,
+      "sets": 1,
+      "duplicateListingsWithheld": 0
+    },
+    "de": {
+      "matchedCards": 18549,
+      "priced": 0,
+      "variants": 0,
+      "usdCards": 0,
+      "eurCards": 0,
+      "sets": 0,
+      "duplicateListingsWithheld": 0
+    },
+    "es": {
+      "matchedCards": 13829,
+      "priced": 0,
+      "variants": 0,
+      "usdCards": 0,
+      "eurCards": 0,
+      "sets": 0,
+      "duplicateListingsWithheld": 0
+    },
+    "it": {
+      "matchedCards": 13994,
+      "priced": 0,
+      "variants": 0,
+      "usdCards": 0,
+      "eurCards": 0,
+      "sets": 0,
+      "duplicateListingsWithheld": 0
+    },
+    "pt": {
+      "matchedCards": 13683,
+      "priced": 0,
+      "variants": 0,
+      "usdCards": 0,
+      "eurCards": 0,
+      "sets": 0,
+      "duplicateListingsWithheld": 0
+    },
+    "ru": {
+      "matchedCards": 1061,
+      "priced": 0,
+      "variants": 0,
+      "usdCards": 0,
+      "eurCards": 0,
+      "sets": 0,
+      "duplicateListingsWithheld": 0
+    },
+    "nl": {
+      "matchedCards": 228,
+      "priced": 0,
+      "variants": 0,
+      "usdCards": 0,
+      "eurCards": 0,
+      "sets": 0,
+      "duplicateListingsWithheld": 0
+    }
+  }
+}

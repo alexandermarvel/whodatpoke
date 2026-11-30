@@ -9,8 +9,6 @@ from collections import defaultdict
 ROOT=Path(__file__).resolve().parent.parent
 CACHE=ROOT/'.history-cache'
 sys.path.insert(0,str(CACHE/'python'))
-import py7zr
-from py7zr.io import BytesIOFactory
 
 def get(url, dest):
     if dest.exists(): return dest.read_bytes()
@@ -30,6 +28,28 @@ def get(url, dest):
     dest.write_bytes(data)
     return data
 
+def pokemon_prices(key):
+    cache=CACHE/('pokemon-prices-'+key+'.json')
+    if cache.exists(): return json.loads(cache.read_text())
+    archive=CACHE/('prices-'+key+'.ppmd.7z')
+    get('https://tcgcsv.com/archive/tcgplayer/prices-'+key+'.ppmd.7z',archive)
+    import py7zr
+    from py7zr.io import BytesIOFactory
+    factory=BytesIOFactory(limit=150_000_000)
+    with py7zr.SevenZipFile(archive) as z:
+        names=[n for n in z.getnames() if len(n.split('/'))==4 and n.split('/')[1]=='3' and n.endswith('/prices')]
+        z.extract(targets=names,factory=factory)
+    prices=[]
+    for name in names:
+        f=factory.get(name); f.seek(0)
+        for p in json.loads(f.read()).get('results',[]):
+            value=p.get('marketPrice')
+            if not isinstance(value,(int,float)) or not math.isfinite(value) or value<=0:continue
+            finish=re.sub('[^a-z0-9]','',p.get('subTypeName','').lower())
+            if finish:prices.append([p['productId'],finish,round(value*100)])
+    cache.write_text(json.dumps(prices,separators=(',',':')))
+    return prices
+
 def main():
     CACHE.mkdir(exist_ok=True)
     stamp_file=CACHE/'tcgcsv-last-updated.txt'
@@ -44,6 +64,20 @@ def main():
             print(f'Using cached source timestamp: {error}',flush=True)
     stamp=stamp_file.read_text().strip()
     end=dt.date.fromisoformat(stamp[:10])
+    if '--snapshot-only' in sys.argv:
+        for offset in range(3):
+            key=(end-dt.timedelta(days=offset)).isoformat()
+            try:
+                prices=pokemon_prices(key)
+            except urllib.error.HTTPError as error:
+                if error.code!=404: raise
+                continue
+            except FileNotFoundError:
+                if '--cached-only' not in sys.argv: raise
+                continue
+            print(f'{key}: {len(prices)} Pokémon market quotes',flush=True)
+            return
+        raise RuntimeError('No daily archive available for the three newest dates')
     first=dt.date(2024,2,8)
     dates={first,end}
     for i in range(31): dates.add(end-dt.timedelta(days=i))
@@ -56,25 +90,9 @@ def main():
     rows=defaultdict(lambda:defaultdict(list))
     found=[]; missing=[]; pending=[]; start=time.time()
     for index,date in enumerate(dates,1):
-        key=date.isoformat(); cache=CACHE/('pokemon-prices-'+key+'.json')
+        key=date.isoformat()
         try:
-            if cache.exists(): prices=json.loads(cache.read_text())
-            else:
-                archive=CACHE/('prices-'+key+'.ppmd.7z')
-                get('https://tcgcsv.com/archive/tcgplayer/prices-'+key+'.ppmd.7z',archive)
-                factory=BytesIOFactory(limit=150_000_000)
-                with py7zr.SevenZipFile(archive) as z:
-                    names=[n for n in z.getnames() if len(n.split('/'))==4 and n.split('/')[1]=='3' and n.endswith('/prices')]
-                    z.extract(targets=names,factory=factory)
-                prices=[]
-                for name in names:
-                    f=factory.get(name);f.seek(0)
-                    for p in json.loads(f.read()).get('results',[]):
-                        value=p.get('marketPrice')
-                        if not isinstance(value,(int,float)) or not math.isfinite(value) or value<=0:continue
-                        finish=re.sub('[^a-z0-9]','',p.get('subTypeName','').lower())
-                        if finish:prices.append([p['productId'],finish,round(value*100)])
-                cache.write_text(json.dumps(prices,separators=(',',':')))
+            prices=pokemon_prices(key)
             day=(date-dt.date(1970,1,1)).days
             for pid,finish,cents in prices: rows[str(pid)][finish].append([day,cents])
             found.append(key)

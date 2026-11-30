@@ -10,7 +10,7 @@
   const psaGuide = window.PSA_QUIZ_GUIDE || [];
   const cache=new Map();
   const shuffle=items=>{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
-  async function get(path, signal){if(cache.has(path))return cache.get(path);const r=await fetch(`${L.api}/${path}`,{signal:AbortSignal.any([signal,AbortSignal.timeout(12000)])});if(!r.ok)throw Error('Catalog unavailable');const data=await r.json();cache.set(path,data);return data;}
+  async function get(path, signal){if(cache.has(path))return cache.get(path);const data=await L.fetchCatalog(path,{signal:AbortSignal.any([signal,AbortSignal.timeout(12000)])});cache.set(path,data);return data;}
   function target(card){
     if(mode==='expansion')return {amount:null,currency:null,printing:'Expansion recognition'};
     if(window.CARD_GRADES.grades[mode]){const q=window.CARD_GRADES.quote(card,mode);return q?{...q,printing:window.CARD_GRADES.grades[mode].name}:null;}

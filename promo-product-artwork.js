@@ -74,7 +74,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "33": {
     "image": "assets/promo-products/33.webp",
-    "glow": "#bba2f1"
+    "glow": "#d9a6a0"
   },
   "35": {
     "image": "assets/products/cutouts/35-cutout.webp",
@@ -242,7 +242,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "105": {
     "image": "assets/products/cutouts/105-cutout.webp",
-    "glow": "#ecdda6"
+    "glow": "#bba2f1"
   },
   "106": {
     "image": "assets/promo-products/106.webp",
@@ -314,11 +314,35 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "143": {
     "image": "assets/promo-products/143.webp",
-    "glow": "#bba2f1"
+    "glow": "#da9ac3"
   },
   "144": {
     "image": "assets/products/cutouts/144-cutout.webp",
     "glow": "#dc9ac3"
+  },
+  "155": {
+    "image": "assets/products/cutouts/155-cutout.webp",
+    "glow": "#c6a798"
+  },
+  "156": {
+    "image": "assets/products/cutouts/156-cutout.webp",
+    "glow": "#d1c298"
+  },
+  "183": {
+    "image": "assets/products/cutouts/183-cutout.webp",
+    "glow": "#e7d6aa"
+  },
+  "189": {
+    "image": "assets/products/cutouts/189-cutout.webp",
+    "glow": "#85b7ce"
+  },
+  "191": {
+    "image": "assets/products/cutouts/191-cutout.webp",
+    "glow": "#9f92bc"
+  },
+  "234": {
+    "image": "assets/products/cutouts/234-cutout.webp",
+    "glow": "#cabaac"
   },
   "281": {
     "image": "assets/promo-products/281.webp",
@@ -334,6 +358,18 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "291": {
     "image": "assets/promo-products/291.webp",
+    "glow": "#ede097"
+  },
+  "313": {
+    "image": "assets/products/cutouts/313-cutout.webp",
+    "glow": "#d78a8d"
+  },
+  "323": {
+    "image": "assets/products/cutouts/323-cutout.webp",
+    "glow": "#f5e194"
+  },
+  "329": {
+    "image": "assets/products/cutouts/329-cutout.webp",
     "glow": "#bba2f1"
   },
   "350": {
@@ -354,7 +390,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "439": {
     "image": "assets/promo-products/439.webp",
-    "glow": "#bba2f1"
+    "glow": "#9dc0cd"
   },
   "578": {
     "image": "assets/promo-products/578.webp",
@@ -426,7 +462,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "969": {
     "image": "assets/promo-products/969.webp",
-    "glow": "#bba2f1"
+    "glow": "#c5d49a"
   },
   "1332": {
     "image": "assets/promo-products/1332.webp",
@@ -538,7 +574,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "1370": {
     "image": "assets/promo-products/1370.webp",
-    "glow": "#bba2f1"
+    "glow": "#f0d288"
   },
   "1371": {
     "image": "assets/promo-products/1371.webp",
@@ -550,7 +586,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "1393": {
     "image": "assets/promo-products/1393.webp",
-    "glow": "#bba2f1"
+    "glow": "#eadaa1"
   },
   "1402": {
     "image": "assets/promo-products/1402.webp",
@@ -562,7 +598,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "1405": {
     "image": "assets/promo-products/1405.webp",
-    "glow": "#bba2f1"
+    "glow": "#e6b699"
   },
   "1406": {
     "image": "assets/promo-products/1406.webp",
@@ -590,7 +626,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "1413": {
     "image": "assets/promo-products/1413.webp",
-    "glow": "#bba2f1"
+    "glow": "#d9bdaf"
   },
   "1414": {
     "image": "assets/promo-products/1414.webp",
@@ -598,6 +634,14 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "1415": {
     "image": "assets/promo-products/1415.webp",
+    "glow": "#bba2f1"
+  },
+  "1421": {
+    "image": "assets/products/cutouts/1421-cutout.webp",
+    "glow": "#f1979d"
+  },
+  "1466": {
+    "image": "assets/products/cutouts/1466-cutout.webp",
     "glow": "#bba2f1"
   },
   "1472": {
@@ -674,7 +718,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "1520": {
     "image": "assets/promo-products/1520.webp",
-    "glow": "#bba2f1"
+    "glow": "#ded2af"
   },
   "1521": {
     "image": "assets/products/cutouts/1521-cutout.webp",
@@ -691,6 +735,10 @@ window.PROMO_PRODUCT_ARTWORK={
   "1529": {
     "image": "assets/promo-products/1529.webp",
     "glow": "#bba2f1"
+  },
+  "1538": {
+    "image": "assets/products/cutouts/1538-cutout.webp",
+    "glow": "#e4a69d"
   },
   "1654": {
     "image": "assets/promo-products/1654.webp",
@@ -714,7 +762,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "1688": {
     "image": "assets/promo-products/1688.webp",
-    "glow": "#bba2f1"
+    "glow": "#e48e93"
   },
   "1689": {
     "image": "assets/promo-products/1689.webp",
@@ -728,6 +776,10 @@ window.PROMO_PRODUCT_ARTWORK={
     "image": "assets/promo-products/1691.webp",
     "glow": "#bba2f1"
   },
+  "1694": {
+    "image": "assets/products/cutouts/1694-cutout.webp",
+    "glow": "#e6c59b"
+  },
   "1709": {
     "image": "assets/products/cutouts/1709-cutout.webp",
     "glow": "#c4dfe4"
@@ -739,6 +791,10 @@ window.PROMO_PRODUCT_ARTWORK={
   "1712": {
     "image": "assets/promo-products/1712.webp",
     "glow": "#bba2f1"
+  },
+  "1724": {
+    "image": "assets/products/cutouts/1724-cutout.webp",
+    "glow": "#f19ca9"
   },
   "1728": {
     "image": "assets/promo-products/1728.webp",
@@ -760,13 +816,21 @@ window.PROMO_PRODUCT_ARTWORK={
     "image": "assets/promo-products/1766.webp",
     "glow": "#bba2f1"
   },
+  "1830": {
+    "image": "assets/products/cutouts/1830-cutout.webp",
+    "glow": "#bba2f1"
+  },
   "1838": {
     "image": "assets/promo-products/1838.webp",
     "glow": "#bba2f1"
   },
   "1839": {
     "image": "assets/promo-products/1839.webp",
-    "glow": "#bba2f1"
+    "glow": "#b7d6a5"
+  },
+  "1846": {
+    "image": "assets/products/cutouts/1846-cutout.webp",
+    "glow": "#abc69a"
   },
   "1869": {
     "image": "assets/products/cutouts/1869-cutout.webp",
@@ -776,9 +840,13 @@ window.PROMO_PRODUCT_ARTWORK={
     "image": "assets/promo-products/1870.webp",
     "glow": "#bba2f1"
   },
+  "1900": {
+    "image": "assets/products/cutouts/1900-cutout.webp",
+    "glow": "#d28e9c"
+  },
   "1951": {
     "image": "assets/promo-products/1951.webp",
-    "glow": "#bba2f1"
+    "glow": "#d49a90"
   },
   "1976": {
     "image": "assets/products/cutouts/1976-cutout.webp",
@@ -820,6 +888,10 @@ window.PROMO_PRODUCT_ARTWORK={
     "image": "assets/products/cutouts/2051-cutout.webp",
     "glow": "#ec9397"
   },
+  "2052": {
+    "image": "assets/products/cutouts/2052-cutout.webp",
+    "glow": "#bba2f1"
+  },
   "2053": {
     "image": "assets/promo-products/2053.webp",
     "glow": "#bba2f1"
@@ -838,15 +910,19 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2076": {
     "image": "assets/promo-products/2076.webp",
-    "glow": "#bba2f1"
+    "glow": "#d89196"
   },
   "2077": {
     "image": "assets/promo-products/2077.webp",
     "glow": "#bba2f1"
   },
+  "2101": {
+    "image": "assets/products/cutouts/2101-cutout.webp",
+    "glow": "#de93ac"
+  },
   "2127": {
     "image": "assets/promo-products/2127.webp",
-    "glow": "#bba2f1"
+    "glow": "#88b0bf"
   },
   "2128": {
     "image": "assets/products/cutouts/2128-cutout.webp",
@@ -862,7 +938,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2154": {
     "image": "assets/promo-products/2154.webp",
-    "glow": "#bba2f1"
+    "glow": "#8fb9ce"
   },
   "2157": {
     "image": "assets/promo-products/2157.webp",
@@ -870,7 +946,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2158": {
     "image": "assets/promo-products/2158.webp",
-    "glow": "#bba2f1"
+    "glow": "#d6909c"
   },
   "2180": {
     "image": "assets/promo-products/2180.webp",
@@ -914,7 +990,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2449": {
     "image": "assets/promo-products/2449.webp",
-    "glow": "#bba2f1"
+    "glow": "#8bb2c7"
   },
   "2458": {
     "image": "assets/promo-products/2458.webp",
@@ -926,7 +1002,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2487": {
     "image": "assets/promo-products/2487.webp",
-    "glow": "#bba2f1"
+    "glow": "#abc9d4"
   },
   "2497": {
     "image": "assets/promo-products/2497.webp",
@@ -934,11 +1010,11 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2498": {
     "image": "assets/promo-products/2498.webp",
-    "glow": "#bba2f1"
+    "glow": "#efdfa0"
   },
   "2508": {
     "image": "assets/promo-products/2508.webp",
-    "glow": "#bba2f1"
+    "glow": "#dca390"
   },
   "2518": {
     "image": "assets/products/cutouts/2518-cutout.webp",
@@ -950,7 +1026,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2565": {
     "image": "assets/promo-products/2565.webp",
-    "glow": "#bba2f1"
+    "glow": "#e4939b"
   },
   "2644": {
     "image": "assets/promo-products/2644.webp",
@@ -970,7 +1046,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2796": {
     "image": "assets/promo-products/2796.webp",
-    "glow": "#bba2f1"
+    "glow": "#dcd4b5"
   },
   "2797": {
     "image": "assets/promo-products/2797.webp",
@@ -982,7 +1058,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2803": {
     "image": "assets/promo-products/2803.webp",
-    "glow": "#bba2f1"
+    "glow": "#b6cfdc"
   },
   "2813": {
     "image": "assets/promo-products/2813.webp",
@@ -990,7 +1066,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2827": {
     "image": "assets/promo-products/2827.webp",
-    "glow": "#bba2f1"
+    "glow": "#dcd3b4"
   },
   "2836": {
     "image": "assets/promo-products/2836.webp",
@@ -1018,7 +1094,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2867": {
     "image": "assets/promo-products/2867.webp",
-    "glow": "#bba2f1"
+    "glow": "#ded4b6"
   },
   "2868": {
     "image": "assets/promo-products/2868.webp",
@@ -1026,7 +1102,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2880": {
     "image": "assets/promo-products/2880.webp",
-    "glow": "#bba2f1"
+    "glow": "#ddd4b5"
   },
   "2883": {
     "image": "assets/promo-products/2883.webp",
@@ -1038,11 +1114,11 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2902": {
     "image": "assets/promo-products/2902.webp",
-    "glow": "#bba2f1"
+    "glow": "#d4a3c4"
   },
   "2910": {
     "image": "assets/promo-products/2910.webp",
-    "glow": "#bba2f1"
+    "glow": "#efe0a0"
   },
   "2912": {
     "image": "assets/promo-products/2912.webp",
@@ -1050,11 +1126,11 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2949": {
     "image": "assets/promo-products/2949.webp",
-    "glow": "#bba2f1"
+    "glow": "#e4d5a4"
   },
   "2962": {
     "image": "assets/promo-products/2962.webp",
-    "glow": "#bba2f1"
+    "glow": "#87bed6"
   },
   "2964": {
     "image": "assets/products/cutouts/2964-cutout.webp",
@@ -1062,11 +1138,11 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "2965": {
     "image": "assets/promo-products/2965.webp",
-    "glow": "#bba2f1"
+    "glow": "#cea69d"
   },
   "2966": {
     "image": "assets/promo-products/2966.webp",
-    "glow": "#bba2f1"
+    "glow": "#99bacf"
   },
   "2974": {
     "image": "assets/products/cutouts/2974-cutout.webp",
@@ -1082,7 +1158,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "3024": {
     "image": "assets/promo-products/3024.webp",
-    "glow": "#bba2f1"
+    "glow": "#93b1bf"
   },
   "3025": {
     "image": "assets/promo-products/3025.webp",
@@ -1090,7 +1166,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "3026": {
     "image": "assets/promo-products/3026.webp",
-    "glow": "#bba2f1"
+    "glow": "#c7a095"
   },
   "3029": {
     "image": "assets/promo-products/3029.webp",
@@ -1112,17 +1188,25 @@ window.PROMO_PRODUCT_ARTWORK={
     "image": "assets/products/cutouts/3048-cutout.webp",
     "glow": "#8db9ca"
   },
+  "3145": {
+    "image": "assets/products/cutouts/3145-cutout.webp",
+    "glow": "#a0cbde"
+  },
+  "3149": {
+    "image": "assets/products/cutouts/3149-cutout.webp",
+    "glow": "#eaca92"
+  },
   "3189": {
     "image": "assets/promo-products/3189.webp",
     "glow": "#bba2f1"
   },
   "3192": {
     "image": "assets/promo-products/3192.webp",
-    "glow": "#bba2f1"
+    "glow": "#dcd5b8"
   },
   "3195": {
     "image": "assets/promo-products/3195.webp",
-    "glow": "#bba2f1"
+    "glow": "#c5b79a"
   },
   "3203": {
     "image": "assets/promo-products/3203.webp",
@@ -1130,7 +1214,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "3209": {
     "image": "assets/promo-products/3209.webp",
-    "glow": "#bba2f1"
+    "glow": "#c1dce3"
   },
   "3211": {
     "image": "assets/promo-products/3211.webp",
@@ -1142,7 +1226,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "3268": {
     "image": "assets/promo-products/3268.webp",
-    "glow": "#bba2f1"
+    "glow": "#da9fa9"
   },
   "3270": {
     "image": "assets/promo-products/3270.webp",
@@ -1151,6 +1235,22 @@ window.PROMO_PRODUCT_ARTWORK={
   "3271": {
     "image": "assets/promo-products/3271.webp",
     "glow": "#bba2f1"
+  },
+  "3348": {
+    "image": "assets/products/cutouts/3348-cutout.webp",
+    "glow": "#d9ac93"
+  },
+  "3349": {
+    "image": "assets/products/cutouts/3349-cutout.webp",
+    "glow": "#e6d5a0"
+  },
+  "3385": {
+    "image": "assets/products/cutouts/3385-cutout.webp",
+    "glow": "#dcd4b6"
+  },
+  "3390": {
+    "image": "assets/products/cutouts/3390-cutout.webp",
+    "glow": "#ded2b3"
   },
   "3440": {
     "image": "assets/promo-products/3440.webp",
@@ -1178,7 +1278,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "3467": {
     "image": "assets/promo-products/3467.webp",
-    "glow": "#bba2f1"
+    "glow": "#e0d5b1"
   },
   "3469": {
     "image": "assets/promo-products/3469.webp",
@@ -1186,7 +1286,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "3470": {
     "image": "assets/promo-products/3470.webp",
-    "glow": "#bba2f1"
+    "glow": "#e2d7b2"
   },
   "3473": {
     "image": "assets/promo-products/3473.webp",
@@ -1210,7 +1310,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "3497": {
     "image": "assets/promo-products/3497.webp",
-    "glow": "#bba2f1"
+    "glow": "#e3d1a9"
   },
   "3503": {
     "image": "assets/promo-products/3503.webp",
@@ -1218,7 +1318,7 @@ window.PROMO_PRODUCT_ARTWORK={
   },
   "3505": {
     "image": "assets/promo-products/3505.webp",
-    "glow": "#bba2f1"
+    "glow": "#e3d4ab"
   },
   "3512": {
     "image": "assets/promo-products/3512.webp",
@@ -1228,12 +1328,48 @@ window.PROMO_PRODUCT_ARTWORK={
     "image": "assets/products/cutouts/3518-cutout.webp",
     "glow": "#d3ccaa"
   },
+  "3529": {
+    "image": "assets/products/cutouts/3529-cutout.webp",
+    "glow": "#f5e18b"
+  },
+  "7260": {
+    "image": "assets/products/cutouts/7260-cutout.webp",
+    "glow": "#e4cfa2"
+  },
   "7310": {
     "image": "assets/promo-products/7310.webp",
-    "glow": "#bba2f1"
+    "glow": "#cd98a5"
   },
   "7324": {
     "image": "assets/promo-products/7324.webp",
     "glow": "#bba2f1"
+  },
+  "7426": {
+    "image": "assets/products/cutouts/7426-cutout.webp",
+    "glow": "#b7cc96"
+  },
+  "7457": {
+    "image": "assets/products/cutouts/7457-cutout.webp",
+    "glow": "#d2c59e"
+  },
+  "8851": {
+    "image": "assets/products/cutouts/8851-cutout.webp",
+    "glow": "#9cadc9"
+  },
+  "8932": {
+    "image": "assets/products/cutouts/8932-cutout.webp",
+    "glow": "#ba8c8f"
+  },
+  "8961": {
+    "image": "assets/products/cutouts/8961-cutout.webp",
+    "glow": "#f5e3ac"
+  },
+  "8989": {
+    "image": "assets/products/cutouts/8989-cutout.webp",
+    "glow": "#ecdba6"
+  },
+  "8990": {
+    "image": "assets/products/cutouts/8990-cutout.webp",
+    "glow": "#86c6d4"
   }
 };

@@ -52,7 +52,8 @@
 .dex-species-link:hover { text-decoration: underline; }
 @media (hover:hover) { .dex-tile:hover { border-color: var(--type); box-shadow: 0 0 19px color-mix(in srgb, var(--type) 30%, transparent); } .dex-tile:hover img { transform: scale(1.07); } }
 .pokemon-profile { display: flex; gap: clamp(14px, 4vw, 58px); align-items: center; padding: 14px clamp(14px, 3vw, 52px); margin: 15px 0 22px; border-radius: 14px; background: radial-gradient(ellipse at 12% 45%, color-mix(in srgb, var(--type) 25%, transparent), transparent 66%), #1017278c; border: 1px solid #8792ae31; }
-.pokemon-profile img { width: clamp(85px, 13vw, 170px); height: auto; aspect-ratio: 1; object-fit: contain; }
+.pokemon-profile #profileArt { width: clamp(85px, 13vw, 165px); height: auto; aspect-ratio: 1; object-fit: contain; flex: none; }
+.pokemon-profile-copy { min-width: 0; }
 .pokemon-profile h1 { overflow-wrap: anywhere; }
 .pokemon-profile .dex-tile-types { justify-content: flex-start; margin-top: 13px; }
 .dex-back, .pokemon-cards-main footer a { color: #c4b5ef; }
@@ -67,3 +68,58 @@
 .card-pull-badge{display:block;color:#d3b9f4;font-size:10px;line-height:1.4;margin:-5px 0 9px}
 .profile-dex-link{display:inline-block;margin-top:10px;color:#c8adf6;font-size:12px}
 .profile-dex-link:hover{text-decoration:underline}
+.pokemon-spotlight {
+  flex: 0 1 min(69%, 1390px);
+  min-width: 0;
+  margin-inline-start: auto;
+  padding-inline-start: clamp(12px, 2vw, 34px);
+  border-inline-start: 1px solid color-mix(in srgb, var(--type) 27%, #56607837);
+}
+.pokemon-spotlight h2 {
+  margin: 3px 0 4px;
+  color: color-mix(in srgb, var(--type) 58%, #e7dfef);
+  text-transform: uppercase;
+  font: 700 .68rem/1.5 Manrope, system-ui;
+  letter-spacing: .14em;
+}
+.pokemon-spotlight-track { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: clamp(8px, 1.2vw, 22px); }
+.pokemon-spotlight-item {
+  display: grid;
+  grid-template-rows: clamp(73px, 7vw, 106px) 2.6em auto;
+  min-width: 0;
+  color: #edf0fa;
+  text-align: center;
+  text-decoration: none;
+  font: 700 .77rem/1.29 Manrope, system-ui;
+  padding: 5px 3px 7px;
+  border-radius: 8px;
+}
+.pokemon-spotlight-item strong { align-self: start; overflow: hidden; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.pokemon-spotlight-item small { color: #afb9d0; font-size: .65rem; line-height: 1.25; align-self: end; }
+.pokemon-spotlight-item small span { color: #d4c2f5; margin-inline-start: 2px; }
+.pokemon-spotlight-art { display: grid; align-items: center; justify-items: center; min-width: 0; min-height: 0; padding: 4px 2px 8px; }
+.pokemon-spotlight-art img { width: 100%; max-width: 155px; height: 100%; min-height: 0; object-fit: contain; filter: drop-shadow(0 5px 8px #0008); transition: transform 115ms ease-out; }
+.pokemon-spotlight-image-error { color: color-mix(in srgb, var(--type) 66%, #ddc9f3); font-size: 2rem; }
+.pokemon-spotlight-item:focus-visible { outline: 1px solid #cebef5; outline-offset: 1px; background: #171221a8; }
+.pokemon-spotlight-item:focus-visible img { filter: drop-shadow(0 0 13px var(--type)); }
+@media (hover:hover) and (pointer:fine) {
+  .pokemon-spotlight-item:hover img { transform: translateY(-3px) scale(1.085); filter: drop-shadow(0 0 11px color-mix(in srgb,var(--type) 77%, #bfa4f8)); }
+  .pokemon-spotlight-item:hover strong { color: #fff; }
+}
+@media (max-width: 920px) {
+  .pokemon-profile { flex-wrap: wrap; column-gap: 17px; row-gap: 10px; }
+  .pokemon-spotlight { flex: 1 1 100%; border-inline-start: 0; padding: 9px 0 0; border-top: 1px solid #b2a9d333; }
+}
+@media (max-width: 570px) {
+  .pokemon-spotlight-track { grid-auto-columns: minmax(95px, 31%); overflow-x: auto; scroll-snap-type: x proximity; padding: 3px 2px 6px; scrollbar-width: thin; scrollbar-color: #8675b766 transparent; }
+  .pokemon-spotlight-item { scroll-snap-align: start; }
+}
+@media (min-width: 2600px) and (min-aspect-ratio: 11/4) {
+  .pokemon-spotlight { flex-basis: min(69%, 1770px); }
+  .pokemon-spotlight-item { grid-template-rows: 124px 2.6em auto; }
+  .pokemon-spotlight-art img { max-width: 180px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .pokemon-spotlight-art img { transition: none; }
+  .pokemon-spotlight-item:hover img { transform: none; }
+}

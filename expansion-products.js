@@ -15,14 +15,14 @@
     if (!promos?.length) return '';
     const images = promos.map(promo => {
       const card = {id:promo.cardId,image:promo.image?.replace(/\/low\.webp$/,'')};
-      const artwork = promo.image || (promo.cardId && V.image(card,'en','low'));
+      const artwork = promo.image || (promo.cardId && V.image(card,L.edition,'low'));
       return {...promo,artwork};
     });
     const promo = images.find(item => item.artwork) || images[0];
     const kind = promo.sample ? 'Example box topper' : promo.boxTopper ? (/^assets\/product-promos\/stamped-/.test(promo.image) ? 'Stamped box topper' : 'Box topper') : 'Included promo';
     const source = promo.cardId && !promo.boxTopper ? V.url(promo.cardId) : promo.source;
     const other = images.filter(item => item !== promo).map(item => item.name);
-    return `<a class="product-promo" href="${esc(source)}" ${promo.cardId && !promo.boxTopper ? 'data-card-edition="en"' : 'target="_blank" rel="noopener"'}
+    return `<a class="product-promo" href="${esc(source)}" ${promo.cardId && !promo.boxTopper ? 'data-card-edition="'+esc(L.edition)+'"' : 'target="_blank" rel="noopener"'}
       title="${esc([promo.name,...other].join(', '))}">
       ${promo.artwork ? `<img class="product-promo-photo" src="${esc(promo.artwork)}" alt="" width="90" height="126" loading="lazy">` : ''}
       <span class="product-promo-copy"><small>${esc(L.t(kind))}</small><strong data-no-translate>${esc(promo.name)}${other.length ? ` +${other.length}` : ''}</strong></span>
@@ -32,8 +32,9 @@
   function render(set) {
     const area = document.getElementById('expansionProducts');
     if (!area) return;
-    const sets = window.EXPANSION_PRODUCT_DATA?.sets;
-    const selected = L.edition === 'en' ? sets?.[set.id] : null;
+    const sets = L.edition === 'en' ? window.EXPANSION_PRODUCT_DATA?.sets :
+      window.CARD_EDITION_RELEASES?.[L.edition]?.sets;
+    const selected = sets?.[set.id];
     const owner = selected?.parent ? sets[selected.parent] : selected;
     const products = (owner?.products || []).filter(p => labels[p.type] && !window.PRODUCT_CUTOUTS?.[p.id]?.unavailable
       && !/build\s*(?:&|and)\s*battle|prerelease kit/i.test(p.name)).slice(0,4);
@@ -42,19 +43,21 @@
       area.replaceChildren();
       return;
     }
-    const artwork = window.SET_ARTWORK?.sets[selected?.parent || set.id];
-    const logo = !selected.parent && set.logo ? set.logo + '.webp' : artwork?.logo ? artwork.logo + '.webp' : artwork?.logoUrl;
+    const artwork = L.edition==='en'?window.SET_ARTWORK?.sets[selected?.parent || set.id]:null;
+    const recoveredLogo=L.edition==='en'?null:window.CARD_ARTWORK?.set(set,L.edition)?.logo;
+    const logo = recoveredLogo || (!selected.parent && set.logo ? set.logo + '.webp' : artwork?.logo ? artwork.logo + '.webp' : artwork?.logoUrl);
     const title = owner.name || set.name;
     area.hidden = false;
     area.innerHTML = `<div class="product-strip-heading"><h2>Expansion products</h2>
-      <span>${selected.parent ? `<a data-no-translate href="${esc(L.url('index.html?set='+selected.parent))}">${esc(title)}</a> · Parent release` : 'Selected releases · English edition'}</span></div>
+      <span>${selected.parent ? `<a data-no-translate href="${esc(L.url('index.html?set='+selected.parent))}">${esc(title)}</a> · Parent release` : L.edition==='en'?'Selected releases · English edition':
+        `${esc(L.t('Selected releases'))} · <span lang="${esc(L.editions[L.edition].language)}" data-no-translate>${esc(L.editions[L.edition].name)}</span>`}</span></div>
       <div class="expansion-product-grid">${products.map(p => {
         const cutout = window.PRODUCT_CUTOUTS?.[p.id];
         const photo = cutout?.image || p.localImage || p.image;
         const [base,wordmark] = labels[p.type];
         const type = p.type === 'enhanced-box' && /enhanced booster/i.test(p.name) ? 'Enhanced Booster Box' : base;
         const promo = promoPreview(p.promos);
-        const label = wordmark ? `<img class="product-type-wordmark" src="assets/product-labels/${wordmark}.webp" alt="${esc(type)}" loading="lazy">` :
+        const label = wordmark && L.edition==='en' ? `<img class="product-type-wordmark" src="assets/product-labels/${wordmark}.webp" alt="${esc(type)}" loading="lazy">` :
           `<span class="product-type-text">${esc(L.t(type))}</span>`;
         return `<figure class="expansion-product" data-product-id="${esc(p.id)}" data-product-type="${esc(p.type)}" tabindex="0"
           style="--product-glow:${cutout?.glow || '#bba2ff'}">
@@ -63,7 +66,8 @@
             ${promo}
           </div>
           <figcaption><span class="composite-product-label">${logo ? `<img class="product-set-wordmark" src="${esc(logo)}" alt="${esc(title)}" loading="lazy">` : `<span>${esc(title)}</span>`}${label}</span>
-          <small class="product-specific" data-no-translate>${esc(p.name)}</small></figcaption>
+          <small class="product-specific" data-no-translate>${esc(p.name)}</small>${L.edition!=='en'&&p.source?
+            `<a class="product-evidence" href="${esc(p.source)}" target="_blank" rel="noopener">${esc(L.t('Product source'))} ↗</a>`:''}</figcaption>
         </figure>`;
       }).join('')}</div>`;
     area.querySelectorAll('img').forEach(img => img.addEventListener('error',() => {

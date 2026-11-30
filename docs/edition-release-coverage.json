@@ -1,0 +1,90 @@
+{
+  "de": {
+    "catalogCards": 21259,
+    "standardRoutes": 129,
+    "standardSetEntries": 18113,
+    "numberedPromos": 8,
+    "productSets": 54,
+    "products": 104
+  },
+  "fr": {
+    "catalogCards": 22852,
+    "standardRoutes": 129,
+    "standardSetEntries": 17949,
+    "numberedPromos": 8,
+    "productSets": 52,
+    "products": 97
+  },
+  "es": {
+    "catalogCards": 19000,
+    "standardRoutes": 84,
+    "standardSetEntries": 13226,
+    "numberedPromos": 8,
+    "productSets": 50,
+    "products": 95
+  },
+  "it": {
+    "catalogCards": 21502,
+    "standardRoutes": 86,
+    "standardSetEntries": 13390,
+    "numberedPromos": 8,
+    "productSets": 59,
+    "products": 96
+  },
+  "pt": {
+    "catalogCards": 17418,
+    "standardRoutes": 84,
+    "standardSetEntries": 13145,
+    "numberedPromos": 6,
+    "productSets": 48,
+    "products": 56
+  },
+  "nl": {
+    "catalogCards": 228,
+    "standardRoutes": 3,
+    "standardSetEntries": 228,
+    "numberedPromos": 1,
+    "productSets": 3,
+    "products": 7
+  },
+  "ru": {
+    "catalogCards": 1061,
+    "standardRoutes": 8,
+    "standardSetEntries": 1022,
+    "numberedPromos": 0,
+    "productSets": 8,
+    "products": 21
+  },
+  "ja": {
+    "catalogCards": 19261,
+    "standardRoutes": 97,
+    "standardSetEntries": 10076,
+    "numberedPromos": 12,
+    "productSets": 97,
+    "products": 194
+  },
+  "ko": {
+    "catalogCards": 22059,
+    "standardRoutes": 75,
+    "standardSetEntries": 7575,
+    "numberedPromos": 0,
+    "productSets": 84,
+    "products": 140
+  },
+  "zh-tw": {
+    "catalogCards": 8980,
+    "standardRoutes": 47,
+    "standardSetEntries": 4758,
+    "numberedPromos": 0,
+    "productSets": 47,
+    "products": 47
+  },
+  "zh-cn": {
+    "catalogCards": 15818,
+    "standardRoutes": 39,
+    "standardSetEntries": 6737,
+    "numberedPromos": 3,
+    "productSets": 39,
+    "products": 43
+  }
+}

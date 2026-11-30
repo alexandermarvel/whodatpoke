@@ -3,7 +3,6 @@
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const L=window.COLLECTOR_LOCALE;
-  const API = L.api;
   const cardKey=id=>L.cardKey(id);
   const validImage = url => typeof url === 'string' && url.startsWith('https://assets.tcgdex.net/');
   const image = (card, quality = 'low') => window.CARD_ARTWORK ? window.CARD_ARTWORK.image(card,L.edition,quality) : validImage(card.image) ? `${card.image}/${quality}.webp` : window.CARD_VIEW.image(card);
@@ -67,15 +66,13 @@
   function toast(message) { $('explorerToast').textContent = message; $('explorerToast').classList.add('visible'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>$('explorerToast').classList.remove('visible'),3000); }
   function save() { try { localStorage.setItem('whodatpoke-cards-v1',JSON.stringify({owned:[...state.owned],wanted:[...state.wanted]})); } catch { toast('Storage is full. Your changes will last for this visit.'); } }
   async function fetchJSON(path, signal) {
-    const timeout=AbortSignal.timeout(18000);
-    const response = await fetch(`${API}/${path}`, {signal:signal?AbortSignal.any([signal,timeout]):timeout});
-    if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
-    return response.json();
+    return L.fetchCatalog(path,{signal});
   }
   async function detail(id, refresh=false, signal) {
     if (!refresh && state.details.has(id)) return state.details.get(id);
     const key=`tcgdex-card-${L.edition}-${id}`, cached=read(key);
-    if (!refresh && cached.time > Date.now()-21600000 && cached.data?.id===id) { const prepared=window.PROMO_ORIGINS?.prepare(cached.data)||cached.data;state.details.set(id,prepared); return prepared; }
+    const local=window.CARD_EDITION_INDEXES?.[L.edition]?.catalog;
+    if (!local && !refresh && cached.time > Date.now()-21600000 && cached.data?.id===id) { const prepared=window.PROMO_ORIGINS?.prepare(cached.data)||cached.data;state.details.set(id,prepared); return prepared; }
     const original=await fetchJSON(`cards/${encodeURIComponent(id)}`,signal),data=window.PROMO_ORIGINS?.prepare(original)||original;
     state.details.set(id,data);
     try { localStorage.setItem(key,JSON.stringify({time:Date.now(),data:original})); } catch { /* Cache is optional. */ }
@@ -84,9 +81,15 @@
   const priceInfo = card => window.CARD_VIEW.priceInfo(state.details.get(card.id) || card);
   function listingPrice(card) {
     const primary = priceInfo(card);
+    if(L.edition!=='en'&&!primary.localized) return {...primary,localized:window.CARD_MARKET.localizedQuotes(card)[0]||null};
     return window.CARD_MARKET.otherFinish(state.details.get(card.id) || card,primary) || primary;
   }
-  function quoteLabel(quote) {
+  const rawPrice=quote=>window.CARD_MARKET.rawQuote(quote);
+  const displayPrice=(card,quote)=>window.CARD_MARKET.displayQuote(card,quote);
+  function quoteLabel(quote,visible) {
+    if(visible?.basis==='seller-ask')return L.t('SELLER ASK')+' · '+visible.currency;
+    if(quote.localized)return quote.localized.provider.toUpperCase()+' · '+quote.localized.currency;
+    if(L.edition!=='en')return 'RAW MARKET';
     if(quote.referenceFinish)return quote.referenceFinish.toUpperCase()+(quote.archived?' · ARCHIVE':' MARKET');
     return quote.archived?'ARCHIVED MARKET':'TCG MARKET';
   }
@@ -101,15 +104,21 @@
   }
   function updateMetrics() {
     const cards=state.cards, total=cards.length, owned=cards.filter(c=>state.owned.has(cardKey(c.id))).length;
-    const quotes=cards.map(priceInfo), priced=quotes.map(p=>p.tcg.marketPrice).filter(p=>Number.isFinite(p) && p>0);
+    const quotes=cards.map(L.edition==='en'?priceInfo:listingPrice), priced=quotes.map(rawPrice).filter(Boolean);
+    const totals=new Map();
+    for(const q of priced)totals.set(q.currency,(totals.get(q.currency)||0)+q.amount);
     const archived=quotes.filter(p=>p.archived).length;
     if($('collectionCount'))$('collectionCount').textContent=state.owned.size;
     $('totalCards').textContent=total || '—';
-    $('setValue').textContent=priced.length ? money(priced.reduce((a,b)=>a+b,0)) : '—';
+    $('setValue').textContent=[...totals].map(([currency,value])=>money(value,currency)).join(' / ')||'—';
     $('priceCoverage').textContent=`${priced.length} of ${total} cards priced · partial coverage`;
     if(archived) $('priceCoverage').textContent=`${priced.length} of ${total} priced · ${archived} archived`;
+    else if(L.edition!=='en')$('priceCoverage').textContent=`${priced.length} of ${total} priced · one quoted printing per card`;
     else if(priced.length===total && total) $('priceCoverage').textContent=`${total} default variants · market sum`;
     $('coveragePercent').textContent=total ? `${Math.round(priced.length/total*100)}%` : '—';
+    if($('coverageSource'))$('coverageSource').textContent=L.edition==='en'?'TCGplayer · USD · ungraded':
+      priced.length?[...new Set(priced.map(p=>`${p.provider} · ${p.currency}`))].join(' / ')+' · ungraded':
+        cards.some((c,i)=>displayPrice(c,quotes[i]))?'Seller asks are shown separately':'No edition-specific quotes';
     $('ownedCount').innerHTML=`${owned} <em>/ ${total}</em>`;
     $('ownedProgress').style.width=`${total ? owned/total*100 : 0}%`;
   }
@@ -125,11 +134,11 @@
         (state.view==='all'||(state.view==='missing'?!state.owned.has(cardKey(c.id)):state[state.view].has(cardKey(c.id))));
     });
     const sort=$('cardSort').value;
-    const prices=sort.startsWith('price') ? new Map(list.map(card=>[card.id,listingPrice(card).tcg.marketPrice])) : null;
+    const prices=sort.startsWith('price') ? new Map(list.map(card=>[card.id,displayPrice(card,listingPrice(card))])) : null;
     const byRarity=raritySort.isSort(sort) && raritySort.comparator(sort,card=>state.details.get(card.id)||card,()=>L.edition);
     return list.sort((a,b)=> {
       if(sort==='name') return a.name.localeCompare(b.name);
-      if(prices) { const ap=prices.get(a.id), bp=prices.get(b.id); if(!Number.isFinite(ap)||ap<=0)return Number.isFinite(bp)&&bp>0?1:0; if(!Number.isFinite(bp)||bp<=0)return -1;return sort==='price-desc'?bp-ap:ap-bp; }
+      if(prices)return window.CARD_MARKET.compareQuotes(prices.get(a.id),prices.get(b.id),sort);
       if(byRarity) return byRarity(a,b)||a.name.localeCompare(b.name,L.language)||a.id.localeCompare(b.id);
       if(allMode && sort==='newest') return b.setDate.localeCompare(a.setDate)||a.setName.localeCompare(b.setName)||a.localId.localeCompare(b.localId,undefined,{numeric:true});
       return a.localId.localeCompare(b.localId,undefined,{numeric:true});
@@ -138,8 +147,8 @@
   function appendCards(cards) {
     const start=$('cardGrid').children.length;
     $('cardGrid').insertAdjacentHTML('beforeend',cards.map(c=> {
-      const d=state.details.get(c.id), quote=listingPrice(c), p=quote.tcg.marketPrice;
-      return `<article class="card-tile" style="--card-glow:${window.CARD_VIEW.accent(d||c)}"><button class="card-open" data-card="${esc(c.id)}" aria-label="Inspect ${esc(c.name)} number ${esc(c.localId)}"><div class="card-art">${image(c)?`<img src="${esc(image(c))}" ${window.CARD_VIEW.imageAttributes(c,L.edition,'low')} alt="${esc(c.name)}" loading="lazy" width="245" height="342">`:'<span>Artwork unavailable</span>'}</div><div class="card-caption"><div class="card-title-row"><strong>${esc(c.name)}</strong><span>#${esc(c.localId)}</span></div><p class="card-rarity">${esc(allMode ? c.setName : d?.rarity || (d ? d.category : 'Loading details…'))}</p><div class="card-price"><small title="${esc(quote.archived?.day || '')}">${esc(quoteLabel(quote))}</small><b>${money(p)}</b></div></div></button><div class="tile-actions"><button data-toggle="owned" data-id="${esc(c.id)}" class="${state.owned.has(cardKey(c.id))?'on':''}" aria-pressed="${state.owned.has(cardKey(c.id))}">${state.owned.has(cardKey(c.id))?'✓ Owned':'+ Collect'}</button><button data-toggle="wanted" data-id="${esc(c.id)}" class="${state.wanted.has(cardKey(c.id))?'on':''}" aria-pressed="${state.wanted.has(cardKey(c.id))}">${state.wanted.has(cardKey(c.id))?'★ Watching':'☆ Watch'}</button></div></article>`;
+      const d=state.details.get(c.id), quote=listingPrice(c), p=displayPrice(c,quote);
+      return `<article class="card-tile" style="--card-glow:${window.CARD_VIEW.accent(d||c)}"><button class="card-open" data-card="${esc(c.id)}" aria-label="Inspect ${esc(c.name)} number ${esc(c.localId)}"><div class="card-art">${image(c)?`<img src="${esc(image(c))}" ${window.CARD_VIEW.imageAttributes(c,L.edition,'low')} alt="${esc(c.name)}" loading="lazy" width="245" height="342">`:'<span>Artwork unavailable</span>'}</div><div class="card-caption"><div class="card-title-row"><strong>${esc(c.name)}</strong><span>#${esc(c.localId)}</span></div><p class="card-rarity">${esc(allMode ? c.setName : d?.rarity || (d ? d.category : 'Loading details…'))}</p><div class="card-price"><small title="${esc(p?.printing?[p.seller,p.condition,p.printing,p.day].filter(Boolean).join(' · '):p?.day||'')}">${esc(quoteLabel(quote,p))}</small><b>${money(p?.amount,p?.currency)}</b></div></div></button><div class="tile-actions"><button data-toggle="owned" data-id="${esc(c.id)}" class="${state.owned.has(cardKey(c.id))?'on':''}" aria-pressed="${state.owned.has(cardKey(c.id))}">${state.owned.has(cardKey(c.id))?'✓ Owned':'+ Collect'}</button><button data-toggle="wanted" data-id="${esc(c.id)}" class="${state.wanted.has(cardKey(c.id))?'on':''}" aria-pressed="${state.wanted.has(cardKey(c.id))}">${state.wanted.has(cardKey(c.id))?'★ Watching':'☆ Watch'}</button></div></article>`;
     }).join(''));
     for (let i=start;i<$('cardGrid').children.length;i++) {
       const img=$('cardGrid').children[i].querySelector('img');
@@ -197,9 +206,10 @@
       element.closest('.card-tile').style.setProperty('--card-glow',window.CARD_VIEW.accent(card));
       element.querySelector('.card-rarity').textContent=card.rarity||card.category||'';
       const price=element.querySelector('.card-price');
-      price.querySelector('small').textContent=quoteLabel(quote);
-      price.querySelector('small').title=quote.archived?.day||'';
-      price.querySelector('b').textContent=money(quote.tcg.marketPrice);
+      const p=displayPrice(card,quote);
+      price.querySelector('small').textContent=quoteLabel(quote,p);
+      price.querySelector('small').title=p?.printing?[p.seller,p.condition,p.printing,p.day].filter(Boolean).join(' · '):p?.day||'';
+      price.querySelector('b').textContent=money(p?.amount,p?.currency);
     }
   }
   async function hydrate(token,refresh,signal) {
@@ -215,7 +225,7 @@
   function finishSetDetails(token) {
     if(token!==state.token)return;
     const {cards}=state;
-    $('dataStatus').textContent=`TCGdex catalog · ${cards.length-state.failures}/${cards.length} card details available${state.failures?' · Refresh to retry missing data':''}`;
+    $('dataStatus').textContent=`${state.set?.catalogSource?'CardCorpus':'TCGdex'} catalog · ${cards.length-state.failures}/${cards.length} card details available${state.failures?' · Refresh to retry missing data':''}`;
     updateFilters();
     if(loading)return;
     updateVisibleDetails();
@@ -327,7 +337,7 @@
       if (!cards && !snapshot.length) throw Error('Catalog unavailable');
       if (cards && (artist || cards.length)) state.cards=cards.length?catalog.cards(cards,artist):[];
       loading=false;
-      $('dataStatus').textContent=cards?'TCGdex catalog · Prices shown where available':'Saved English checklist · Refresh to check for updates';
+      $('dataStatus').textContent=cards?(window.CARD_EDITION_INDEXES?.[L.edition]?.catalog?'CardCorpus catalog':'TCGdex catalog · Prices shown where available'):'Saved English checklist · Refresh to check for updates';
       renderCards(true);
     } catch {
       if(token!==state.token) return;

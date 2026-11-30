@@ -155,9 +155,7 @@
   }
 
   async function get(path) {
-    const response = await fetch(`${L.api}/${path}`, {signal:AbortSignal.timeout(14000)});
-    if (!response.ok) throw Error(`Card catalog returned ${response.status}`);
-    return response.json();
+    return L.fetchCatalog(path,{signal:AbortSignal.timeout(14000)});
   }
 
   function saved() {
@@ -174,9 +172,10 @@
 
   function quoteFor(card) {
     const record = details.get(card.id) || card, primary = V.priceInfo(record);
+    if(L.edition!=='en'&&!primary.localized)return {...primary,localized:window.CARD_MARKET.localizedQuotes(record)[0]||null};
     return window.CARD_MARKET.otherFinish(record,primary) || primary;
   }
-  const market = card => quoteFor(card).tcg.marketPrice;
+  const market = card => window.CARD_MARKET.displayQuote(details.get(card.id)||card,quoteFor(card));
   const oddsNumber=new Intl.NumberFormat(L.language,{maximumSignificantDigits:2});
   function oddsBadge(card) {
     const rate=window.CARD_CONTEXT.context(card).rate;
@@ -197,9 +196,8 @@
       if (sort === 'name') return a.name.localeCompare(b.name,L.language) || orderByNumber(a,b);
       if (sort === 'number') return orderByNumber(a,b);
       if (sort.startsWith('price')) {
-        const left = market(a), right = market(b);
-        if (Number.isFinite(left) && Number.isFinite(right) && left !== right) return sort === 'price-desc' ? right-left : left-right;
-        if (Number.isFinite(left) !== Number.isFinite(right)) return Number.isFinite(left) ? -1 : 1;
+        const order = window.CARD_MARKET.compareQuotes(market(a),market(b),sort);
+        if (order) return order;
       }
       return (b.set?.date || '').localeCompare(a.set?.date || '') || orderByNumber(a,b);
     });
@@ -210,8 +208,14 @@
     $('pokemonCardGrid').innerHTML = list.length ? list.map(card => {
       const quote = quoteFor(card);
       const detail = details.get(card.id) || card, image = V.image(detail,L.edition,'low'), id = L.cardKey(card.id);
+      const price = window.CARD_MARKET.displayQuote(detail,quote);
+      const ask = price?.basis === 'seller-ask';
+      const priceNote = ask ? [price.seller,price.printing,price.condition,price.day].filter(Boolean).join(' · ') :
+        quote.localized ? `${quote.localized.printing} · ${quote.localized.day}` : quote.archived?.day || '';
+      const priceLabel = ask ? `${L.t('SELLER ASK')} · ${price.currency}` : quote.localized ? `${quote.localized.provider} · ${quote.localized.currency}` :
+        quote.referenceFinish ? quote.referenceFinish.toUpperCase() + (quote.archived ? ' · ARCHIVE' : ' MARKET') : quote.archived ? 'ARCHIVED MARKET' : 'TCG MARKET';
       const artwork = image ? `<img src="${V.esc(image)}" ${V.imageAttributes(detail,L.edition,'low')} alt="" width="245" height="342" loading="lazy">` : '<span>Artwork unavailable</span>';
-      return `<article class="card-tile" style="--card-glow:${V.accent(detail)}"><button type="button" class="card-open" data-card="${V.esc(card.id)}"><div class="card-art">${artwork}</div><div class="card-caption"><div class="card-title-row"><strong data-no-translate>${V.esc(card.name)}</strong><span>#${V.esc(card.localId)}</span></div><p class="card-rarity" data-no-translate>${V.esc(card.set?.name || '')}</p>${oddsBadge(detail)}${L.edition==='en'?`<div class="card-price"><small title="${V.esc(quote.archived?.day || '')}">${V.esc(quote.referenceFinish ? quote.referenceFinish.toUpperCase() + (quote.archived?' · ARCHIVE':' MARKET') : quote.archived?'ARCHIVED MARKET':'TCG MARKET')}</small><b>${V.money(market(card))}</b></div>`:''}</div></button><div class="tile-actions">${button('owned',card.id,owned.has(id))}${button('wanted',card.id,wanted.has(id))}</div></article>`;
+      return `<article class="card-tile" style="--card-glow:${V.accent(detail)}"><button type="button" class="card-open" data-card="${V.esc(card.id)}"><div class="card-art">${artwork}</div><div class="card-caption"><div class="card-title-row"><strong data-no-translate>${V.esc(card.name)}</strong><span>#${V.esc(card.localId)}</span></div><p class="card-rarity" data-no-translate>${V.esc(card.set?.name || '')}</p>${oddsBadge(detail)}${L.edition==='en'||price?`<div class="card-price"><small title="${V.esc(priceNote)}">${V.esc(priceLabel)}</small><b>${V.money(price?.amount,price?.currency)}</b></div>`:''}</div></button><div class="tile-actions">${button('owned',card.id,owned.has(id))}${button('wanted',card.id,wanted.has(id))}</div></article>`;
     }).join('') : '<div class="empty">No cards match these filters.</div>';
     for (const img of $('pokemonCardGrid').querySelectorAll('img')) {
       img.addEventListener('error',() => img.replaceWith(Object.assign(document.createElement('span'),{textContent:'Artwork unavailable'})));
@@ -224,7 +228,7 @@
     const key = `tcgdex-card-${L.edition}-${brief.id}`;
     let cached;
     try { cached = JSON.parse(stored(key)); } catch { /* An invalid cache entry can be replaced. */ }
-    const fresh = cached?.data?.id === brief.id && cached.time > Date.now() - 21600000;
+    const fresh = !brief.editionScan && cached?.data?.id === brief.id && cached.time > Date.now() - 21600000;
     const source = fresh ? Promise.resolve(cached.data) : get(`cards/${encodeURIComponent(brief.id)}`);
     const pending = source.then(card => {
       const record = window.PROMO_ORIGINS.prepare({...brief,...card});
@@ -251,7 +255,7 @@
       }
     }));
     if (run !== results.run) return;
-    const priced = cards.filter(card => Number.isFinite(market(card))).length;
+    const priced = cards.filter(card => market(card)).length;
     $('pokemonCardStatus').textContent = `${cards.length} cards · market price available for ${priced}`;
     renderCards();
   }
@@ -268,19 +272,24 @@
     $('profileTypes').innerHTML = badges(pokemon);
     $('viewPokemonDex').href = L.url('pokedex.html?pokemon='+pokemon.id);
     $('pokemonProfile').style.setProperty('--type',colors[pokemon.types[0]]);
+    window.POKEMON_SPOTLIGHT.render(pokemon);
     $('pokemonCardFilter').value = '';
     $('pokemonSetFilter').replaceChildren(new Option(L.t('All sets'),'all'));
     $('pokemonCardGrid').replaceChildren();
     $('pokemonCardStatus').textContent = 'Finding cards across sets…';
     window.WHODATPOKE_SEO?.applyLanguageMetadata(L.language,{name:label(pokemon)});
     try {
+      await L.ready;
+      if (run !== results.run) return;
+      window.POKEMON_SPOTLIGHT.render(pokemon);
       const cards = await window.SPECIES_CARD_CATALOG.cards(pokemon);
       if (run !== results.run) return;
       results.cards = cards;
+      window.POKEMON_SPOTLIGHT.render(pokemon,cards);
       const matchingSets = [...new Map(cards.filter(card => card.set).map(card => [card.set.id,card.set])).values()];
       for (const set of matchingSets.sort((a,b) => a.name.localeCompare(b.name,L.language))) $('pokemonSetFilter').add(new Option(set.name,set.id));
       renderCards();
-      $('pokemonCardStatus').textContent = `${cards.length} cards`;
+      $('pokemonCardStatus').textContent = `${cards.length} cards${L.edition==='en'?'':` · ${cards.filter(card=>market(card)).length} with price references`}`;
       if (cards.length && L.edition === 'en') void loadPrices(cards,run);
     } catch {
       if (run !== results.run) return;

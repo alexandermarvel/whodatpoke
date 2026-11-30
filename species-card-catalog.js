@@ -5,9 +5,7 @@
   const requests=new Map();
   let foreignSets;
   async function get(path) {
-    const response = await fetch(`${L.api}/${path}`, {signal:AbortSignal.timeout(14000)});
-    if (!response.ok) throw Error(`Card catalog returned ${response.status}`);
-    return response.json();
+    return L.fetchCatalog(path,{signal:AbortSignal.timeout(14000)});
   }
 
   function loadScript(path) {
@@ -38,8 +36,8 @@
     const word = name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
     const match = /\p{Script=Latin}/u.test(name) ? new RegExp(`(?:^|[^\\p{L}\\p{N}])${word}(?=$|[^\\p{L}\\p{N}])`, 'iu') : null;
     return cards.filter(card => match ? match.test(card.name) : card.name.includes(name)).map(card => {
-      const set = directory.find(set => card.id.startsWith(`${set.id}-`));
-      return {...card,set:set && {...set,date:sets.get(set.id)?.date || ''}};
+      const set = card.set || directory.find(set => card.id.startsWith(`${set.id}-`));
+      return {...card,set:set && {...set,date:set.releaseDate||sets.get(set.id)?.date||''}};
     });
   }
 

@@ -27,7 +27,8 @@
     await Promise.all(Array.from({length:4},async()=>{while(cursor<keys.length&&run===token){const key=keys[cursor++],item=identity(key);if(!item){done++;continue;}
       if(!records.has(key)){try{
         let cached;try{cached=JSON.parse(localStorage.getItem(`tcgdex-card-${item.edition}-${item.id}`)||'null');}catch{}
-        let card;if(cached?.data?.id===item.id&&cached.time>Date.now()-21600000)card=cached.data;else{const response=await fetch(`https://api.tcgdex.net/v2/${item.edition}/cards/${encodeURIComponent(item.id)}`,{signal:AbortSignal.timeout(18000)});if(!response.ok)throw Error();card=await response.json();}
+        const artwork=await L.loadEditionArtwork(item.edition);
+        let card;if(!artwork?.catalog&&cached?.data?.id===item.id&&cached.time>Date.now()-21600000)card=cached.data;else card=await L.fetchCatalog(`cards/${encodeURIComponent(item.id)}`,{selected:item.edition});
         records.set(key,{...item,card});
       }catch{records.set(key,{...item,error:true});}}
       if(run!==token)return;done++;$('collectionStatus').textContent=`Saved records checked: ${done} / ${keys.length}`;if(done%4===0)draw();

@@ -1,5 +1,7 @@
 # Catalog artwork coverage
 
+For the later artwork audit across all supported card editions, see [Multilingual card artwork](edition-artwork.md).
+
 Reviewed 2026-11-18. This audit covers **221 English set checklists and 23,912 card entries**. 1,781 entries had no supplied card-image URL; **1,780 now have locally stored, matched scans**. 0 remain unresolved. This is a metadata-and-replacement audit, not a claim that every remote primary CDN URL is always available.
 
 ## Matching and image handling

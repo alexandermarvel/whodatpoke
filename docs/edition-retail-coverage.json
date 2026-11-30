@@ -1,0 +1,114 @@
+{
+  "editions": {
+    "ko": {
+      "cards": 136,
+      "offers": 137
+    },
+    "es": {
+      "cards": 1780,
+      "offers": 2307
+    },
+    "de": {
+      "cards": 36,
+      "offers": 36
+    },
+    "fr": {
+      "cards": 60,
+      "offers": 60
+    },
+    "it": {
+      "cards": 1497,
+      "offers": 1829
+    },
+    "zh-tw": {
+      "cards": 148,
+      "offers": 150
+    },
+    "pt": {
+      "cards": 3,
+      "offers": 3
+    },
+    "nl": {
+      "cards": 3,
+      "offers": 3
+    },
+    "ru": {
+      "cards": 2,
+      "offers": 2
+    }
+  },
+  "sources": {
+    "universe-ko": {
+      "name": "Universe TCG",
+      "edition": "ko",
+      "day": "2026-11-29",
+      "checked": 237,
+      "matched": 148,
+      "offers": 120
+    },
+    "shiny-ko": {
+      "name": "ShinyCardboard4u",
+      "edition": "ko",
+      "day": "2026-11-29",
+      "checked": 23,
+      "matched": 17,
+      "offers": 17
+    },
+    "universe-es": {
+      "name": "Universe TCG",
+      "edition": "es",
+      "day": "2026-11-29",
+      "checked": 2000,
+      "matched": 1812,
+      "offers": 2307
+    },
+    "mr-de": {
+      "name": "Mr. Collect",
+      "edition": "de",
+      "day": "2026-11-29",
+      "checked": 62,
+      "matched": 36,
+      "offers": 36
+    },
+    "neyzer-fr": {
+      "name": "Neyzer TCG",
+      "edition": "fr",
+      "day": "2026-11-29",
+      "checked": 79,
+      "matched": 60,
+      "offers": 60
+    },
+    "bsa-it": {
+      "name": "BSA Store",
+      "edition": "it",
+      "day": "2026-11-29",
+      "checked": 2250,
+      "matched": 1829,
+      "offers": 1829
+    },
+    "hobby-tw": {
+      "name": "TCGHOBBY",
+      "edition": "zh-tw",
+      "day": "2026-11-29",
+      "checked": 1088,
+      "matched": 165,
+      "offers": 150
+    },
+    "farol-pt": {
+      "name": "Farol",
+      "edition": "pt",
+      "day": "2026-11-29",
+      "checked": 3,
+      "matched": 3,
+      "offers": 2
+    },
+    "rare-nl": {
+      "name": "Rarecards",
+      "edition": "nl",
+      "day": "2026-11-29",
+      "checked": 21,
+      "matched": 20,
+      "offers": 0
+    }
+  }
+}

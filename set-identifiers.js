@@ -4,7 +4,7 @@
   const L=window.COLLECTOR_LOCALE,details=new Map(),pending=new Map();
   function classify(set){
     const series=set.serie?.id||window.ARCHIVE_UI?.eraFor(set)?.id;
-    const source=`${L.api}/sets/${encodeURIComponent(set.id)}`;
+    const source=set.catalogSource||`${L.api}/sets/${encodeURIComponent(set.id)}`;
     if((['en','de','fr','es','it','pt','nl'].includes(L.edition)&&set.id==='base1')||(L.edition==='ja'&&set.id==='PMCG1'))return {kind:'none',source};
     if(series==='tcgp')return {kind:'digital',source};
     // Modern international cards print an expansion CODE, not the marketing logo.
@@ -30,7 +30,7 @@
   }
   async function load(id){
     if(details.has(id))return details.get(id);if(pending.has(id))return pending.get(id);
-    const promise=(async()=>{try{const r=await fetch(`${L.api}/sets/${encodeURIComponent(id)}`,{signal:AbortSignal.timeout(18000)});if(!r.ok)return null;const set=await r.json();details.set(id,set);return set;}catch{return null;}finally{pending.delete(id);}})();pending.set(id,promise);return promise;
+    const promise=(async()=>{try{const set=await L.fetchCatalog(`sets/${encodeURIComponent(id)}`);details.set(id,set);return set;}catch{return null;}finally{pending.delete(id);}})();pending.set(id,promise);return promise;
   }
   function update(set){details.set(set.id,set);return render(set,{large:true});}
   // Resolve missing regional metadata only when a tile enters the viewport.

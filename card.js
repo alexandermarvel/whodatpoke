@@ -44,8 +44,9 @@
     if(!id||!(window.CARD_ARTWORK?window.CARD_ARTWORK.validId(id):/^[a-zA-Z0-9.\-]{1,100}$/.test(id))){$('cardRecord').innerHTML='<div class="empty"><strong>Choose a card to inspect.</strong><a href="index.html">Browse the card explorer →</a></div>';return;}
     try{
       let cached;try{cached=JSON.parse(localStorage.getItem(`tcgdex-card-${window.COLLECTOR_LOCALE.edition}-${id}`)||'null');}catch{}
-      if(cached?.data?.id===id&&cached.time>Date.now()-21600000)card=cached.data;
-      else{const response=await fetch(`${window.COLLECTOR_LOCALE.api}/cards/${encodeURIComponent(id)}`,{signal:AbortSignal.timeout(18000)});if(!response.ok)throw new Error(response.status===404?'This card ID is not in the catalog.':'The card catalog is temporarily unavailable.');card=await response.json();try{localStorage.setItem(`tcgdex-card-${window.COLLECTOR_LOCALE.edition}-${id}`,JSON.stringify({time:Date.now(),data:card}));}catch{}}
+      const local=window.CARD_EDITION_INDEXES?.[window.COLLECTOR_LOCALE.edition]?.catalog;
+      if(!local&&cached?.data?.id===id&&cached.time>Date.now()-21600000)card=cached.data;
+      else{card=await window.COLLECTOR_LOCALE.fetchCatalog(`cards/${encodeURIComponent(id)}`);try{localStorage.setItem(`tcgdex-card-${window.COLLECTOR_LOCALE.edition}-${id}`,JSON.stringify({time:Date.now(),data:card}));}catch{}}
       card=window.PROMO_ORIGINS?.prepare(card)||card;
       const requested=Number(params.get('variant'));
       const finishKey=value=>String(value||'').toLowerCase().replace(/[^a-z0-9]/g,'');

@@ -10,6 +10,22 @@
   const preferredEdition=rendered?null:stored('whodatpoke-card-edition');
   const edition=Object.hasOwn(editions,params.get('edition'))?params.get('edition'):(Object.hasOwn(editions,preferredEdition)?preferredEdition:languages[language][1]);
   const rows=[
+    ['Featured products','Empfohlene Produkte','Produits à découvrir','Productos destacados','Prodotti in evidenza','Produtos em destaque','関連商品','추천 상품','精选商品','精選商品','Избранные товары','Uitgelichte producten','Uitgesoekte produkte'],
+    ['Find this Pokémon in packs','Booster mit diesem Pokémon','Boosters contenant ce Pokémon','Sobres con este Pokémon','Buste con questo Pokémon','Boosters com este Pokémon','このポケモンが収録されたパック','이 포켓몬이 수록된 팩','收录此宝可梦的补充包','收錄此寶可夢的擴充包','Бустеры с этим покемоном','Boosters met deze Pokémon','Pakke met dié Pokémon'],
+    ['Includes this Pokémon','Karte enthalten','Carte incluse','Carta incluida','Carta inclusa','Carta incluída','カード同梱','카드 포함','附带该卡牌','內附該卡牌','Карта в комплекте','Kaart inbegrepen','Kaart ingesluit'],
+    ['Features this Pokémon','Mit diesem Pokémon','Met ce Pokémon à l’honneur','Con este Pokémon','Con questo Pokémon','Com este Pokémon em destaque','このポケモンをフィーチャー','이 포켓몬이 등장','主打此宝可梦','主打此寶可夢','С этим покемоном','Met deze Pokémon','Met dié Pokémon'],
+    ['Random pull','Zufallsfund','Tirage aléatoire','Al azar','Estrazione casuale','Pode sair no pacote','ランダム封入','무작위 봉입','随机抽取','隨機抽取','Случайная карта','Willekeurige kaart','Ewekansige kaart'],
+    ['Find listings','Angebote suchen','Chercher des offres','Buscar ofertas','Cerca offerte','Buscar ofertas','出品を探す','판매 상품 찾기','查找商品','尋找商品','Найти предложения','Zoek aanbiedingen','Soek aanbiedinge'],
+    ['View product','Produkt ansehen','Voir le produit','Ver producto','Vedi prodotto','Ver produto','商品を見る','상품 보기','查看商品','查看商品','Смотреть товар','Bekijk product','Bekyk produk'],
+    ['Product source','Produktquelle','Source du produit','Fuente del producto','Fonte del prodotto','Fonte do produto','商品情報','상품 출처','商品来源','商品來源','Источник товара','Productbron','Produkbron'],
+    ['Selected releases','Ausgewählte Produkte','Sélection de produits','Productos seleccionados','Prodotti selezionati','Produtos selecionados','関連商品','관련 상품','精选商品','精選商品','Избранные товары','Geselecteerde producten','Gekose produkte'],
+    ['Edition reference','Nachweis zur Ausgabe','Référence de l’édition','Referencia de la edición','Riferimento dell’edizione','Referência da edição','版の出典','에디션 출처','版本资料','版本資料','Источник издания','Editiebron','Uitgawebron'],
+    ['The exact pack, product, or event for this printing has not been verified yet.','Die genaue Herkunft dieser Ausgabe wurde noch nicht bestätigt.','Le booster, le produit ou l’évènement d’origine de cette impression n’a pas encore été vérifié.','Aún no se ha verificado el sobre, producto o evento exacto de esta impresión.','La busta, il prodotto o l’evento esatto di questa stampa non è ancora stato verificato.','O pacote, produto ou evento exato desta impressão ainda não foi verificado.','この印刷版の入手元となるパック・商品・イベントは未確認です。','이 인쇄본의 정확한 입수 팩, 상품 또는 이벤트는 아직 확인되지 않았습니다.','此印刷版本的具体卡包、商品或活动尚未核实。','此印刷版本的確切卡包、商品或活動尚未查證。','Точный бустер, товар или событие для этой версии пока не подтверждены.','De precieze booster, het product of het evenement voor deze druk is nog niet bevestigd.','Die presiese pak, produk of geleentheid vir hierdie druk is nog nie bevestig nie.'],
+    ['The standard printing is part of this edition’s booster pool. Promos and stamped versions may have separate origins.','Die reguläre Version ist in den Boostern dieser Ausgabe enthalten. Promo- und Stempelvarianten können aus anderen Quellen stammen.','La version standard fait partie des boosters de cette édition. Les cartes promo ou marquées peuvent avoir une autre provenance.','La versión estándar puede salir en los sobres de esta edición. Las promocionales y selladas pueden tener otro origen.','La versione standard è presente nelle buste di questa edizione. Le promo e le versioni con timbro possono avere un’altra origine.','A versão padrão pode sair nos boosters desta edição. Promos e versões carimbadas podem ter outra origem.','通常版はこの版の拡張パックに収録。プロモ版やスタンプ付きの版は入手方法が異なる場合があります。','일반판은 이 에디션의 부스터 팩에 수록됩니다. 프로모와 스탬프판은 입수 경로가 다를 수 있습니다.','普通版本收录于此版本补充包中。特典卡及带印记的版本可能有不同来源。','一般版本收錄於此版本擴充包中。贈卡及帶印記的版本可能有不同來源。','Обычная версия встречается в бустерах этого издания. Промо и версии со штампом могут иметь другое происхождение.','De standaarddruk zit in de boosters van deze editie. Promo’s en gestempelde versies kunnen een andere herkomst hebben.','Die standaarddruk is in die uitgawe se pakke. Promosies en gestempelde weergawes kan ’n ander herkoms hê.'],
+    ['SELLER ASK','HÄNDLERPREIS','PRIX VENDEUR','PRECIO DEL VENDEDOR','PREZZO DEL VENDITORE','PREÇO DO VENDEDOR','出品価格','판매자 호가','卖家标价','賣家開價','ЦЕНА ПРОДАВЦА','VRAAGPRIJS','VRAAGPRYS'],
+    ['Seller asks','Händlerpreise','Prix des vendeurs','Precios de vendedores','Prezzi dei venditori','Preços dos vendedores','出品価格','판매자 호가','卖家标价','賣家開價','Цены продавцов','Vraagprijzen','Vraagpryse'],
+    ['Seller asks are shown separately','Händlerpreise stehen separat','Les prix des vendeurs sont affichés séparément','Los precios de vendedores se muestran por separado','I prezzi dei venditori sono indicati a parte','Os preços dos vendedores são exibidos separadamente','出品価格は別に表示','판매자 호가는 별도 표시','卖家标价单独显示','賣家開價另列','Цены продавцов показаны отдельно','Vraagprijzen staan apart','Vraagpryse word afsonderlik getoon'],
+    ['Asking prices, not sales or market values. Check current stock, condition, and shipping on the seller’s page.','Angebotspreise, keine Verkaufspreise oder Marktwerte. Aktuellen Bestand, Zustand und Versand beim Händler prüfen.','Prix demandés, et non prix de vente ou valeurs de marché. Vérifiez le stock, l’état et la livraison chez le vendeur.','Precios solicitados, no de venta ni de mercado. Consulta la disponibilidad, el estado y el envío en la página del vendedor.','Prezzi richiesti, non prezzi di vendita o valori di mercato. Verifica disponibilità, condizioni e spedizione dal venditore.','Preços anunciados, não valores de venda ou de mercado. Confira estoque, estado e frete na página do vendedor.','出品価格であり、成約価格や相場ではありません。在庫・状態・送料は販売元でご確認ください。','판매자 호가이며 실거래가나 시세가 아닙니다. 판매자 페이지에서 재고, 상태 및 배송비를 확인하세요.','这是卖家标价，并非成交价或市场价。请在卖家页面核实库存、品相和运费。','這是賣家開價，並非成交價或市價。請在賣家頁面確認庫存、品相和運費。','Это цены предложений, а не цены продаж или рыночная стоимость. Наличие, состояние и доставку уточняйте у продавца.','Vraagprijzen, geen verkoopprijzen of marktwaarden. Controleer voorraad, staat en verzending bij de verkoper.','Vraagpryse, nie verkooppryse of markwaardes nie. Gaan voorraad, toestand en versending by die verkoper na.'],
     ['PSA Population','PSA-Population','Population PSA','Población PSA','Popolazione PSA','População PSA','PSA鑑定枚数','PSA 등급별 수량','PSA评级数量','PSA評級數量','Популяция PSA','PSA-populatie','PSA-populasie'],
     ['Total graded','Bewertet insgesamt','Total gradé','Total graduado','Totale gradate','Total graduado','鑑定総数','총 등급 수량','评级总数','評級總數','Всего оценено','Totaal beoordeeld','Totaal gegradeer'],
     ['Grade breakdown and sources','Bewertungsstufen und Quellen','Détail par note et sources','Desglose por grado y fuentes','Dettaglio per grado e fonti','Detalhes por grau e fontes','グレード別内訳と出典','등급별 상세 및 출처','各等级数量及来源','各等級數量及來源','Распределение по оценкам и источники','Details per grade en bronnen','Verdeling per graad en bronne'],
@@ -199,8 +215,75 @@
     else result.searchParams.set('edition',selectedEdition);
     return result.href;
   }
+  const editionIndexBase=document.currentScript?.src||location.href, editionLoads=new Map();
+  function loadEditionIndex(selected,directory,global){
+    if(selected==='en'||!Object.hasOwn(editions,selected))return Promise.resolve(null);
+    const indexed=window[global]?.[selected];
+    if(indexed)return Promise.resolve(indexed);
+    const key=directory+'/'+selected;
+    if(!editionLoads.has(key))editionLoads.set(key,new Promise(resolve=>{
+      const script=document.createElement('script');
+      script.src=new URL('data/'+key+'.js',editionIndexBase).href;
+      script.onload=()=>resolve(window[global]?.[selected]||null);
+      script.onerror=()=>{editionLoads.delete(key);resolve(null);};
+      document.head.append(script);
+    }));
+    return editionLoads.get(key);
+  }
+  const loadEditionArtwork=(selected=edition)=>loadEditionIndex(selected,'edition-artwork','CARD_EDITION_INDEXES');
+  const loadEditionMarket=(selected=edition)=>typeof document.createElement==='function'?
+    loadEditionIndex(selected,'edition-market','CARD_EDITION_MARKETS'):Promise.resolve(null);
+  const retailEditions=new Set(['de','fr','es','it','pt','ko','zh-tw','ru','nl']);
+  const loadEditionRetail=(selected=edition)=>retailEditions.has(selected)&&typeof document.createElement==='function'?
+    loadEditionIndex(selected,'edition-retail','CARD_EDITION_RETAIL'):Promise.resolve(null);
+  const loadEditionReleases=()=>edition!=='en'&&typeof document.createElement==='function'?
+    loadEditionIndex(edition,'edition-releases','CARD_EDITION_RELEASES'):Promise.resolve(null);
+  function indexedCard(set,row,selected){
+    const [id,localId,name,face,rarity,category]=row;
+    return {id:set.id+'-'+id,localId,name,editionScan:{edition:selected,face},rarity,
+      category:({pokemon:'Pokémon',trainer:'Trainer',energy:'Energy'})[category]||category,set};
+  }
+  function readLocalCatalog(data,pathname,selected){
+    const sets=data?.catalog?.sets;if(!sets)return;
+    if(pathname==='sets')return Object.values(sets).map(s=>s.brief);
+    if(pathname==='cards'||pathname.startsWith('cards?')){
+      const query=pathname.includes('?')?new URLSearchParams(pathname.split('?')[1]):null;
+      const name=query?.get('name');
+      if(query&&!name?.startsWith('like:'))return [];
+      const term=name?.slice(5).toLowerCase();
+      return Object.values(sets).flatMap(({brief,rows})=>rows.filter(row=>!term||row[2].toLowerCase().includes(term))
+        .map(row=>indexedCard(brief,row,selected)));
+    }
+    const [kind,encoded]=pathname.split('/');
+    if(!encoded||!['sets','cards'].includes(kind))return;
+    const id=decodeURIComponent(encoded), cardOf=(set,row)=>indexedCard(set,row,selected);
+    if(kind==='sets'&&Object.hasOwn(sets,id)){
+      const {brief,rows}=sets[id];return {...brief,cards:rows.map(row=>cardOf(brief,row))};
+    }
+    if(kind==='cards'){
+      let cut=id.lastIndexOf('-');
+      while(cut>0){
+        const set=sets[id.slice(0,cut)];
+        if(set){const row=set.rows.find(row=>row[0]===id.slice(cut+1));if(row)return cardOf(set.brief,row);}
+        cut=id.lastIndexOf('-',cut-1);
+      }
+    }
+    return null;
+  }
+  async function fetchCatalog(path,{signal,selected=edition}={}){
+    const data=await loadEditionArtwork(selected);
+    const local=readLocalCatalog(data,path,selected);
+    if(local)return local;
+    if(data?.catalog&&selected==='zh-cn'&&local===null)throw Error('This card or set is not in the Simplified Chinese catalog.');
+    const timeout=AbortSignal.timeout(18000);
+    const response=await fetch(`https://api.tcgdex.net/v2/${selected}/${path}`,{signal:signal?AbortSignal.any([signal,timeout]):timeout});
+    if(!response.ok)throw Error(response.status===404?'This card or set ID is not in the catalog.':`Catalog request failed (${response.status})`);
+    return response.json();
+  }
   async function loadCatalog(){
     if(!window.CARD_ARCHIVE||edition==='en')return;
+    const artwork=await loadEditionArtwork();
+    if(artwork?.catalog?.eras?.length){window.CARD_ARCHIVE={eras:artwork.catalog.eras};return;}
     const key=`whodatpoke-catalog-${edition}`,cached=stored(key);try{const parsed=JSON.parse(cached);if(parsed?.time>Date.now()-86400000&&parsed.eras?.length){window.CARD_ARCHIVE={eras:parsed.eras};return;}}catch{}
     const get=async path=>{const r=await fetch(`https://api.tcgdex.net/v2/${edition}/${path}`,{signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('Catalog unavailable');return r.json();};
     try{
@@ -209,9 +292,19 @@
       if(!eras.length)throw Error('Catalog empty');window.CARD_ARCHIVE={eras};try{localStorage.setItem(key,JSON.stringify({time:Date.now(),eras}));}catch{}
     }catch{document.documentElement.dataset.catalogError='true';window.CARD_ARCHIVE={eras:[]};}
   }
-  const L={language,languages,editions,t,translate,cardKey,url,get edition(){return edition;},get api(){return `https://api.tcgdex.net/v2/${edition}`;}};
+  const L={language,languages,editions,t,translate,cardKey,url,loadEditionArtwork,loadEditionMarket,fetchCatalog,get edition(){return edition;},get api(){return `https://api.tcgdex.net/v2/${edition}`;}};
   L.knownLanguages=order;
-  L.ready=loadCatalog();window.COLLECTOR_LOCALE=L;document.documentElement.lang=language;
+  window.COLLECTOR_LOCALE=L;document.documentElement.lang=language;
+  L.ready=Promise.all([loadCatalog(),loadEditionArtwork(),loadEditionMarket(),loadEditionRetail(),loadEditionReleases()]).then(([,artwork])=>{
+    if(!artwork)return;
+    const footer=document.querySelector('footer');
+    if(!footer||(!window.CARD_ARCHIVE&&!document.getElementById('cardRecord')&&!document.getElementById('savedCardGrid')))return;
+    const credit=document.createElement('a');
+    credit.href='https://github.com/cardcorpus/pokemon-card-dataset';
+    credit.target='_blank';credit.rel='noopener';credit.textContent='CardCorpus · CC BY 4.0';
+    credit.title='Supplemental card catalog and scan references';
+    footer.append(credit);
+  });
   let queued=false;new MutationObserver(()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;translate();});}).observe(document.body,{childList:true,subtree:true,characterData:true});
   translate();
 })();
