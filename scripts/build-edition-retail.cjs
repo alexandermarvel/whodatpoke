@@ -2,6 +2,8 @@
 const fs=require('node:fs'),path=require('node:path');
 const stores=require('./fetch-edition-retail.cjs');
 const reviewed=require('./edition-retail-reviewed.cjs');
+const storefronts=require('./edition-retail-storefronts.cjs');
+const {configs:publicStores}=require('./fetch-public-retail.cjs');
 const root=path.resolve(__dirname,'..'),cache=path.join(root,'.artwork-research','editions');
 const out=path.join(root,'data','edition-retail');
 const editions={ko:'korean',es:'spanish',de:'german',fr:'french',it:'italian','zh-tw':'zh-hant',pt:'portuguese',nl:'dutch',ru:'russian'};
@@ -121,7 +123,7 @@ function quoteVariant(store,p,common,variant){
 }
 function findMatches(desc,index){
   if(!desc?.num)return [];
-  const options=index.get(number(desc.num))||[];
+  const num=number(desc.num),options=index.get(num)||[];
   const names=new Set((desc.names||[desc.name]).map(key).filter(Boolean));
   const exact=options.filter(entry=>{
     if(!entry.names.some(n=>names.has(n)))return false;
@@ -129,8 +131,11 @@ function findMatches(desc,index){
     const codes=(desc.codeList||[desc.code]).filter(Boolean).map(setCode);
     if(desc.shopId){
       if(!entry.ids.some(id=>key(id)===key(desc.shopId)))return false;
+    }else if(desc.catalogSet){
+      const set=desc.catalogSet.toLowerCase();
+      if(!entry.ids.some(id=>id.toLowerCase().startsWith(set+'-')&&number(id.slice(set.length+1))===num))return false;
     }else if(codes.length){
-      const match=codes.some(code=>entry.codes.has(code)||entry.codes.has(code.replace(/F$/,'')));
+      const match=codes.some(code=>entry.codes.has(code)||!desc.exactCode&&entry.codes.has(code.replace(/F$/,'')));
       if(!match)return false;
     }else if(desc.set){
       const name=key(desc.set);
@@ -169,7 +174,7 @@ function setup(edition,catalog){
 const report={editions:{},sources:{}};
 fs.mkdirSync(out,{recursive:true});
 for(const [edition,catalog] of Object.entries(editions)){
-  const index=setup(edition,catalog),records={};
+  const index=setup(edition,catalog),records={},targetFile=read('price-targets-'+edition+'.json');
   for(const store of stores.filter(s=>s.edition===edition)){
     const file=path.join(cache,'retail',store.id+'.json');
     if(!fs.existsSync(file))continue;
@@ -191,14 +196,56 @@ for(const [edition,catalog] of Object.entries(editions)){
     }
     report.sources[store.id]={name:store.label,edition,day,checked:items.length,matched,offers};
   }
-  for(const id of Object.keys(records)){
-    const distinct=[...new Map(records[id].map(row=>[row[4],row])).values()];
-    records[id]=distinct.sort((a,b)=>a[1].localeCompare(b[1])||a[2]-b[2]||a[0].localeCompare(b[0])).slice(0,8);
+  for(const store of publicStores.filter(s=>s.edition===edition)){
+    const file=path.join(cache,'retail',store.id+'.json');
+    if(!fs.existsSync(file))continue;
+    const {day,items,pages}=JSON.parse(fs.readFileSync(file,'utf8'));
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(day)||!Array.isArray(items))throw Error('Invalid storefront snapshot: '+store.id);
+    const sets=new Set(),unmatched=[];
+    let offers=0;
+    for(const row of items){
+      if(!row.href?.startsWith(store.prefix)||!/^[a-z0-9_-]+\/?$/i.test(row.href.slice(store.prefix.length))||
+        !Number.isSafeInteger(row.cents)||row.cents<=0||!row.name)continue;
+      const ids=findMatches({...row,exactCode:true},index);
+      if(!ids.length){unmatched.push(row.name+' '+row.num+' '+(row.code||row.catalogSet||row.set));continue;}
+      offers++;
+      const url=new URL(row.href,store.collection).href;
+      for(const id of ids){
+        sets.add(targetFile[id][0]);
+        (records[id]??=[]).push([store.name,store.currency,row.cents,day,url,
+          row.condition||'',row.finish==='Comum'?'Non-holo':row.finish||'Finish not stated']);
+      }
+    }
+    report.sources[store.id]={name:store.name,edition,day,collection:store.collection,pages,
+      checked:items.length,matched:offers,offers,sets:sets.size,withheld:unmatched.length,
+      ...(unmatched.length?{withheldSample:unmatched.slice(0,10)}:{})};
   }
-  const targetFile=read('price-targets-'+edition+'.json');
+  for(const store of storefronts.filter(s=>s.edition===edition)){
+    const lines=store.rows.trim().split('\n'),misses=[];
+    let offers=0;
+    for(const line of lines){
+      const [name,serial,expansion,cents,handle,finish]=line.split('|');
+      const [num,den]=serial.split('/');
+      const value=Number(cents);
+      if(!name||!num||!expansion||!Number.isSafeInteger(value)||value<=0||
+        !/^[a-z0-9-]+$/.test(handle))throw Error('Malformed storefront evidence: '+store.id+' '+line);
+      const set=store.aliases?.[expansion]||expansion;
+      const ids=findMatches({names:[name,store.names?.[handle]],num,den,...(store.match==='code'?{code:expansion}:{set})},index);
+      if(!ids.length){misses.push(name+' '+serial+' '+expansion);continue;}
+      offers++;
+      for(const id of ids)(records[id]??=[]).push([store.name,store.currency,value,store.day,
+        store.productBase+handle,'',finish||'Finish not stated']);
+    }
+    report.sources[store.id]={name:store.name,edition,day:store.day,collection:store.collection,
+      checked:lines.length,matched:offers,offers,...(misses.length?{withheld:misses}:{})};
+  }
   for(const [id,rows] of Object.entries(reviewed[edition]||{})){
     if(!Object.hasOwn(targetFile,id))throw Error('Unmapped reviewed listing: '+edition+'/'+id);
     (records[id]??=[]).push(...rows);
+  }
+  for(const id of Object.keys(records)){
+    const distinct=[...new Map(records[id].map(row=>[row[4],row])).values()];
+    records[id]=distinct.sort((a,b)=>a[1].localeCompare(b[1])||a[2]-b[2]||a[0].localeCompare(b[0])).slice(0,8);
   }
   report.editions[edition]={cards:Object.keys(records).length,offers:Object.values(records).reduce((a,r)=>a+r.length,0)};
   fs.writeFileSync(path.join(out,edition+'.js'),'// In-stock seller asks only; see docs/edition-market.md.\nwindow.CARD_EDITION_RETAIL ??= Object.create(null);\nwindow.CARD_EDITION_RETAIL['+JSON.stringify(edition)+']='+JSON.stringify(records)+';\n');

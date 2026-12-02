@@ -1,20 +1,20 @@
 {
   "editions": {
     "ko": {
-      "cards": 136,
-      "offers": 137
+      "cards": 547,
+      "offers": 639
     },
     "es": {
       "cards": 1780,
       "offers": 2307
     },
     "de": {
-      "cards": 36,
-      "offers": 36
+      "cards": 854,
+      "offers": 872
     },
     "fr": {
-      "cards": 60,
-      "offers": 60
+      "cards": 140,
+      "offers": 140
     },
     "it": {
       "cards": 1497,
@@ -25,12 +25,12 @@
       "offers": 150
     },
     "pt": {
-      "cards": 3,
-      "offers": 3
+      "cards": 1347,
+      "offers": 1696
     },
     "nl": {
-      "cards": 3,
-      "offers": 3
+      "cards": 71,
+      "offers": 73
     },
     "ru": {
       "cards": 2,
@@ -54,6 +54,39 @@
       "matched": 17,
       "offers": 17
     },
+    "ktcg-ko": {
+      "name": "K-TCG",
+      "edition": "ko",
+      "day": "2026-12-01",
+      "collection": "https://k-tcg.com/product-category/korean-pokemon-individual-cards/?in_stock=1&ixwpse=1",
+      "pages": 15,
+      "checked": 507,
+      "matched": 480,
+      "offers": 480,
+      "sets": 22,
+      "withheld": 27,
+      "withheldSample": [
+        "Misty’s Vitality 111 M5",
+        "Sylveon 082 s6a",
+        "Eevee 080 s6a",
+        "Glaceon 076 s6a",
+        "Leafeon 070 s6a",
+        "Oricorio 081 M3",
+        "Steven Stone’s Metagross 245 M2a",
+        "Anthea&Concordia 219 M2a",
+        "Rotom Fan 213 M2a",
+        "Obstagoon 209 M2a"
+      ]
+    },
+    "uturi-ko": {
+      "name": "Uturi Trading",
+      "edition": "ko",
+      "day": "2026-12-01",
+      "collection": "https://uturitrading.com/en/collections/cartes-unite-pokemon",
+      "checked": 22,
+      "matched": 22,
+      "offers": 22
+    },
     "universe-es": {
       "name": "Universe TCG",
       "edition": "es",
@@ -70,6 +103,50 @@
       "matched": 36,
       "offers": 36
     },
+    "gate-de": {
+      "name": "Gate to the Games",
+      "edition": "de",
+      "day": "2026-12-01",
+      "collection": "https://www.gate-to-the-games.de/30-Jahre?af=100",
+      "pages": 6,
+      "checked": 450,
+      "matched": 445,
+      "offers": 445,
+      "sets": 6,
+      "withheld": 5,
+      "withheldSample": [
+        "Magnetische Metall-Energie 085 CRI",
+        "Nitro Feuer-Energie 086 CRI",
+        "Basis-Psycho-Energie 207 MEW",
+        "Basis-Finsternis-Energie 098 SFA",
+        "Basis-Metall-Energie 099 SFA"
+      ]
+    },
+    "gate-sv-de": {
+      "name": "Gate to the Games",
+      "edition": "de",
+      "day": "2026-12-01",
+      "collection": "https://www.gate-to-the-games.de/Ewige-Rivalen?af=100",
+      "pages": 6,
+      "checked": 377,
+      "matched": 375,
+      "offers": 375,
+      "sets": 6,
+      "withheld": 2,
+      "withheldSample": [
+        "Drachenelexier 172 SSP",
+        "Donnersichel Holo 109 TEF"
+      ]
+    },
+    "dirri-de": {
+      "name": "DirriCards",
+      "edition": "de",
+      "day": "2026-12-01",
+      "collection": "https://dirricards.de/collections/pokemon-151-einzelkarten",
+      "checked": 16,
+      "matched": 16,
+      "offers": 16
+    },
     "neyzer-fr": {
       "name": "Neyzer TCG",
       "edition": "fr",
@@ -77,6 +154,39 @@
       "checked": 79,
       "matched": 60,
       "offers": 60
+    },
+    "ecrin-fr": {
+      "name": "L’Écrin des Légendes",
+      "edition": "fr",
+      "day": "2026-12-01",
+      "collection": "https://lecrindeslegendes.com/shop/category/cartes-a-l-unite-pokemon-cartes-francaises-62?dispo=stock",
+      "pages": 2,
+      "checked": 5,
+      "matched": 2,
+      "offers": 2,
+      "sets": 2,
+      "withheld": 3,
+      "withheldSample": [
+        "Dracolosse 4 BASE3",
+        "Spectrum 6 BASE3",
+        "Ectoplasma 5 BASE3"
+      ]
+    },
+    "grands-fr": {
+      "name": "Les Grands Gamins",
+      "edition": "fr",
+      "day": "2026-12-01",
+      "collection": "https://boutique.lesgrandsgaminsparis.fr/gamme/cartes-a-l-unite",
+      "pages": 1,
+      "checked": 80,
+      "matched": 78,
+      "offers": 78,
+      "sets": 6,
+      "withheld": 2,
+      "withheldSample": [
+        "Solgaleo GX CC23 30C",
+        "N CC18 30C"
+      ]
     },
     "bsa-it": {
       "name": "BSA Store",
@@ -102,6 +212,78 @@
       "matched": 3,
       "offers": 2
     },
+    "campina-pt": {
+      "name": "TCG Campina",
+      "edition": "pt",
+      "day": "2026-12-01",
+      "collection": "https://www.tcgcampina.com.br/categoria/cartas",
+      "pages": 1,
+      "checked": 242,
+      "matched": 240,
+      "offers": 240,
+      "sets": 4,
+      "withheld": 2,
+      "withheldSample": [
+        "Energia Darkness Sombria 083 Escuridão Absoluta",
+        "Energia Lightning Voltaica 084 Escuridão Absoluta"
+      ]
+    },
+    "campina-expansions-pt": {
+      "name": "TCG Campina",
+      "edition": "pt",
+      "day": "2026-12-01",
+      "collection": "https://www.tcgcampina.com.br/cartas/colecoes",
+      "pages": 45,
+      "checked": 1618,
+      "matched": 1610,
+      "offers": 1610,
+      "sets": 32,
+      "withheld": 8,
+      "withheldSample": [
+        "Energia Lightning Voltaica 084 Escuridão Absoluta",
+        "Energia Darkness Sombria 083 Escuridão Absoluta",
+        "Energia Water Borbulhante 084 Caos Ascendente",
+        "Energia Metal Magnética 085 Caos Ascendente",
+        "Energia Fire Nitro 086 Caos Ascendente",
+        "Energia Grass Crescente 086 Equilíbrio Perfeito",
+        "Energia de Luta 157 Realeza Absoluta",
+        "Energia de Fogo 153 Realeza Absoluta"
+      ]
+    },
+    "pivas-pt": {
+      "name": "PivasTCG",
+      "edition": "pt",
+      "day": "2026-12-01",
+      "collection": "https://pivastcg.com.br/?categoria=Cartas+avulsas",
+      "pages": 1,
+      "checked": 48,
+      "matched": 40,
+      "offers": 40,
+      "sets": 13,
+      "withheld": 8,
+      "withheldSample": [
+        "Duskull 28 Espada e Escudo 12.5: Realeza Absoluta",
+        "Energia de Água 002 Trainer Kit: Pikachu Libre & Suicune",
+        "Energia de Água 003 Prize Pack Series",
+        "Energia de Escuridão 007 Prize Pack Series",
+        "Mewtwo ex da Equipe Rocket 081 Prize Pack Series",
+        "Ogerpon Máscara Alicerce ex 112 Prize Pack Series",
+        "Pesquisa de Professores 150 Espada e Escudo 12.5: Realeza Absoluta",
+        "Zekrom ex (Right Stamp) 034 Prize Pack Series"
+      ]
+    },
+    "cardora-pt": {
+      "name": "Cardora",
+      "edition": "pt",
+      "day": "2026-12-01",
+      "collection": "https://www.cardora.com.br/cartas-avulsas/",
+      "checked": 41,
+      "matched": 40,
+      "offers": 40,
+      "withheld": [
+        "Mr. Rime 049/189 astral"
+      ]
+    },
     "rare-nl": {
       "name": "Rarecards",
       "edition": "nl",
@@ -109,6 +291,23 @@
       "checked": 21,
       "matched": 20,
       "offers": 0
+    },
+    "neko-nl": {
+      "name": "NekoTCG",
+      "edition": "nl",
+      "day": "2026-12-01",
+      "collection": "https://www.nekotcg.nl/pokemon-kaarten/nederlands?perPage=100",
+      "pages": 1,
+      "checked": 73,
+      "matched": 70,
+      "offers": 70,
+      "sets": 3,
+      "withheld": 3,
+      "withheldSample": [
+        "Ninetales Swirl 12 Base Set",
+        "Alakazam Swirl 1 Base Set",
+        "Wigglytuff Swirl 16 Jungle"
+      ]
     }
   }
 }

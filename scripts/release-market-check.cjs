@@ -63,6 +63,14 @@ assert.equal(promo.lookup(card('mep-Museum',printing([],{size:'jumbo',}))),null)
 locale.edition='en';
 assert(market.cards['swsh6-201']?.[2].holofoil,'Alt-art secret rares retain their exact number');
 assert(market.cards['ex11-37'],'Numbered Delta Species Ditto artwork remains its own card');
+for(const [id,product] of Object.entries({
+  'ecard3-129':87497,'dp1-120':85206,'hgss2-90':85277,'hgss2-91':85276,
+  'tk-ex-latia-8':88335,'tk-ex-latio-8':88336,'tk-hs-g-1':90001,
+  'bw6-123':88648,'xy2-13':91146,'xy2-69':91206,'xy6-98':98134,'sm7-97':170922,
+  'me06-094':726550,'me06-095':726722,'me06-132':728057
+})){
+  assert.equal(market.cards[id]?.[0],product,id+' must use the exact marketplace product');
+}
 const ledger=require('../docs/market-coverage.json');
 const priced=new Set([...Object.keys(market.cards),...Object.keys(market.pokemonCenter),...Object.keys(market.printingQuotes)]);
 assert.equal(priced.size,ledger.quotedCardEntries);

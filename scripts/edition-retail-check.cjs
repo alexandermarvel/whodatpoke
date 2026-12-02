@@ -30,7 +30,12 @@ for(const [edition,counts] of Object.entries(report.editions)){
 load('data/market-fallback-data.js');
 load('card-market.js');
 const M=ctx.window.CARD_MARKET;
-for(const [edition,id,currency,amount] of [['nl','base3-50','EUR',2.5],['ru','xy2-2','USD',9.99],['pt','sv03.5-025','BRL',28.75]]){
+for(const [edition,id,currency,amount] of [['nl','base3-50','EUR',2.5],['ru','xy2-2','USD',9.99],
+  ['pt','sv03.5-025','BRL',28.75],['pt','mep-038','BRL',119],
+  ['de','sv03.5-199','EUR',349.99],['ko','SV2a-003','EUR',0.9],
+  ['pt','me06-106','BRL',35],['pt','30th-132','BRL',64.9],
+  ['de','me02.5-224','EUR',7.59],['fr','30th-146','EUR',4],['nl','base3-33','EUR',4],
+  ['pt','sv08-219','BRL',130],['de','sv08-237','EUR',132.09],['ko','cc-abyss-eye-117','USD',52.1]]){
   const card={id,editionScan:{edition}},market=M.priceInfo(card,0,edition),ask=M.displayQuote(card,market,edition);
   assert.equal(M.rawQuote(market),null,'Seller ask must not become a raw market quote');
   assert.equal(ask.basis,'seller-ask');

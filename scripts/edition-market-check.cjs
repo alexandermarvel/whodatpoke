@@ -49,7 +49,7 @@ const q=M.rawQuote(M.priceInfo(chinese,0,'zh-cn'));
 assert.equal(q.currency,'EUR');
 assert.equal(q.product,908278);
 assert.equal(q.variant,'holo-30th-anniversary-stamp');
-assert.equal(q.day,'2026-11-29');
+assert(report.day.cardmarket.includes(q.day));
 for(const edition of ['en','ja','zh-tw','ko'])assert.equal(M.rawQuote(M.priceInfo(chinese,0,edition)),null);
 const jp={id:'PMCG1-004',variants_detailed:[
   {type:'normal',size:'standard',subtype:'unlimited'},

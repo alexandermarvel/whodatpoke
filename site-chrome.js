@@ -40,7 +40,7 @@
   }
   const pair=document.createElement('div');pair.className='chrome-card-pair';pair.setAttribute('aria-hidden','true');pair.innerHTML='<img src="https://assets.tcgdex.net/en/base/base1/4/low.webp" alt="" width="41" height="58"><img src="https://assets.tcgdex.net/en/base/base1/2/low.webp" alt="" width="41" height="58">';header.append(pair);
   if(tools.children.length)header.append(tools);
-  if(isCollector){const notice=document.createElement('p');notice.className='edition-notice';notice.id='editionNotice';notice.innerHTML=`<b>${L.editions[L.edition].name}</b> <span>card edition</span>`;if(L.edition!=='en')notice.append(document.createTextNode(' · '+L.t('Language-specific prices are not verified yet; quotes remain blank.')));header.after(notice);L.ready.then(()=>{if(document.documentElement.dataset.catalogError)notice.textContent='This catalog is temporarily unavailable. Try another card edition or refresh.';L.translate(notice);});}
+  if(isCollector){const notice=document.createElement('p');notice.className='edition-notice';notice.id='editionNotice';notice.innerHTML=`<b>${L.editions[L.edition].name}</b> <span>card edition</span>`;if(L.edition!=='en')notice.append(document.createTextNode(' · '+L.t('Prices are shown when verified for this edition.')));header.after(notice);L.ready.then(()=>{if(document.documentElement.dataset.catalogError)notice.textContent='This catalog is temporarily unavailable. Try another card edition or refresh.';L.translate(notice);});}
   // Persist edition and interface choices on local navigation, including dynamic card links.
   document.addEventListener('click',e=>{
     const a=e.target.closest('a[href]');

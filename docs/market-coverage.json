@@ -1,17 +1,17 @@
 {
   "edition": "en",
-  "latestArchive": "2026-11-21",
-  "latestSupplement": "2026-11-21",
+  "latestArchive": "2026-11-30",
+  "latestSupplement": "2026-11-30",
   "windowDays": 30,
   "sets": 221,
   "catalogEntries": 23912,
   "digitalEntries": 2480,
-  "verifiedProducts": 20440,
-  "archivedQuotes": 20418,
-  "defaultQuotes": 20391,
+  "verifiedProducts": 21030,
+  "archivedQuotes": 20999,
+  "defaultQuotes": 20960,
   "pokemonCenterStampedQuotes": 26,
-  "qualifiedPrintingQuotes": 277,
-  "quotedCardEntries": 20582,
+  "qualifiedPrintingQuotes": 276,
+  "quotedCardEntries": 21163,
   "coverage": [
     {
       "id": "miscp",
@@ -31,8 +31,8 @@
       "id": "base1",
       "name": "Base Set",
       "entries": 102,
-      "identified": 100,
-      "archived": 100
+      "identified": 101,
+      "archived": 101
     },
     {
       "id": "base2",
@@ -66,8 +66,8 @@
       "id": "base4",
       "name": "Base Set 2",
       "entries": 130,
-      "identified": 129,
-      "archived": 129
+      "identified": 130,
+      "archived": 130
     },
     {
       "id": "base5",
@@ -108,8 +108,8 @@
       "id": "neo4",
       "name": "Neo Destiny",
       "entries": 113,
-      "identified": 112,
-      "archived": 112
+      "identified": 113,
+      "archived": 113
     },
     {
       "id": "gym1",
@@ -158,217 +158,217 @@
       "name": "Aquapolis",
       "entries": 186,
       "identified": 186,
-      "archived": 186
+      "archived": 185
     },
     {
       "id": "ecard3",
       "name": "Skyridge",
       "entries": 182,
-      "identified": 174,
-      "archived": 169
+      "identified": 181,
+      "archived": 176
     },
     {
       "id": "tk-ex-latia",
       "name": "EX trainer Kit (Latias)",
       "entries": 10,
-      "identified": 8,
-      "archived": 8
+      "identified": 10,
+      "archived": 10
     },
     {
       "id": "tk-ex-latio",
       "name": "EX trainer Kit (Latios)",
       "entries": 10,
-      "identified": 8,
-      "archived": 8
+      "identified": 10,
+      "archived": 10
     },
     {
       "id": "tk-ex-m",
       "name": "EX trainer Kit 2 (Minun)",
       "entries": 12,
-      "identified": 9,
-      "archived": 9
+      "identified": 12,
+      "archived": 12
     },
     {
       "id": "tk-ex-p",
       "name": "EX trainer Kit 2 (Plusle)",
       "entries": 12,
-      "identified": 9,
-      "archived": 9
+      "identified": 12,
+      "archived": 12
     },
     {
       "id": "tk-dp-m",
       "name": "DP trainer Kit (Manaphy)",
       "entries": 12,
-      "identified": 10,
-      "archived": 10
+      "identified": 12,
+      "archived": 12
     },
     {
       "id": "tk-dp-l",
       "name": "DP trainer Kit (Lucario)",
       "entries": 11,
-      "identified": 8,
-      "archived": 8
+      "identified": 11,
+      "archived": 11
     },
     {
       "id": "tk-hs-g",
       "name": "HS trainer Kit (Gyarados)",
       "entries": 30,
-      "identified": 25,
-      "archived": 25
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-hs-r",
       "name": "HS trainer Kit (Raichu)",
       "entries": 30,
-      "identified": 25,
-      "archived": 25
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-bw-e",
       "name": "BW trainer Kit (Excadrill)",
       "entries": 30,
-      "identified": 24,
-      "archived": 24
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-bw-z",
       "name": "BW trainer Kit (Zoroark)",
       "entries": 30,
-      "identified": 25,
-      "archived": 25
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-xy-n",
       "name": "XY trainer Kit (Noivern)",
       "entries": 30,
-      "identified": 20,
-      "archived": 20
+      "identified": 28,
+      "archived": 28
     },
     {
       "id": "tk-xy-sy",
       "name": "XY trainer Kit (Sylveon)",
       "entries": 30,
-      "identified": 20,
-      "archived": 20
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-xy-w",
       "name": "XY trainer Kit (Wigglytuff)",
       "entries": 30,
-      "identified": 24,
-      "archived": 24
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-xy-b",
       "name": "XY trainer Kit (Bisharp)",
       "entries": 30,
-      "identified": 24,
-      "archived": 19
+      "identified": 30,
+      "archived": 26
     },
     {
       "id": "tk-xy-latia",
       "name": "XY trainer Kit (Latias)",
       "entries": 30,
-      "identified": 19,
-      "archived": 19
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-xy-latio",
       "name": "XY trainer Kit (Latios)",
       "entries": 30,
-      "identified": 23,
-      "archived": 23
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-xy-p",
       "name": "XY trainer Kit (Pikachu Libre)",
       "entries": 30,
-      "identified": 26,
-      "archived": 26
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-xy-su",
       "name": "XY trainer Kit (Suicune)",
       "entries": 30,
-      "identified": 25,
-      "archived": 25
+      "identified": 30,
+      "archived": 30
     },
     {
       "id": "tk-sm-r",
       "name": "SM trainer Kit (Alolan Raichu)",
       "entries": 30,
-      "identified": 23,
-      "archived": 23
+      "identified": 25,
+      "archived": 25
     },
     {
       "id": "tk-sm-l",
       "name": "SM trainer Kit (Lycanroc)",
       "entries": 18,
-      "identified": 12,
-      "archived": 12
+      "identified": 14,
+      "archived": 14
     },
     {
       "id": "dpp",
       "name": "DP Black Star Promos",
       "entries": 56,
-      "identified": 32,
-      "archived": 32
+      "identified": 51,
+      "archived": 50
     },
     {
       "id": "dp1",
       "name": "Diamond & Pearl",
       "entries": 130,
-      "identified": 126,
-      "archived": 126
+      "identified": 129,
+      "archived": 129
     },
     {
       "id": "dp2",
       "name": "Mysterious Treasures",
       "entries": 124,
-      "identified": 121,
-      "archived": 121
+      "identified": 124,
+      "archived": 124
     },
     {
       "id": "dp3",
       "name": "Secret Wonders",
       "entries": 132,
-      "identified": 130,
-      "archived": 130
+      "identified": 132,
+      "archived": 132
     },
     {
       "id": "dp4",
       "name": "Great Encounters",
       "entries": 106,
-      "identified": 102,
-      "archived": 102
+      "identified": 106,
+      "archived": 106
     },
     {
       "id": "dp5",
       "name": "Majestic Dawn",
       "entries": 100,
-      "identified": 96,
-      "archived": 96
+      "identified": 100,
+      "archived": 100
     },
     {
       "id": "dp6",
       "name": "Legends Awakened",
       "entries": 146,
-      "identified": 139,
-      "archived": 139
+      "identified": 146,
+      "archived": 146
     },
     {
       "id": "dp7",
       "name": "Stormfront",
       "entries": 106,
-      "identified": 98,
-      "archived": 98
+      "identified": 106,
+      "archived": 106
     },
     {
       "id": "ex1",
       "name": "Ruby & Sapphire",
       "entries": 109,
-      "identified": 105,
-      "archived": 105
+      "identified": 108,
+      "archived": 108
     },
     {
       "id": "ex2",
@@ -409,36 +409,36 @@
       "id": "ex6",
       "name": "FireRed & LeafGreen",
       "entries": 116,
-      "identified": 115,
-      "archived": 115
+      "identified": 116,
+      "archived": 116
     },
     {
       "id": "ex7",
       "name": "Team Rocket Returns",
       "entries": 111,
-      "identified": 108,
-      "archived": 108
+      "identified": 111,
+      "archived": 109
     },
     {
       "id": "ex8",
       "name": "Deoxys",
       "entries": 108,
-      "identified": 99,
-      "archived": 99
+      "identified": 108,
+      "archived": 106
     },
     {
       "id": "ex9",
       "name": "Emerald",
       "entries": 107,
-      "identified": 103,
-      "archived": 103
+      "identified": 107,
+      "archived": 107
     },
     {
       "id": "ex10",
       "name": "Unseen Forces",
       "entries": 117,
-      "identified": 112,
-      "archived": 112
+      "identified": 117,
+      "archived": 117
     },
     {
       "id": "exu",
@@ -451,43 +451,43 @@
       "id": "ex11",
       "name": "Delta Species",
       "entries": 114,
-      "identified": 107,
-      "archived": 106
+      "identified": 114,
+      "archived": 113
     },
     {
       "id": "ex12",
       "name": "Legend Maker",
       "entries": 93,
-      "identified": 90,
-      "archived": 90
+      "identified": 93,
+      "archived": 91
     },
     {
       "id": "ex13",
       "name": "Holon Phantoms",
       "entries": 111,
-      "identified": 107,
-      "archived": 106
+      "identified": 111,
+      "archived": 110
     },
     {
       "id": "ex14",
       "name": "Crystal Guardians",
       "entries": 100,
-      "identified": 98,
-      "archived": 98
+      "identified": 100,
+      "archived": 99
     },
     {
       "id": "ex15",
       "name": "Dragon Frontiers",
       "entries": 101,
-      "identified": 98,
-      "archived": 98
+      "identified": 101,
+      "archived": 100
     },
     {
       "id": "ex16",
       "name": "Power Keepers",
       "entries": 108,
-      "identified": 103,
-      "archived": 103
+      "identified": 108,
+      "archived": 108
     },
     {
       "id": "np",
@@ -528,8 +528,8 @@
       "id": "pop5",
       "name": "POP Series 5",
       "entries": 17,
-      "identified": 14,
-      "archived": 14
+      "identified": 15,
+      "archived": 15
     },
     {
       "id": "pop6",
@@ -563,29 +563,29 @@
       "id": "pl1",
       "name": "Platinum",
       "entries": 133,
-      "identified": 128,
-      "archived": 128
+      "identified": 133,
+      "archived": 133
     },
     {
       "id": "pl2",
       "name": "Rising Rivals",
       "entries": 120,
-      "identified": 117,
-      "archived": 117
+      "identified": 120,
+      "archived": 120
     },
     {
       "id": "pl3",
       "name": "Supreme Victors",
       "entries": 153,
-      "identified": 149,
-      "archived": 149
+      "identified": 152,
+      "archived": 152
     },
     {
       "id": "pl4",
       "name": "Arceus",
       "entries": 111,
-      "identified": 108,
-      "archived": 108
+      "identified": 111,
+      "archived": 111
     },
     {
       "id": "ru1",
@@ -598,92 +598,92 @@
       "id": "hgss1",
       "name": "HeartGold SoulSilver",
       "entries": 124,
-      "identified": 111,
-      "archived": 111
+      "identified": 123,
+      "archived": 123
     },
     {
       "id": "hgssp",
       "name": "HGSS Black Star Promos",
       "entries": 25,
-      "identified": 20,
-      "archived": 19
+      "identified": 23,
+      "archived": 22
     },
     {
       "id": "hgss2",
       "name": "Unleashed",
       "entries": 96,
-      "identified": 84,
-      "archived": 84
+      "identified": 96,
+      "archived": 96
     },
     {
       "id": "hgss3",
       "name": "Undaunted",
       "entries": 91,
-      "identified": 79,
-      "archived": 79
+      "identified": 91,
+      "archived": 91
     },
     {
       "id": "hgss4",
       "name": "Triumphant",
       "entries": 103,
-      "identified": 91,
-      "archived": 91
+      "identified": 103,
+      "archived": 103
     },
     {
       "id": "col1",
       "name": "Call of Legends",
       "entries": 106,
-      "identified": 91,
-      "archived": 91
+      "identified": 106,
+      "archived": 106
     },
     {
       "id": "bw1",
       "name": "Black & White",
       "entries": 115,
-      "identified": 111,
-      "archived": 111
+      "identified": 115,
+      "archived": 115
     },
     {
       "id": "bwp",
       "name": "BW Black Star Promos",
       "entries": 101,
-      "identified": 73,
-      "archived": 72
+      "identified": 83,
+      "archived": 82
     },
     {
       "id": "bw2",
       "name": "Emerging Powers",
       "entries": 98,
-      "identified": 96,
-      "archived": 96
+      "identified": 98,
+      "archived": 98
     },
     {
       "id": "bw3",
       "name": "Noble Victories",
       "entries": 102,
-      "identified": 97,
-      "archived": 97
+      "identified": 102,
+      "archived": 102
     },
     {
       "id": "bw4",
       "name": "Next Destinies",
       "entries": 103,
-      "identified": 97,
-      "archived": 97
+      "identified": 103,
+      "archived": 103
     },
     {
       "id": "bw5",
       "name": "Dark Explorers",
       "entries": 111,
-      "identified": 103,
-      "archived": 103
+      "identified": 110,
+      "archived": 110
     },
     {
       "id": "bw6",
       "name": "Dragons Exalted",
       "entries": 128,
-      "identified": 120,
-      "archived": 120
+      "identified": 128,
+      "archived": 128
     },
     {
       "id": "dv1",
@@ -696,36 +696,36 @@
       "id": "bw7",
       "name": "Boundaries Crossed",
       "entries": 153,
-      "identified": 144,
-      "archived": 144
+      "identified": 153,
+      "archived": 153
     },
     {
       "id": "bw8",
       "name": "Plasma Storm",
       "entries": 138,
-      "identified": 127,
-      "archived": 127
+      "identified": 138,
+      "archived": 138
     },
     {
       "id": "bw9",
       "name": "Plasma Freeze",
       "entries": 122,
-      "identified": 106,
-      "archived": 106
+      "identified": 122,
+      "archived": 122
     },
     {
       "id": "bw10",
       "name": "Plasma Blast",
       "entries": 105,
-      "identified": 97,
-      "archived": 97
+      "identified": 105,
+      "archived": 105
     },
     {
       "id": "bw11",
       "name": "Legendary Treasures",
       "entries": 140,
-      "identified": 138,
-      "archived": 138
+      "identified": 140,
+      "archived": 140
     },
     {
       "id": "rc",
@@ -738,8 +738,8 @@
       "id": "xyp",
       "name": "XY Black Star Promos",
       "entries": 216,
-      "identified": 165,
-      "archived": 165
+      "identified": 171,
+      "archived": 171
     },
     {
       "id": "xy0",
@@ -759,36 +759,36 @@
       "id": "xy1",
       "name": "XY",
       "entries": 146,
-      "identified": 137,
-      "archived": 137
+      "identified": 145,
+      "archived": 145
     },
     {
       "id": "xy2",
       "name": "Flashfire",
       "entries": 110,
-      "identified": 97,
-      "archived": 97
+      "identified": 109,
+      "archived": 109
     },
     {
       "id": "xy3",
       "name": "Furious Fists",
       "entries": 114,
-      "identified": 106,
-      "archived": 106
+      "identified": 113,
+      "archived": 113
     },
     {
       "id": "xy4",
       "name": "Phantom Forces",
       "entries": 124,
-      "identified": 107,
-      "archived": 107
+      "identified": 122,
+      "archived": 122
     },
     {
       "id": "xy5",
       "name": "Primal Clash",
       "entries": 164,
-      "identified": 144,
-      "archived": 144
+      "identified": 164,
+      "archived": 164
     },
     {
       "id": "dc1",
@@ -801,22 +801,22 @@
       "id": "xy6",
       "name": "Roaring Skies",
       "entries": 112,
-      "identified": 90,
-      "archived": 90
+      "identified": 110,
+      "archived": 110
     },
     {
       "id": "xy7",
       "name": "Ancient Origins",
       "entries": 101,
-      "identified": 86,
-      "archived": 86
+      "identified": 100,
+      "archived": 100
     },
     {
       "id": "xy8",
       "name": "BREAKthrough",
       "entries": 165,
-      "identified": 158,
-      "archived": 158
+      "identified": 164,
+      "archived": 164
     },
     {
       "id": "xy9",
@@ -836,8 +836,8 @@
       "id": "xy10",
       "name": "Fates Collide",
       "entries": 129,
-      "identified": 124,
-      "archived": 124
+      "identified": 125,
+      "archived": 125
     },
     {
       "id": "xy11",
@@ -941,15 +941,15 @@
       "id": "svp",
       "name": "SVP Black Star Promos",
       "entries": 226,
-      "identified": 153,
-      "archived": 153
+      "identified": 157,
+      "archived": 157
     },
     {
       "id": "sv01",
       "name": "Scarlet & Violet",
       "entries": 258,
-      "identified": 254,
-      "archived": 254
+      "identified": 258,
+      "archived": 258
     },
     {
       "id": "sve",
@@ -969,8 +969,8 @@
       "id": "sv03",
       "name": "Obsidian Flames",
       "entries": 230,
-      "identified": 224,
-      "archived": 224
+      "identified": 230,
+      "archived": 230
     },
     {
       "id": "sv03.5",
@@ -997,8 +997,8 @@
       "id": "sv04.5",
       "name": "Paldean Fates",
       "entries": 245,
-      "identified": 242,
-      "archived": 242
+      "identified": 245,
+      "archived": 245
     },
     {
       "id": "sv05",
@@ -1039,15 +1039,15 @@
       "id": "sv08.5",
       "name": "Prismatic Evolutions",
       "entries": 180,
-      "identified": 176,
-      "archived": 176
+      "identified": 180,
+      "archived": 180
     },
     {
       "id": "sv09",
       "name": "Journey Together",
       "entries": 190,
-      "identified": 189,
-      "archived": 189
+      "identified": 190,
+      "archived": 190
     },
     {
       "id": "sv10",
@@ -1060,8 +1060,8 @@
       "id": "sv10.5b",
       "name": "Black Bolt",
       "entries": 172,
-      "identified": 171,
-      "archived": 171
+      "identified": 172,
+      "archived": 172
     },
     {
       "id": "sv10.5w",
@@ -1179,8 +1179,8 @@
       "id": "swshp",
       "name": "SWSH Black Star Promos",
       "entries": 307,
-      "identified": 247,
-      "archived": 247
+      "identified": 250,
+      "archived": 250
     },
     {
       "id": "swsh1",
@@ -1193,15 +1193,15 @@
       "id": "swsh2",
       "name": "Rebel Clash",
       "entries": 209,
-      "identified": 204,
-      "archived": 204
+      "identified": 209,
+      "archived": 209
     },
     {
       "id": "swsh3",
       "name": "Darkness Ablaze",
       "entries": 201,
-      "identified": 198,
-      "archived": 198
+      "identified": 201,
+      "archived": 201
     },
     {
       "id": "fut2020",
@@ -1228,8 +1228,8 @@
       "id": "swsh4.5",
       "name": "Shining Fates",
       "entries": 73,
-      "identified": 72,
-      "archived": 72
+      "identified": 73,
+      "archived": 73
     },
     {
       "id": "swsh4.5sv",
@@ -1291,8 +1291,8 @@
       "id": "swsh9",
       "name": "Brilliant Stars",
       "entries": 186,
-      "identified": 183,
-      "archived": 183
+      "identified": 186,
+      "archived": 186
     },
     {
       "id": "swsh10tg",
@@ -1305,15 +1305,15 @@
       "id": "swsh10",
       "name": "Astral Radiance",
       "entries": 216,
-      "identified": 213,
-      "archived": 213
+      "identified": 216,
+      "archived": 216
     },
     {
       "id": "swsh10.5",
       "name": "Pokémon GO",
       "entries": 88,
-      "identified": 86,
-      "archived": 86
+      "identified": 88,
+      "archived": 88
     },
     {
       "id": "swsh11tg",
@@ -1340,15 +1340,15 @@
       "id": "swsh12",
       "name": "Silver Tempest",
       "entries": 215,
-      "identified": 212,
-      "archived": 212
+      "identified": 215,
+      "archived": 215
     },
     {
       "id": "swsh12.5",
       "name": "Crown Zenith",
       "entries": 160,
-      "identified": 151,
-      "archived": 151
+      "identified": 160,
+      "archived": 160
     },
     {
       "id": "swsh12.5gg",
@@ -1368,8 +1368,8 @@
       "id": "me01",
       "name": "Mega Evolution",
       "entries": 188,
-      "identified": 187,
-      "archived": 187
+      "identified": 188,
+      "archived": 188
     },
     {
       "id": "mep",
@@ -1389,8 +1389,8 @@
       "id": "me02.5",
       "name": "Ascended Heroes",
       "entries": 295,
-      "identified": 293,
-      "archived": 293
+      "identified": 295,
+      "archived": 295
     },
     {
       "id": "me03",
@@ -1403,8 +1403,8 @@
       "id": "me04",
       "name": "Chaos Rising",
       "entries": 122,
-      "identified": 120,
-      "archived": 120
+      "identified": 122,
+      "archived": 122
     },
     {
       "id": "me05",
@@ -1417,8 +1417,8 @@
       "id": "30th-c",
       "name": "30th Classic Collection",
       "entries": 30,
-      "identified": 24,
-      "archived": 24
+      "identified": 25,
+      "archived": 25
     },
     {
       "id": "30th",
@@ -1431,8 +1431,8 @@
       "id": "me06",
       "name": "Delta Reign",
       "entries": 141,
-      "identified": 132,
-      "archived": 132
+      "identified": 141,
+      "archived": 141
     },
     {
       "id": "smp",
@@ -1466,8 +1466,8 @@
       "id": "sm3.5",
       "name": "Shining Legends",
       "entries": 78,
-      "identified": 77,
-      "archived": 77
+      "identified": 78,
+      "archived": 78
     },
     {
       "id": "sm4",
@@ -1480,50 +1480,50 @@
       "id": "sm5",
       "name": "Ultra Prism",
       "entries": 173,
-      "identified": 163,
-      "archived": 163
+      "identified": 169,
+      "archived": 169
     },
     {
       "id": "sm6",
       "name": "Forbidden Light",
       "entries": 146,
-      "identified": 139,
-      "archived": 139
+      "identified": 144,
+      "archived": 144
     },
     {
       "id": "sm7",
       "name": "Celestial Storm",
       "entries": 183,
-      "identified": 180,
-      "archived": 180
+      "identified": 183,
+      "archived": 183
     },
     {
       "id": "sm7.5",
       "name": "Dragon Majesty",
       "entries": 78,
-      "identified": 75,
-      "archived": 75
+      "identified": 77,
+      "archived": 77
     },
     {
       "id": "sm8",
       "name": "Lost Thunder",
       "entries": 236,
-      "identified": 225,
-      "archived": 225
+      "identified": 232,
+      "archived": 232
     },
     {
       "id": "sm9",
       "name": "Team Up",
       "entries": 196,
-      "identified": 192,
-      "archived": 192
+      "identified": 196,
+      "archived": 196
     },
     {
       "id": "det1",
       "name": "Detective Pikachu",
       "entries": 19,
-      "identified": 10,
-      "archived": 10
+      "identified": 18,
+      "archived": 18
     },
     {
       "id": "sm10",

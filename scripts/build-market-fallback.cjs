@@ -59,15 +59,80 @@ function sameSet(set, group) {
   return false;
 }
 
+const marketplaceSpelling = {
+  'base1-73':'Imposter Professor Oak','base4-102':'Imposter Professor Oak','neo4-33':'Dark Exeggcutor',
+  'ex1-56':'Makuhita - 56109','ex6-32':'Drowsee','ex11-68':'Eevee - 068/113',
+  'pl2-95':"Team Galactic's Invention G-107 Technical Mach. G",
+  'bw6-117':'Blend Energy GFPD','bw6-118':'Blend Energy WLFM',
+  'swsh2-172':'Horror P Energy','swsh2-173':'Speed L Energy',
+  'swsh3-174':'Heat R Energy','swsh3-175':'Hiding D Energy','swsh3-176':'Powerful C Energy',
+  'me04-084':'Bubbly W Energy','me04-086':'Nitro R Energy',
+  'xy4-92':'Battle Compressor','xy4-97':'Head Ringer','xy4-98':'Jamming Net',
+  'xy4-102':'Robo Substitute','xy4-106':'Target Whistle'
+};
+const deckLabel=set=>set.name.match(/\(([^)]+)\)$/)?.[1];
+function kitListing(productName,set,catalogNumber){
+  const trailing=productName.match(/^(.*?)\s+\(([^()]+)\)$/);
+  if(!trailing)return {name:productName};
+  const [,name,details]=trailing;
+  const numbered=details.match(/^#?(\d+)\s*(?:-\s*)?(.*)$/);
+  if(numbered&&number(numbered[1])!==catalogNumber)return {name:productName};
+  const label=(numbered?numbered[2]:details).replace(/\s+(?:half-)?deck$/i,'').trim();
+  if(label&&norm(label)===norm(deckLabel(set)))return {name,deckVerified:true};
+  if(numbered&&(!label||/^(?:non[- ]?holo|holo(?:foil)?)$/i.test(label)))return {name};
+  return {name:productName};
+}
 function sameCard(card, product, set) {
   const catalogNumber = number(card.localId);
   if (!catalogNumber || catalogNumber !== number(product.collectorNumber)) return false;
   const delta=/\s+\(Delta Species(?: - (?:Attack|Defense|Normal|Speed) Forme)?\)$/i;
-  let productName = product.name
-    .replace(/\s+\((?:Full Art|Alternate Full Art|Alternate Art(?: Secret)?|Rainbow Rare|Secret(?: Rare)?|Team Plasma|Team Aqua|Team Magma)\)$/i,'');
+  let productName=product.name;
+  if(marketplaceSpelling[card.id]===productName)return true;
+  // Remove a printed number repeated in the display title, never a conflicting one.
+  const repeated=productName.match(/^(.*?)\s*(?:-\s*|\s+)([a-z]*\d+[a-z]?(?:\/\d+)?)$/i);
+  if(repeated&&number(repeated[2])===catalogNumber)productName=repeated[1].trimEnd();
+  // The catalog name may omit multiple stacked marketplace annotations.
+  // Collector number and expansion were already checked independently.
+  let previous;
+  do{
+    previous=productName;
+    productName=productName.replace(/\s+\((?:Full Art|Alternate Full Art|Alternate Art(?: Secret)?|Rainbow Rare|Secret(?: Rare)?|Team Plasma|Team Aqua|Team Magma)\)$/i,'');
+    const numbered=productName.match(/^(.*?)\s+\((?:(?:Alpha|Omega)\s*-\s*)?([a-z]*\d+[a-z]?)\s*(?:Full Art(?: Secret Rare)?|Secret Full Art|Secret Rare|Delta|Alpha|Omega)?\)$/i);
+    if(numbered&&number(numbered[2])===catalogNumber)productName=numbered[1];
+  }while(previous!==productName);
   if(delta.test(productName))productName=productName.replace(delta,'').replace(/\s+-\s+[a-z]*\d+[a-z]?(?:\/\d+)?$/i,'')+' δ';
   if(set.id==='xy5')productName=productName.replace(/\s+\((?:Alpha|Omega)\)$/i,'');
-  if(set.id==='ex11'&&/^Ditto(?:\s+-\s+\d+\/113)?\s+\((?:Bulbasaur|Charmander|Mr\. Mime|Pikachu|Squirtle)\)$/i.test(productName)&&/^(36|37|38|39|40)$/.test(catalogNumber))productName='Ditto';
+  if(/^dp[1-7]$/.test(set.id)||set.id==='dpp')productName=productName.replace(/\s+lv\.x$/i,'');
+  if(/^hgss[1-4]$/.test(set.id)||set.id==='hgssp')productName=productName.replace(/\s+\(Prime\)$/i,'');
+  if(/^hgss[1-4]$/.test(set.id)&&/ LEGEND$/i.test(card.name))productName=productName.replace(/\s+\((Top|Bottom)\)$/i,'');
+  if((/^ex\d+$/.test(set.id)&&/^Deoxys\b/i.test(card.name))||card.id==='pl1-126'||card.id==='pl1-127')
+    productName=productName.replace(/\s+\((?:Normal|Attack|Defense|Speed|Land|Sky) Forme\)$/i,'');
+  if(/^[Ss][HhLl]\d+$/.test(catalogNumber)||set.id==='xyp')productName=productName.replace(/\s+\(Shiny\)$/i,'');
+  if(/^sm\d/.test(set.id)&&card.name.includes('◇'))productName=productName.replace(/ Prism Star$/i,'');
+  if(/^ex\d+$/.test(set.id)&&card.name.includes('☆'))
+    productName=productName.replace(/ Star(?=\s+δ$|$)/i,'');
+  if(/^δ\s+Rainbow Energy$/i.test(card.name)&&productName==='Delta Rainbow Energy')productName='δ Rainbow Energy';
+  if(/^(?:Darkness|Metal) Energy$/i.test(card.name)&&/^(?:ex\d+|pl\d+|hgss[1-4]|col1|bw1|xy1)$/.test(set.id))
+    productName=productName.replace(/\s+\((?:Basic|Special)\)$/i,'');
+  if(card.name==='N')productName=productName.replace(/\s+\(Supporter\)$/i,'');
+  if(/^Professor.s Research$/i.test(card.name)||/^Boss.s Orders$/i.test(card.name))
+    productName=productName.replace(/ \[(?:Professor [A-Za-z]+|Ghetsis|Corbeau)\]$/i,'');
+  if(productName==="Boss's Orders"&&((card.name==="Boss's Orders (Giovanni)"&&set.id==='swsh2')||
+    (card.name==="Boss's Orders (Lysandre)"&&set.id==='swsh4.5')))productName=card.name;
+  if(set.id==='swsh12.5'&&/^\w+ Energy$/.test(card.name))productName=productName.replace(/\s+\(Texture Full Art\)$/i,'');
+  if(set.id==='xy2'&&card.name==='M Charizard EX')productName=productName.replace(/\s+\([XY]\)$/i,'');
+  if(set.id==='xy7')productName=productName.replace(/\s+\(Shiny Full Art\)$/i,'');
+  if(set.id==='sm3.5'&&catalogNumber==='78')productName=productName.replace(/\s+\(Secret Shining\)$/i,'');
+  if(set.id==='det1')productName=productName.replace(/\s+\(Holo (?:Common|Rare)\)$/i,'');
+  if(set.id==='me06'){
+    const joined=productName.match(/^(Legendary (?:Pyroduct|Summit|Trench)) - (\d+\/\d+) \((Left|Right)\)$/i);
+    if(joined&&number(joined[2])===catalogNumber&&
+      (Number(catalogNumber)%2===0?'left':'right')===joined[3].toLowerCase())productName=joined[1];
+    const energies={132:['Bubbly W Energy','Bubbly Water Energy'],133:['Growing G Energy','Growing Grass Energy'],134:['Nitro R Energy','Nitro Fire Energy']};
+    const pair=energies[catalogNumber];
+    if(pair&&productName===pair[0])productName=pair[1];
+  }
+  if(set.id==='ex11'&&/^Ditto(?:\s+-\s+\d+\/113)?\s+\((?:Bulbasaur|Charmander|Geodude|Mr\. Mime|Pikachu|Squirtle)\)$/i.test(productName)&&/^(36|37|38|39|40|61|62|63|64)$/.test(catalogNumber))productName='Ditto';
   if (set.id==='exu' && /^Unown \([A-Z!?]\)$/i.test(productName)) productName='Unown';
   if (set.id==='cel25cc' && /^Donphan \(Prime\)$/i.test(productName)) productName='Donphan';
   if (set.id==='fut2020') productName=productName.replace(/\s+\(Pokemon Futsal\)$/i,'');
@@ -77,8 +142,9 @@ function sameCard(card, product, set) {
     if (/\[[^\]]+\]/.test(productName)) return false;
     productName=productName.replace(/(\s+-\s+\d+) \([^()]+\)$/,'$1');
   }
-  if (set.id.startsWith('tk-')) productName=productName.replace(/\s+\(#(\d+)\)$/,' ($1)');
-  const compareName = name => norm(name.replace(/δ/g,' delta species')
+  if(set.id.startsWith('tk-'))productName=kitListing(productName,set,catalogNumber).name;
+  const greek={α:'Alpha',β:'Beta',γ:'Gamma',δ:'Delta'};
+  const compareName = name => norm((set.id==='ecard3'&&/^(?:Miracle Sphere|Mystery Plate)\b/i.test(name)?name.replace(/[αβγδ]/g,letter=>greek[letter]):name.replace(/δ/g,' delta species'))
     .replace(set.id==='sve'||set.id==='mee'?/^Basic /i:/^$/,''));
   if (compareName(card.name) === compareName(productName)) return true;
   // Some product names repeat their own already verified collector number.
@@ -104,20 +170,16 @@ function verifiedProduct(card,set,reviewed,gameArtwork) {
   }
   const art=recovered[card.id];
   const printed=art?.sourceNumber&&['30th-c','cel25cc'].includes(set.id)?{...card,localId:art.sourceNumber}:card;
-  if (set.id.startsWith('tk-')) {
-    // The two halves share a marketplace group and numbering. A matching
-    // name and number appearing in both halves cannot identify one SKU.
-    const matches=kitCards.get((aliases[set.id]||[])[0]+':'+number(card.localId)+':'+norm(card.name));
-    if (matches>1)return null;
-  }
+  // A shared number/name in both halves needs the marketplace's explicit deck label.
+  const possibleKitDuplicate=set.id.startsWith('tk-')&&kitCards.get((aliases[set.id]||[])[0]+':'+number(card.localId)+':'+norm(card.name))>1;
   const verifiedGroups=knownGroups.filter(groupId=>sameSet(set,groupId));
   const candidates=verifiedGroups.flatMap(groupId=>groupCards.get(groupId+':'+number(printed.localId))||[])
-    .filter(product=>sameCard(printed,product,set));
+    .filter(product=>(!possibleKitDuplicate||kitListing(product.name,set,number(card.localId)).deckVerified)&&sameCard(printed,product,set));
   if(candidates.length===1)return candidates[0];
   // Preserve the already checked crosswalk for releases that have multiple
   // equally named products, without extending that rule to new matches.
   const mapped=products.get(mappedId);
-  if(!['np','sve','mee'].includes(set.id)&&mapped?.setId===group&&sameSet(set,group)&&sameCard(printed,mapped,set))return mapped;
+  if(!possibleKitDuplicate&&!['np','sve','mee'].includes(set.id)&&mapped?.setId===group&&sameSet(set,group)&&sameCard(printed,mapped,set))return mapped;
   return null;
 }
 
